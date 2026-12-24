@@ -17,20 +17,30 @@ function gapSeconds() {
   return Math.min(mean * 2.2, Math.max(mean * 0.35, -Math.log(1 - Math.random()) * mean));
 }
 
+// 박자는 화면 시계로 센다. 소리 장치가 잠들어 있어도 눈금은 같은 박자로 찍혀야 하기 때문이다.
+// 소리는 장치가 깨어 있을 때만, 같은 순간에 맞춰 얹는다.
+const perf = () => performance.now() / 1000;
+const awake = () => !!ctx && ctx.state === 'running';
+
+export function wake() {
+  // 누르는 순간마다 불러 잠든 소리 장치를 깨운다. 아이폰은 손이 닿은 순간에만 깨울 수 있다.
+  if (ctx && ctx.state !== 'running' && ctx.state !== 'closed') ctx.resume().catch(() => {});
+}
+
 export function start(tick) {
   onTick = tick || null;
   const AC = window.AudioContext || window.webkitAudioContext;
   if (AC && !ctx) { try { ctx = new AC(); gain = ctx.createGain(); gain.gain.value = 0.9; gain.connect(ctx.destination); } catch (e) { ctx = null; } }
-  if (ctx && ctx.state === 'suspended') ctx.resume().catch(() => {});
-  const clock = () => (ctx ? ctx.currentTime : performance.now() / 1000);
-  next = clock() + 0.15;
+  wake();
+  next = perf() + 0.15;
   clearInterval(timer);
   timer = setInterval(() => {
-    const t = clock();
+    const t = perf();
+    if (next < t - 0.5) next = t; // 화면이 쉬다 돌아왔을 때 밀린 박자를 한꺼번에 쏟지 않는다
     while (next < t + 0.12) {
-      click(next);
-      const wait = Math.max(0, (next - t) * 1000);
-      if (onTick) setTimeout(onTick, wait);
+      const wait = Math.max(0, next - t);
+      if (awake()) click(ctx.currentTime + wait);
+      if (onTick) setTimeout(onTick, wait * 1000);
       next += gapSeconds();
     }
   }, 40);

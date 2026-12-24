@@ -158,6 +158,7 @@ $('other-form').addEventListener('submit', (e) => {
   if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'room'; b.dataset.name = v; b.textContent = v; el.rooms.appendChild(b); }
   $('other-name').value = ''; record(b);
 });
+document.addEventListener('pointerdown', () => sound.wake(), { passive: true });
 el.mute.addEventListener('click', () => { const m = !sound.isMuted(); sound.setMuted(m); el.mute.setAttribute('aria-pressed', String(m)); el.mute.lastElementChild.textContent = m ? '소리 켜기' : '소리 끄기'; });
 el.stop.addEventListener('click', showVerdict);
 document.querySelectorAll('input[name="plan"]').forEach((r) => r.addEventListener('change', () => { st.plan = Number(r.value) || null; if (!el.vhead.hidden) showVerdict(); }));
