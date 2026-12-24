@@ -8,11 +8,13 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
-const BASE = 'https://www.genrank.com/api/v2';
+// 시험할 때만 내 컴퓨터의 흉내 서버로 돌릴 수 있다. 키가 다른 곳으로 나가지 않게 127.0.0.1 주소만 받는다.
+const LOCAL = /^http:\/\/127\.0\.0\.1:\d+\//.test(process.env.GENRANK_API_BASE || '');
+const BASE = LOCAL ? process.env.GENRANK_API_BASE.replace(/\/$/, '') : 'https://www.genrank.com/api/v2';
 const KEY = process.env.GENRANK_API_KEY;
 export const CATEGORIES = ['products-electronics-networking', 'services-telecom-internet'];
 const WEEKS = 9; // 답변 원문을 세는 창
-const GAP_MS = 2300; // 대회 키는 분당 30건. 여유를 둔다.
+const GAP_MS = LOCAL ? Number(process.env.GENRANK_GAP_MS || 2300) : 2300; // 대회 키는 분당 30건. 여유를 둔다.
 const force = process.argv.includes('--force');
 
 const sleep = (ms) => new Promise((ok) => setTimeout(ok, ms));

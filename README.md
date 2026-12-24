@@ -39,6 +39,13 @@ GENRANK_API_KEY=grk_... npm run collect
 npm run build
 ```
 
+수집 스크립트는 키 없이도 끝까지 돌려 볼 수 있습니다. tests/mock-api.mjs 가 견본 자료를 API 모양 그대로 돌려주는 흉내 서버입니다. 이 주소 바꾸기는 127.0.0.1 에서만 받아들여 키가 다른 곳으로 나가지 않습니다.
+
+```
+node tests/mock-api.mjs 8791
+GENRANK_API_KEY=test GENRANK_API_BASE=http://127.0.0.1:8791/api/v2 GENRANK_GAP_MS=30 npm run collect
+```
+
 ## 쓰는 GenRank.com API
 
 모두 API v2의 GET 경로이고 language=ko 입니다.
@@ -57,7 +64,7 @@ npm run build
 
 ## 자료 갱신
 
-GitHub Actions가 한국 시간 월요일 06시마다 새 측정 주가 끝났는지 확인하고, 끝났으면 받아서 data 폴더에 저장한 뒤 사이트를 다시 만들어 GitHub Pages에 올립니다. 일요일은 측정일이라 API 한도가 낮아 월요일에 돕니다. 키는 저장소 Secrets의 GENRANK_API_KEY 에 있습니다. API가 답하지 않거나 한도에 닿으면 저장해 둔 지난 자료로 만들고, 화면에는 어느 주의 자료인지 적습니다.
+GitHub Actions가 한국 시간 월요일과 화요일 06시마다 새 측정 주가 끝났는지 확인하고, 끝났으면 받아서 data 폴더에 저장한 뒤 사이트를 다시 만들어 GitHub Pages에 올립니다. 일요일은 측정일이라 API 한도가 낮아 월요일에 돕니다. 키는 저장소 Secrets의 GENRANK_API_KEY 에 있습니다. API가 답하지 않거나 한도에 닿거나 키가 듣지 않으면 저장해 둔 지난 자료로 만들고, 화면에는 어느 주의 자료인지 적습니다.
 
 ## 구조
 

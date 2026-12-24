@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '0 21 * * 0' # 한국 시간 월요일 06시. 일요일은 측정일이라 API 한도가 낮다.
+    - cron: '0 21 * * 0,1' # 한국 시간 월요일과 화요일 06시. 일요일은 측정일이라 API 한도가 낮다.
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,7 +32,8 @@ jobs:
       - name: 새 측정 주 받기
         env:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
-        run: npm run collect
+        # 수집이 실패해도 저장해 둔 자료로 사이트는 올린다.
+        run: npm run collect || echo "::warning::GenRank.com 수집에 실패했습니다. 저장해 둔 자료로 만듭니다."
       - name: 받은 자료 저장
         run: |
           git config user.name "github-actions[bot]"
