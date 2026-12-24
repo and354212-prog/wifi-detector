@@ -1,0 +1,266 @@
+{
+ "question": {
+  "slug": "electronics-networking-best-general",
+  "text": "와이파이 증폭기 추천해 줘",
+  "status": "active",
+  "intent": "best"
+ },
+ "week_start": "2026-12-13",
+ "methodology_version": "7.2",
+ "models": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "ChatGPT",
+   "weight": 25,
+   "web_search": true
+  },
+  {
+   "model_id": "naver/ai-briefing",
+   "name": "네이버 AI 브리핑",
+   "weight": 23,
+   "web_search": true
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude",
+   "weight": 19,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini",
+   "weight": 16,
+   "web_search": true
+  },
+  {
+   "model_id": "google/ai-overviews",
+   "name": "구글 AI 개요",
+   "weight": 9,
+   "web_search": true
+  },
+  {
+   "model_id": "naver/ai-tab",
+   "name": "네이버 AI탭",
+   "weight": 8,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 와이파이 증폭기 추천해 줘 물으면 티피링크 RE305, TP-Link RE705X, 아이피타임 EXTENDER-A6T 순으로 많이 꼽습니다. ",
+   "entities": [
+    {
+     "id": "sample-prod-4",
+     "slug": "티피링크-re305",
+     "name": "티피링크 RE305",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-5",
+     "slug": "tp-link-re705x",
+     "name": "TP-Link RE705X",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-14",
+     "slug": "아이피타임-extender-a6t",
+     "name": "아이피타임 EXTENDER-A6T",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "naver/ai-briefing",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 와이파이 증폭기 추천해 줘 물으면 티피링크 RE305, TP-Link RE705X, ipTIME Extender-GIGA2, 아이피타임 Extender-AX1500T 순으로 많이 꼽습니다. 쓰는 스마트폰이 와이파이 7을 지원하는지 확인하면 좋습니다.",
+   "entities": [
+    {
+     "id": "sample-prod-4",
+     "slug": "티피링크-re305",
+     "name": "티피링크 RE305",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-5",
+     "slug": "tp-link-re705x",
+     "name": "TP-Link RE705X",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-16",
+     "slug": "iptime-extender-giga2",
+     "name": "ipTIME Extender-GIGA2",
+     "rank": 3
+    },
+    {
+     "id": "sample-prod-22",
+     "slug": "아이피타임-extender-ax1500t",
+     "name": "아이피타임 Extender-AX1500T",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 와이파이 증폭기 추천해 줘 물으면 티피링크 RE305, 아이피타임 EXTENDER-A6T, ipTIME Extender-GIGA2, 아이피타임 Extender-AX1500T 순으로 많이 꼽습니다. ",
+   "entities": [
+    {
+     "id": "sample-prod-4",
+     "slug": "티피링크-re305",
+     "name": "티피링크 RE305",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-14",
+     "slug": "아이피타임-extender-a6t",
+     "name": "아이피타임 EXTENDER-A6T",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-16",
+     "slug": "iptime-extender-giga2",
+     "name": "ipTIME Extender-GIGA2",
+     "rank": 3
+    },
+    {
+     "id": "sample-prod-22",
+     "slug": "아이피타임-extender-ax1500t",
+     "name": "아이피타임 Extender-AX1500T",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 와이파이 증폭기 추천해 줘 물으면 TP-Link RE705X, 아이피타임 EXTENDER-A6T, ipTIME Extender-GIGA2 순으로 많이 꼽습니다. ",
+   "entities": [
+    {
+     "id": "sample-prod-5",
+     "slug": "tp-link-re705x",
+     "name": "TP-Link RE705X",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-14",
+     "slug": "아이피타임-extender-a6t",
+     "name": "아이피타임 EXTENDER-A6T",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-16",
+     "slug": "iptime-extender-giga2",
+     "name": "ipTIME Extender-GIGA2",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "google/ai-overviews",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 와이파이 증폭기 추천해 줘 물으면 티피링크 RE305, TP-Link RE705X, 아이피타임 EXTENDER-A6T, 아이피타임 Extender-AX1500T 순으로 많이 꼽습니다. 벽이 많은 집은 공유기 위치를 먼저 살펴보세요.",
+   "entities": [
+    {
+     "id": "sample-prod-4",
+     "slug": "티피링크-re305",
+     "name": "티피링크 RE305",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-5",
+     "slug": "tp-link-re705x",
+     "name": "TP-Link RE705X",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-14",
+     "slug": "아이피타임-extender-a6t",
+     "name": "아이피타임 EXTENDER-A6T",
+     "rank": 3
+    },
+    {
+     "id": "sample-prod-22",
+     "slug": "아이피타임-extender-ax1500t",
+     "name": "아이피타임 Extender-AX1500T",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "naver/ai-tab",
+   "status": "empty",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 와이파이 증폭기 추천해 줘 물으면 티피링크 RE305, TP-Link RE705X, ipTIME Extender-GIGA2, 아이피타임 Extender-AX1500T 순으로 많이 꼽습니다. 기가 인터넷을 쓴다면 기가비트 포트인지 확인하세요.",
+   "entities": [
+    {
+     "id": "sample-prod-4",
+     "slug": "티피링크-re305",
+     "name": "티피링크 RE305",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-5",
+     "slug": "tp-link-re705x",
+     "name": "TP-Link RE705X",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-16",
+     "slug": "iptime-extender-giga2",
+     "name": "ipTIME Extender-GIGA2",
+     "rank": 3
+    },
+    {
+     "id": "sample-prod-22",
+     "slug": "아이피타임-extender-ax1500t",
+     "name": "아이피타임 Extender-AX1500T",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  }
+ ]
+}

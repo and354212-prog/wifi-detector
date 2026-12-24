@@ -1,0 +1,16 @@
+{
+ "week": "2026-12-20",
+ "weeks": [
+  "2026-12-20",
+  "2026-12-13"
+ ],
+ "fetched_at": "2026-12-24T07:17:43.997Z",
+ "calls": 0,
+ "stale": null,
+ "api": "GenRank.com API v2",
+ "categories": [
+  "products-electronics-networking",
+  "services-telecom-internet"
+ ],
+ "sample": true
+}

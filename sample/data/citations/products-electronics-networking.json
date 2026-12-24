@@ -1,0 +1,46 @@
+{
+ "category": {
+  "key": "products-electronics-networking",
+  "name_ko": "공유기 및 네트워크 기기",
+  "name_en": "products-electronics-networking",
+  "name_ja": null,
+  "level": 3,
+  "geo_mode": "country"
+ },
+ "week_start": "2026-12-20",
+ "weeks": [
+  "2026-12-20"
+ ],
+ "domains": [
+  {
+   "domain": "iptime.com",
+   "type": "other",
+   "responses": 10
+  },
+  {
+   "domain": "blog.naver.com",
+   "type": "other",
+   "responses": 8
+  },
+  {
+   "domain": "tilnote.io",
+   "type": "other",
+   "responses": 5
+  },
+  {
+   "domain": "product.shopping.naver.com",
+   "type": "other",
+   "responses": 4
+  },
+  {
+   "domain": "tp-link.com",
+   "type": "other",
+   "responses": 4
+  },
+  {
+   "domain": "youtube.com",
+   "type": "other",
+   "responses": 4
+  }
+ ]
+}

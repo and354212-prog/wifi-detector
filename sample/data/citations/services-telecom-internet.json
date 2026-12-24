@@ -1,0 +1,15 @@
+{
+ "category": {
+  "key": "services-telecom-internet",
+  "name_ko": "인터넷 및 IPTV",
+  "name_en": "services-telecom-internet",
+  "name_ja": null,
+  "level": 3,
+  "geo_mode": "country"
+ },
+ "week_start": "2026-12-20",
+ "weeks": [
+  "2026-12-20"
+ ],
+ "domains": []
+}

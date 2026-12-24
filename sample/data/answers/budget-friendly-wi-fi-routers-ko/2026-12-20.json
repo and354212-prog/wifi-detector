@@ -1,0 +1,278 @@
+{
+ "question": {
+  "slug": "budget-friendly-wi-fi-routers-ko",
+  "text": "가성비 좋은 와이파이 공유기는?",
+  "status": "active",
+  "intent": "best"
+ },
+ "week_start": "2026-12-20",
+ "methodology_version": "7.2",
+ "models": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "ChatGPT",
+   "weight": 25,
+   "web_search": true
+  },
+  {
+   "model_id": "naver/ai-briefing",
+   "name": "네이버 AI 브리핑",
+   "weight": 23,
+   "web_search": true
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude",
+   "weight": 19,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini",
+   "weight": 16,
+   "web_search": true
+  },
+  {
+   "model_id": "google/ai-overviews",
+   "name": "구글 AI 개요",
+   "weight": 9,
+   "web_search": true
+  },
+  {
+   "model_id": "naver/ai-tab",
+   "name": "네이버 AI탭",
+   "weight": 8,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 가성비 좋은 와이파이 공유기는 물으면 ipTIME BE3600plus, ipTIME AX3000PLUS, ipTIME AX3000SE 순으로 많이 꼽습니다. 벽이 많은 집은 공유기 위치를 먼저 살펴보세요.",
+   "entities": [
+    {
+     "id": "sample-prod-3",
+     "slug": "iptime-be3600plus",
+     "name": "ipTIME BE3600plus",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-7",
+     "slug": "iptime-ax3000plus",
+     "name": "ipTIME AX3000PLUS",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-8",
+     "slug": "iptime-ax3000se",
+     "name": "ipTIME AX3000SE",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "naver/ai-briefing",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 가성비 좋은 와이파이 공유기는 물으면 ipTIME BE3600plus, ipTIME AX3000PLUS, TP-Link Archer AX73, TP-Link BE550 순으로 많이 꼽습니다. 기가 인터넷을 쓴다면 기가비트 포트인지 확인하세요.",
+   "entities": [
+    {
+     "id": "sample-prod-3",
+     "slug": "iptime-be3600plus",
+     "name": "ipTIME BE3600plus",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-7",
+     "slug": "iptime-ax3000plus",
+     "name": "ipTIME AX3000PLUS",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-9",
+     "slug": "tp-link-archer-ax73",
+     "name": "TP-Link Archer AX73",
+     "rank": 3
+    },
+    {
+     "id": "sample-prod-10",
+     "slug": "tp-link-be550",
+     "name": "TP-Link BE550",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 가성비 좋은 와이파이 공유기는 물으면 ipTIME BE3600plus, ipTIME AX3000SE, TP-Link Archer AX73, TP-Link BE550, ipTIME AX3000M 순으로 많이 꼽습니다. ",
+   "entities": [
+    {
+     "id": "sample-prod-3",
+     "slug": "iptime-be3600plus",
+     "name": "ipTIME BE3600plus",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-8",
+     "slug": "iptime-ax3000se",
+     "name": "ipTIME AX3000SE",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-9",
+     "slug": "tp-link-archer-ax73",
+     "name": "TP-Link Archer AX73",
+     "rank": 3
+    },
+    {
+     "id": "sample-prod-10",
+     "slug": "tp-link-be550",
+     "name": "TP-Link BE550",
+     "rank": 4
+    },
+    {
+     "id": "sample-prod-12",
+     "slug": "iptime-ax3000m",
+     "name": "ipTIME AX3000M",
+     "rank": 5
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 가성비 좋은 와이파이 공유기는 물으면 ipTIME AX3000PLUS, ipTIME AX3000SE, TP-Link Archer AX73 순으로 많이 꼽습니다. 쓰는 스마트폰이 와이파이 7을 지원하는지 확인하면 좋습니다.",
+   "entities": [
+    {
+     "id": "sample-prod-7",
+     "slug": "iptime-ax3000plus",
+     "name": "ipTIME AX3000PLUS",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-8",
+     "slug": "iptime-ax3000se",
+     "name": "ipTIME AX3000SE",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-9",
+     "slug": "tp-link-archer-ax73",
+     "name": "TP-Link Archer AX73",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "google/ai-overviews",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 가성비 좋은 와이파이 공유기는 물으면 ipTIME BE3600plus, ipTIME AX3000PLUS, ipTIME AX3000SE, TP-Link BE550 순으로 많이 꼽습니다. ",
+   "entities": [
+    {
+     "id": "sample-prod-3",
+     "slug": "iptime-be3600plus",
+     "name": "ipTIME BE3600plus",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-7",
+     "slug": "iptime-ax3000plus",
+     "name": "ipTIME AX3000PLUS",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-8",
+     "slug": "iptime-ax3000se",
+     "name": "ipTIME AX3000SE",
+     "rank": 3
+    },
+    {
+     "id": "sample-prod-10",
+     "slug": "tp-link-be550",
+     "name": "TP-Link BE550",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "naver/ai-tab",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. 가성비 좋은 와이파이 공유기는 물으면 ipTIME BE3600plus, ipTIME AX3000PLUS, TP-Link Archer AX73, TP-Link BE550, 아이피타임 AX3004R 순으로 많이 꼽습니다. ",
+   "entities": [
+    {
+     "id": "sample-prod-3",
+     "slug": "iptime-be3600plus",
+     "name": "ipTIME BE3600plus",
+     "rank": 1
+    },
+    {
+     "id": "sample-prod-7",
+     "slug": "iptime-ax3000plus",
+     "name": "ipTIME AX3000PLUS",
+     "rank": 2
+    },
+    {
+     "id": "sample-prod-9",
+     "slug": "tp-link-archer-ax73",
+     "name": "TP-Link Archer AX73",
+     "rank": 3
+    },
+    {
+     "id": "sample-prod-10",
+     "slug": "tp-link-be550",
+     "name": "TP-Link BE550",
+     "rank": 4
+    },
+    {
+     "id": "sample-prod-11",
+     "slug": "아이피타임-ax3004r",
+     "name": "아이피타임 AX3004R",
+     "rank": 5
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  }
+ ]
+}

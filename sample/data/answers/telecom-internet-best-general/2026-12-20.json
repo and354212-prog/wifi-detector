@@ -1,0 +1,218 @@
+{
+ "question": {
+  "slug": "telecom-internet-best-general",
+  "text": "IPTV 채널이랑 콘텐츠 제일 좋은 곳 어디야?",
+  "status": "active",
+  "intent": "best"
+ },
+ "week_start": "2026-12-20",
+ "methodology_version": "7.2",
+ "models": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "ChatGPT",
+   "weight": 25,
+   "web_search": true
+  },
+  {
+   "model_id": "naver/ai-briefing",
+   "name": "네이버 AI 브리핑",
+   "weight": 23,
+   "web_search": true
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude",
+   "weight": 19,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini",
+   "weight": 16,
+   "web_search": true
+  },
+  {
+   "model_id": "google/ai-overviews",
+   "name": "구글 AI 개요",
+   "weight": 9,
+   "web_search": true
+  },
+  {
+   "model_id": "naver/ai-tab",
+   "name": "네이버 AI탭",
+   "weight": 8,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. IPTV 채널이랑 콘텐츠 제일 좋은 곳 어디야 물으면 KT 지니 TV, U+tv, SK B tv 순으로 많이 꼽습니다. 벽이 많은 집은 공유기 위치를 먼저 살펴보세요.",
+   "entities": [
+    {
+     "id": "sample-serv-4",
+     "slug": "kt-지니-tv",
+     "name": "KT 지니 TV",
+     "rank": 1
+    },
+    {
+     "id": "sample-serv-5",
+     "slug": "u+tv",
+     "name": "U+tv",
+     "rank": 2
+    },
+    {
+     "id": "sample-serv-9",
+     "slug": "sk-b-tv",
+     "name": "SK B tv",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "naver/ai-briefing",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. IPTV 채널이랑 콘텐츠 제일 좋은 곳 어디야 물으면 KT 지니 TV, U+tv 순으로 많이 꼽습니다. 기가 인터넷을 쓴다면 기가비트 포트인지 확인하세요.",
+   "entities": [
+    {
+     "id": "sample-serv-4",
+     "slug": "kt-지니-tv",
+     "name": "KT 지니 TV",
+     "rank": 1
+    },
+    {
+     "id": "sample-serv-5",
+     "slug": "u+tv",
+     "name": "U+tv",
+     "rank": 2
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. IPTV 채널이랑 콘텐츠 제일 좋은 곳 어디야 물으면 KT 지니 TV, SK B tv 순으로 많이 꼽습니다. ",
+   "entities": [
+    {
+     "id": "sample-serv-4",
+     "slug": "kt-지니-tv",
+     "name": "KT 지니 TV",
+     "rank": 1
+    },
+    {
+     "id": "sample-serv-9",
+     "slug": "sk-b-tv",
+     "name": "SK B tv",
+     "rank": 2
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. IPTV 채널이랑 콘텐츠 제일 좋은 곳 어디야 물으면 U+tv, SK B tv 순으로 많이 꼽습니다. 쓰는 스마트폰이 와이파이 7을 지원하는지 확인하면 좋습니다.",
+   "entities": [
+    {
+     "id": "sample-serv-5",
+     "slug": "u+tv",
+     "name": "U+tv",
+     "rank": 1
+    },
+    {
+     "id": "sample-serv-9",
+     "slug": "sk-b-tv",
+     "name": "SK B tv",
+     "rank": 2
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "google/ai-overviews",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. IPTV 채널이랑 콘텐츠 제일 좋은 곳 어디야 물으면 KT 지니 TV, U+tv, SK B tv 순으로 많이 꼽습니다. ",
+   "entities": [
+    {
+     "id": "sample-serv-4",
+     "slug": "kt-지니-tv",
+     "name": "KT 지니 TV",
+     "rank": 1
+    },
+    {
+     "id": "sample-serv-5",
+     "slug": "u+tv",
+     "name": "U+tv",
+     "rank": 2
+    },
+    {
+     "id": "sample-serv-9",
+     "slug": "sk-b-tv",
+     "name": "SK B tv",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  },
+  {
+   "model_id": "naver/ai-tab",
+   "status": "ok",
+   "response_text": "화면 시험용으로 지은 견본 답변입니다. IPTV 채널이랑 콘텐츠 제일 좋은 곳 어디야 물으면 KT 지니 TV, U+tv 순으로 많이 꼽습니다. ",
+   "entities": [
+    {
+     "id": "sample-serv-4",
+     "slug": "kt-지니-tv",
+     "name": "KT 지니 TV",
+     "rank": 1
+    },
+    {
+     "id": "sample-serv-5",
+     "slug": "u+tv",
+     "name": "U+tv",
+     "rank": 2
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.genrank.com/",
+     "domain": "genrank.com",
+     "title": "견본 출처"
+    }
+   ]
+  }
+ ]
+}

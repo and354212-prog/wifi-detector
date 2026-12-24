@@ -1,0 +1,97 @@
+{
+ "category": {
+  "key": "services-telecom-internet",
+  "name_ko": "인터넷 및 IPTV",
+  "name_en": "services-telecom-internet",
+  "name_ja": null,
+  "level": 3,
+  "geo_mode": "country"
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 34,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "sample-serv-1",
+   "slug": "kt",
+   "name": "KT",
+   "rank": 1,
+   "score": 170.3,
+   "previous_rank": 2
+  },
+  {
+   "id": "sample-serv-2",
+   "slug": "sk브로드밴드",
+   "name": "SK브로드밴드",
+   "rank": 2,
+   "score": 154.5,
+   "previous_rank": 2
+  },
+  {
+   "id": "sample-serv-3",
+   "slug": "lg유플러스",
+   "name": "LG유플러스",
+   "rank": 3,
+   "score": 144.3,
+   "previous_rank": 3
+  },
+  {
+   "id": "sample-serv-4",
+   "slug": "kt-지니-tv",
+   "name": "KT 지니 TV",
+   "rank": 4,
+   "score": 87.1,
+   "previous_rank": 4
+  },
+  {
+   "id": "sample-serv-5",
+   "slug": "u+tv",
+   "name": "U+tv",
+   "rank": 5,
+   "score": 73.7,
+   "previous_rank": 5
+  },
+  {
+   "id": "sample-serv-6",
+   "slug": "lg헬로비전",
+   "name": "LG헬로비전",
+   "rank": 6,
+   "score": 67,
+   "previous_rank": 7
+  },
+  {
+   "id": "sample-serv-7",
+   "slug": "딜라이브",
+   "name": "딜라이브",
+   "rank": 7,
+   "score": 52.3,
+   "previous_rank": 7
+  },
+  {
+   "id": "sample-serv-8",
+   "slug": "kt스카이라이프",
+   "name": "KT스카이라이프",
+   "rank": 8,
+   "score": 43.4,
+   "previous_rank": 8
+  },
+  {
+   "id": "sample-serv-9",
+   "slug": "sk-b-tv",
+   "name": "SK B tv",
+   "rank": 9,
+   "score": 39.8,
+   "previous_rank": 9
+  },
+  {
+   "id": "sample-serv-10",
+   "slug": "sk텔레콤",
+   "name": "SK텔레콤",
+   "rank": 10,
+   "score": 27.2,
+   "previous_rank": 10
+  }
+ ]
+}

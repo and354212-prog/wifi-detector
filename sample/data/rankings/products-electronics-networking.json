@@ -1,0 +1,257 @@
+{
+ "category": {
+  "key": "products-electronics-networking",
+  "name_ko": "공유기 및 네트워크 기기",
+  "name_en": "products-electronics-networking",
+  "name_ja": null,
+  "level": 3,
+  "geo_mode": "country"
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 50,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "sample-prod-1",
+   "slug": "tp-link-deco-be63",
+   "name": "TP-Link Deco BE63",
+   "rank": 1,
+   "score": 49,
+   "previous_rank": 2
+  },
+  {
+   "id": "sample-prod-2",
+   "slug": "deco-x50",
+   "name": "Deco X50",
+   "rank": 2,
+   "score": 47,
+   "previous_rank": 2
+  },
+  {
+   "id": "sample-prod-3",
+   "slug": "iptime-be3600plus",
+   "name": "ipTIME BE3600plus",
+   "rank": 3,
+   "score": 44.7,
+   "previous_rank": 3
+  },
+  {
+   "id": "sample-prod-4",
+   "slug": "티피링크-re305",
+   "name": "티피링크 RE305",
+   "rank": 4,
+   "score": 40.2,
+   "previous_rank": 4
+  },
+  {
+   "id": "sample-prod-5",
+   "slug": "tp-link-re705x",
+   "name": "TP-Link RE705X",
+   "rank": 5,
+   "score": 36.7,
+   "previous_rank": 5
+  },
+  {
+   "id": "sample-prod-6",
+   "slug": "tp-link-deco-be65",
+   "name": "TP-Link Deco BE65",
+   "rank": 6,
+   "score": 35.6,
+   "previous_rank": 7
+  },
+  {
+   "id": "sample-prod-7",
+   "slug": "iptime-ax3000plus",
+   "name": "ipTIME AX3000PLUS",
+   "rank": 7,
+   "score": 33.8,
+   "previous_rank": 7
+  },
+  {
+   "id": "sample-prod-8",
+   "slug": "iptime-ax3000se",
+   "name": "ipTIME AX3000SE",
+   "rank": 8,
+   "score": 31.3,
+   "previous_rank": 8
+  },
+  {
+   "id": "sample-prod-9",
+   "slug": "tp-link-archer-ax73",
+   "name": "TP-Link Archer AX73",
+   "rank": 9,
+   "score": 30.9,
+   "previous_rank": 9
+  },
+  {
+   "id": "sample-prod-10",
+   "slug": "tp-link-be550",
+   "name": "TP-Link BE550",
+   "rank": 10,
+   "score": 28,
+   "previous_rank": 10
+  },
+  {
+   "id": "sample-prod-11",
+   "slug": "아이피타임-ax3004r",
+   "name": "아이피타임 AX3004R",
+   "rank": 11,
+   "score": 26.3,
+   "previous_rank": 12
+  },
+  {
+   "id": "sample-prod-12",
+   "slug": "iptime-ax3000m",
+   "name": "ipTIME AX3000M",
+   "rank": 12,
+   "score": 25,
+   "previous_rank": 12
+  },
+  {
+   "id": "sample-prod-13",
+   "slug": "ax3000q",
+   "name": "AX3000Q",
+   "rank": 13,
+   "score": 24.4,
+   "previous_rank": 13
+  },
+  {
+   "id": "sample-prod-14",
+   "slug": "아이피타임-extender-a6t",
+   "name": "아이피타임 EXTENDER-A6T",
+   "rank": 14,
+   "score": 24.3,
+   "previous_rank": 14
+  },
+  {
+   "id": "sample-prod-15",
+   "slug": "amazon-eero-pro-7",
+   "name": "Amazon eero Pro 7",
+   "rank": 15,
+   "score": 24.2,
+   "previous_rank": 15
+  },
+  {
+   "id": "sample-prod-16",
+   "slug": "iptime-extender-giga2",
+   "name": "ipTIME Extender-GIGA2",
+   "rank": 16,
+   "score": 23.7,
+   "previous_rank": 17
+  },
+  {
+   "id": "sample-prod-17",
+   "slug": "iptime-be9400qca",
+   "name": "ipTIME BE9400QCA",
+   "rank": 17,
+   "score": 23,
+   "previous_rank": 17
+  },
+  {
+   "id": "sample-prod-18",
+   "slug": "be5100m",
+   "name": "BE5100M",
+   "rank": 18,
+   "score": 22.7,
+   "previous_rank": 18
+  },
+  {
+   "id": "sample-prod-19",
+   "slug": "tp-link-archer-ax12",
+   "name": "TP-Link Archer AX12",
+   "rank": 19,
+   "score": 21.8,
+   "previous_rank": 19
+  },
+  {
+   "id": "sample-prod-20",
+   "slug": "tp-link-archer-be230",
+   "name": "TP-Link Archer BE230",
+   "rank": 20,
+   "score": 21.8,
+   "previous_rank": 20
+  },
+  {
+   "id": "sample-prod-21",
+   "slug": "netgear-orbi-770",
+   "name": "Netgear Orbi 770",
+   "rank": 21,
+   "score": 20.5,
+   "previous_rank": 22
+  },
+  {
+   "id": "sample-prod-22",
+   "slug": "아이피타임-extender-ax1500t",
+   "name": "아이피타임 Extender-AX1500T",
+   "rank": 22,
+   "score": 20.5,
+   "previous_rank": 22
+  },
+  {
+   "id": "sample-prod-23",
+   "slug": "be5100plus",
+   "name": "BE5100plus",
+   "rank": 23,
+   "score": 19.8,
+   "previous_rank": 23
+  },
+  {
+   "id": "sample-prod-24",
+   "slug": "be7200m",
+   "name": "BE7200M",
+   "rank": 24,
+   "score": 18.6,
+   "previous_rank": 24
+  },
+  {
+   "id": "sample-prod-25",
+   "slug": "tp-link-deco-xe75",
+   "name": "TP-Link Deco XE75",
+   "rank": 25,
+   "score": 17.7,
+   "previous_rank": 25
+  },
+  {
+   "id": "sample-prod-26",
+   "slug": "티피링크-archer-be3600",
+   "name": "티피링크 Archer BE3600",
+   "rank": 26,
+   "score": 17,
+   "previous_rank": 27
+  },
+  {
+   "id": "sample-prod-27",
+   "slug": "티피링크-archer-ax53",
+   "name": "티피링크 Archer AX53",
+   "rank": 27,
+   "score": 16.5,
+   "previous_rank": 27
+  },
+  {
+   "id": "sample-prod-28",
+   "slug": "iptime-ax8004m",
+   "name": "ipTIME AX8004M",
+   "rank": 28,
+   "score": 16.1,
+   "previous_rank": 28
+  },
+  {
+   "id": "sample-prod-29",
+   "slug": "iptime-ax2004t",
+   "name": "ipTIME AX2004T",
+   "rank": 29,
+   "score": 14.6,
+   "previous_rank": 29
+  },
+  {
+   "id": "sample-prod-30",
+   "slug": "tp-link-archer-be900",
+   "name": "TP-Link Archer BE900",
+   "rank": 30,
+   "score": 14.3,
+   "previous_rank": 30
+  }
+ ]
+}

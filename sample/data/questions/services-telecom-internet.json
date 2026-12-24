@@ -1,0 +1,53 @@
+{
+ "category": {
+  "key": "services-telecom-internet",
+  "name_ko": "인터넷 및 IPTV",
+  "name_en": "services-telecom-internet",
+  "name_ja": null,
+  "level": 3,
+  "geo_mode": "country"
+ },
+ "total": 4,
+ "questions": [
+  {
+   "id": "sample-q-0",
+   "slug": "telecom-best-general-3",
+   "text": "집 인터넷 설치하려는데 어느 통신사가 좋아?",
+   "intent": "best",
+   "status": "active",
+   "region_id": null,
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9
+  },
+  {
+   "id": "sample-q-1",
+   "slug": "telecom-internet-best-general-2",
+   "text": "기가 인터넷 속도 안정적인 곳 어디가 좋아?",
+   "intent": "best",
+   "status": "active",
+   "region_id": null,
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9
+  },
+  {
+   "id": "sample-q-2",
+   "slug": "telecom-internet-transactional-general",
+   "text": "요금 저렴한 케이블 인터넷 업체 추천해 줘",
+   "intent": "best",
+   "status": "active",
+   "region_id": null,
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9
+  },
+  {
+   "id": "sample-q-3",
+   "slug": "telecom-internet-best-general",
+   "text": "IPTV 채널이랑 콘텐츠 제일 좋은 곳 어디야?",
+   "intent": "best",
+   "status": "active",
+   "region_id": null,
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9
+  }
+ ]
+}

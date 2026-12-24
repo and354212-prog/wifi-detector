@@ -1,0 +1,53 @@
+{
+ "category": {
+  "key": "products-electronics-networking",
+  "name_ko": "공유기 및 네트워크 기기",
+  "name_en": "products-electronics-networking",
+  "name_ja": null,
+  "level": 3,
+  "geo_mode": "country"
+ },
+ "total": 4,
+ "questions": [
+  {
+   "id": "sample-q-0",
+   "slug": "budget-friendly-wi-fi-routers-ko",
+   "text": "가성비 좋은 와이파이 공유기는?",
+   "intent": "best",
+   "status": "active",
+   "region_id": null,
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9
+  },
+  {
+   "id": "sample-q-1",
+   "slug": "wi-fi-routers-overall-ko",
+   "text": "가장 좋은 와이파이 공유기는?",
+   "intent": "best",
+   "status": "active",
+   "region_id": null,
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9
+  },
+  {
+   "id": "sample-q-2",
+   "slug": "electronics-networking-best-general",
+   "text": "와이파이 증폭기 추천해 줘",
+   "intent": "best",
+   "status": "active",
+   "region_id": null,
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9
+  },
+  {
+   "id": "sample-q-3",
+   "slug": "mesh-wi-fi-systems-large-homes-ko",
+   "text": "넓은 집에 좋은 메시 와이파이 시스템은?",
+   "intent": "best",
+   "status": "active",
+   "region_id": null,
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9
+  }
+ ]
+}
