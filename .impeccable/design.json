@@ -1,0 +1,405 @@
+{
+ "schemaVersion": 2,
+ "generatedAt": "2026-12-24T07:39:46+00:00",
+ "title": "Design System: 와이파이 탐지기",
+ "extensions": {
+  "colorMeta": {
+   "forest": {
+    "role": "primary",
+    "displayName": "숲색",
+    "canonical": "oklch(38.2% 0.061 164)",
+    "tonalRamp": [
+     "#000f07",
+     "#0f2b1f",
+     "#274a3b",
+     "#416c58",
+     "#628d79",
+     "#89af9d",
+     "#b1d2c2",
+     "#dbf6e8"
+    ]
+   },
+   "forest-deep": {
+    "role": "primary",
+    "displayName": "짙은 숲색",
+    "canonical": "oklch(30.3% 0.048 162)",
+    "tonalRamp": [
+     "#020f08",
+     "#152a20",
+     "#2f493c",
+     "#4a6959",
+     "#6b8b7a",
+     "#90ad9e",
+     "#b7d0c3",
+     "#dff5e9"
+    ]
+   },
+   "trail": {
+    "role": "secondary",
+    "displayName": "등산로 빨강",
+    "canonical": "oklch(53.4% 0.188 31)",
+    "tonalRamp": [
+     "#2a0000",
+     "#530000",
+     "#800500",
+     "#af2514",
+     "#d74e3a",
+     "#f67c68",
+     "#ffa895",
+     "#ffd4c3"
+    ]
+   },
+   "contour": {
+    "role": "tertiary",
+    "displayName": "등고선 흙색",
+    "canonical": "oklch(48.3% 0.095 60)",
+    "tonalRamp": [
+     "#1a0400",
+     "#3b1c00",
+     "#5f3710",
+     "#865428",
+     "#aa7549",
+     "#c99a74",
+     "#eac09f",
+     "#ffe7cb"
+    ]
+   },
+   "contour-line": {
+    "role": "tertiary",
+    "displayName": "등고선 줄",
+    "canonical": "oklch(69.9% 0.084 64)",
+    "tonalRamp": [
+     "#180600",
+     "#381e02",
+     "#5b3917",
+     "#80572e",
+     "#a4784f",
+     "#c49c78",
+     "#e5c2a3",
+     "#ffe9ce"
+    ]
+   },
+   "water": {
+    "role": "tertiary",
+    "displayName": "물 아래",
+    "canonical": "oklch(88.8% 0.043 232)",
+    "tonalRamp": [
+     "#020d14",
+     "#162831",
+     "#2f4551",
+     "#4a6674",
+     "#6a8796",
+     "#90a9b7",
+     "#b7cdd9",
+     "#dff2fc"
+    ]
+   },
+   "water-ink": {
+    "role": "tertiary",
+    "displayName": "물 위 글자",
+    "canonical": "oklch(42.9% 0.100 244)",
+    "tonalRamp": [
+     "#000c21",
+     "#002744",
+     "#11466a",
+     "#2a6692",
+     "#4d88b7",
+     "#78abd5",
+     "#a3cff3",
+     "#cff4ff"
+    ]
+   },
+   "low": {
+    "role": "tertiary",
+    "displayName": "낮은 들",
+    "canonical": "oklch(91.1% 0.064 131)",
+    "tonalRamp": [
+     "#060e01",
+     "#1d2912",
+     "#38482a",
+     "#556844",
+     "#768a64",
+     "#9aac8a",
+     "#bfcfb2",
+     "#e6f4db"
+    ]
+   },
+   "mid": {
+    "role": "tertiary",
+    "displayName": "중턱",
+    "canonical": "oklch(93.4% 0.086 110)",
+    "tonalRamp": [
+     "#0d0c00",
+     "#272700",
+     "#444513",
+     "#64652b",
+     "#85874c",
+     "#a7a976",
+     "#cbcda1",
+     "#f0f2cd"
+    ]
+   },
+   "high": {
+    "role": "tertiary",
+    "displayName": "능선",
+    "canonical": "oklch(88.4% 0.086 87)",
+    "tonalRamp": [
+     "#140900",
+     "#312300",
+     "#523f0d",
+     "#755e25",
+     "#977f47",
+     "#b8a372",
+     "#dac79e",
+     "#fcedca"
+    ]
+   },
+   "peak": {
+    "role": "tertiary",
+    "displayName": "봉우리",
+    "canonical": "oklch(78.7% 0.087 69)",
+    "tonalRamp": [
+     "#180600",
+     "#371f00",
+     "#5a3a11",
+     "#7f5829",
+     "#a2794a",
+     "#c29e75",
+     "#e3c3a0",
+     "#ffe9cc"
+    ]
+   },
+   "paper": {
+    "role": "neutral",
+    "displayName": "종이",
+    "canonical": "oklch(97.6% 0.012 133)",
+    "tonalRamp": [
+     "#0a0c09",
+     "#232622",
+     "#40433e",
+     "#5f635c",
+     "#80847d",
+     "#a3a6a0",
+     "#c7cac5",
+     "#edefeb"
+    ]
+   },
+   "sheet": {
+    "role": "neutral",
+    "displayName": "흰 면",
+    "canonical": "oklch(100.0% 0.000 90)",
+    "tonalRamp": [
+     "#0b0b0b",
+     "#252525",
+     "#424242",
+     "#616161",
+     "#828282",
+     "#a5a5a5",
+     "#c9c9c9",
+     "#eeeeee"
+    ]
+   },
+   "ink": {
+    "role": "neutral",
+    "displayName": "먹",
+    "canonical": "oklch(24.7% 0.028 159)",
+    "tonalRamp": [
+     "#060d09",
+     "#1d2822",
+     "#38463e",
+     "#55665c",
+     "#76877d",
+     "#9aaaa0",
+     "#bfcdc5",
+     "#e6f2eb"
+    ]
+   },
+   "ink-2": {
+    "role": "neutral",
+    "displayName": "옅은 먹",
+    "canonical": "oklch(42.6% 0.043 159)",
+    "tonalRamp": [
+     "#030e08",
+     "#182a20",
+     "#32483b",
+     "#4e6859",
+     "#6e8a7a",
+     "#93ac9d",
+     "#bacfc2",
+     "#e2f4e9"
+    ]
+   }
+  },
+  "typographyMeta": {
+   "display": {
+    "displayName": "산맥 명조",
+    "purpose": "첫 화면 제목과 판정 머리."
+   },
+   "headline": {
+    "displayName": "산맥 명조 작은 것",
+    "purpose": "구획 제목."
+   },
+   "title": {
+    "displayName": "굵은 고딕",
+    "purpose": "질문과 단계 제목."
+   },
+   "body": {
+    "displayName": "기기 고딕",
+    "purpose": "본문."
+   },
+   "label": {
+    "displayName": "고딕 라벨",
+    "purpose": "버튼, 요금제 칸, 표 머리."
+   },
+   "numeral": {
+    "displayName": "표고 숫자",
+    "purpose": "잰 값과 센 숫자."
+   }
+  },
+  "shadows": [],
+  "motion": [
+   {
+    "name": "peg-drop",
+    "value": "0.35s cubic-bezier(0.16, 1, 0.3, 1)",
+    "purpose": "방을 기록할 때 삼각점이 떨어져 박힌다. 움직임 줄이기 설정에서는 끈다."
+   },
+   {
+    "name": "press",
+    "value": "translateY(1px)",
+    "purpose": "버튼이 눌릴 때 1픽셀 내려간다."
+   }
+  ],
+  "breakpoints": [
+   {
+    "name": "table-compact",
+    "value": "48rem"
+   },
+   {
+    "name": "two-column",
+    "value": "60rem"
+   }
+  ]
+ },
+ "components": [
+  {
+   "name": "으뜸 버튼",
+   "kind": "button",
+   "refersTo": "button-primary",
+   "description": "한 화면에 하나. 재기 시작처럼 그 화면의 한 가지 일을 연다.",
+   "html": "<button class=\"ds-btn-primary\">재기 시작</button>",
+   "css": ".ds-btn-primary { font-family: -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Noto Sans KR\", sans-serif; font-weight: 700; font-size: 1.0625rem; min-height: 3.5rem; padding: 0 1.4rem; border-radius: 6px; border: 1px solid #1f4d3a; background: #1f4d3a; color: #fff; cursor: pointer; } .ds-btn-primary:hover { background: #153627; } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 3px solid #0b5482; outline-offset: 3px; }"
+  },
+  {
+   "name": "버금 버튼",
+   "kind": "button",
+   "refersTo": "button-secondary",
+   "description": "다시 재기, 그림 저장 같은 곁 동작.",
+   "html": "<button class=\"ds-btn-secondary\">다시 재기</button>",
+   "css": ".ds-btn-secondary { font-family: -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Noto Sans KR\", sans-serif; font-weight: 700; font-size: 0.9375rem; min-height: 2.75rem; padding: 0 0.9rem; border-radius: 6px; border: 1px solid #15251c; background: #fff; color: #15251c; cursor: pointer; } .ds-btn-secondary:hover { background: #d3ebbf; } .ds-btn-secondary:active { transform: translateY(1px); } .ds-btn-secondary:focus-visible { outline: 3px solid #0b5482; outline-offset: 3px; }"
+  },
+  {
+   "name": "방 이름 버튼",
+   "kind": "chip",
+   "refersTo": "room-chip",
+   "description": "그 방에 서서 누르면 잰 값이 붙고 바탕이 그 속도의 고도 색이 된다.",
+   "html": "<button class=\"ds-room\">거실</button> <button class=\"ds-room ds-room-low\">작은방 <b>11</b></button>",
+   "css": ".ds-room { font-family: -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Noto Sans KR\", sans-serif; font-weight: 600; font-size: 0.9375rem; min-height: 3rem; padding: 0.4rem 0.85rem; border: 1px solid #15251c; border-radius: 6px; background: #fff; color: #15251c; cursor: pointer; } .ds-room:hover { background: #d3ebbf; } .ds-room-low { background: #d3ebbf; } .ds-room b { font-family: \"Pyogo\", \"Barlow Condensed\", sans-serif; font-weight: 600; font-size: 1.125rem; margin-left: 0.4rem; } .ds-room:focus-visible { outline: 3px solid #0b5482; outline-offset: 3px; }"
+  },
+  {
+   "name": "요금제 칸",
+   "kind": "input",
+   "refersTo": "segment",
+   "description": "서로 붙은 칸에서 하나를 고른다. 고른 칸은 숲색으로 채운다.",
+   "html": "<span class=\"ds-seg\"><span class=\"ds-seg-on\">모름</span><span>100메가</span><span>500메가</span><span>1기가</span></span>",
+   "css": ".ds-seg { display: inline-flex; font-family: -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Noto Sans KR\", sans-serif; font-weight: 600; font-size: 0.9375rem; } .ds-seg span { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1rem; border: 1px solid #15251c; margin-right: -1px; background: #fff; color: #15251c; } .ds-seg span:first-child { border-radius: 6px 0 0 6px; } .ds-seg span:last-child { border-radius: 0 6px 6px 0; } .ds-seg .ds-seg-on { background: #1f4d3a; color: #fff; }"
+  },
+  {
+   "name": "종류 꼬리표",
+   "kind": "chip",
+   "refersTo": "tag",
+   "description": "제품 종류. 메시는 낮은 들, 증폭기는 중턱, 공유기는 능선 색.",
+   "html": "<span class=\"ds-tag ds-tag-mesh\">메시</span> <span class=\"ds-tag ds-tag-ext\">증폭기</span> <span class=\"ds-tag ds-tag-router\">공유기</span>",
+   "css": ".ds-tag { font-family: -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Noto Sans KR\", sans-serif; display: inline-block; font-size: 0.8125rem; font-weight: 600; padding: 0.1rem 0.45rem; border: 1px solid #15251c; border-radius: 3px; color: #15251c; } .ds-tag-mesh { background: #d3ebbf; } .ds-tag-ext { background: #ecefac; } .ds-tag-router { background: #f1d697; }"
+  },
+  {
+   "name": "머리띠",
+   "kind": "nav",
+   "refersTo": "nav-bar",
+   "description": "숲색 띠에 명조 이름과 메뉴 셋. 지금 있는 쪽은 능선 색 밑줄.",
+   "html": "<div class=\"ds-bar\"><b>와이파이 탐지기</b><span><a class=\"ds-on\">AI 추천</a><a>찾은 것</a><a>재는 법</a></span></div>",
+   "css": ".ds-bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3.5rem; padding: 0 1rem; background: #1f4d3a; color: #fff; font-family: -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Noto Sans KR\", sans-serif; } .ds-bar b { font-family: \"Sanmaek\", \"Nanum Myeongjo\", serif; font-weight: 800; font-size: 1.25rem; } .ds-bar a { font-size: 0.9375rem; padding: 0.85rem 0.35rem; margin-left: 0.5rem; border-bottom: 3px solid transparent; } .ds-bar a:hover, .ds-bar .ds-on { border-bottom-color: #f1d697; }"
+  },
+  {
+   "name": "판정 머리",
+   "kind": "custom",
+   "refersTo": "plate",
+   "description": "가장 느린 방의 고도 색을 꽉 채운 띠에 한 문장 판정.",
+   "html": "<div class=\"ds-verdict\"><h2>범인은 공유기가 아니라 자리입니다</h2><p>공유기 옆에서는 412메가가 나오는데 작은방에서는 11메가로 떨어집니다.</p></div>",
+   "css": ".ds-verdict { background: #d3ebbf; color: #15251c; padding: 1.5rem; } .ds-verdict h2 { margin: 0; font-family: \"Sanmaek\", \"Nanum Myeongjo\", serif; font-weight: 800; font-size: 1.9rem; line-height: 1.25; letter-spacing: -0.01em; } .ds-verdict p { margin: 0.75rem 0 0; font-family: -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Noto Sans KR\", sans-serif; font-size: 1.0625rem; line-height: 1.65; }"
+  },
+  {
+   "name": "속도 고도표",
+   "kind": "custom",
+   "refersTo": "plate",
+   "description": "서명. 고도 색 다섯 단, 등고선 숫자, 붉은 점선 길, 삼각점, 이중 도곽.",
+   "html": "<div class=\"ds-plate\"><svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"속도 고도표 축소판\"><rect x=\"4\" y=\"4\" width=\"232\" height=\"18\" fill=\"#deb07c\"/><rect x=\"4\" y=\"22\" width=\"232\" height=\"24\" fill=\"#f1d697\"/><rect x=\"4\" y=\"46\" width=\"232\" height=\"22\" fill=\"#ecefac\"/><rect x=\"4\" y=\"68\" width=\"232\" height=\"24\" fill=\"#d3ebbf\"/><rect x=\"4\" y=\"92\" width=\"232\" height=\"24\" fill=\"#bfe0f2\"/><path d=\"M4 22H236M4 46H236M4 68H236M4 92H236\" stroke=\"#c39366\" fill=\"none\"/><path d=\"M40 16C80 18 110 30 140 60S180 96 204 98\" stroke=\"#c22d1a\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M34 16l6-10 6 10z M198 98l6-10 6 10z\" fill=\"#fff\" stroke=\"#15251c\" stroke-width=\"1.5\"/></svg></div>",
+   "css": ".ds-plate { border: 1px solid #15251c; outline: 1px solid #15251c; outline-offset: 3px; margin: 4px; background: #fff; line-height: 0; max-width: 22rem; } .ds-plate svg { display: block; width: 100%; height: auto; }"
+  }
+ ],
+ "narrative": {
+  "northStar": "걸어서 그리는 속도 고도표",
+  "overview": "이 화면은 국토 지형도와 등산 지도에서 글자와 색과 밀도와 고도 단면 하나를 빌렸습니다. 집 안을 걷는 일을 산길을 걷는 일로 옮기고, 속도를 높이로 옮겼습니다. 공유기 옆은 봉우리이고 느린 방은 물 아래입니다. 걷는 동안 붉은 점선이 길을 그리고, 다 걸으면 가장 가파르게 떨어진 곳에 빗금이 쳐집니다.\n\n할 일을 끝내게 하는 도구라서 꾸밈은 고도표 한 장에 모으고 나머지는 물러납니다. 판정은 한 번에 하나만 크게 말합니다. 종이는 납작하고 그림자가 없으며, 깊이는 선으로만 만듭니다.",
+  "keyCharacteristics": [
+   "고도 색 다섯 단이 화면 어디서나 같은 속도 구간을 뜻합니다.",
+   "제목은 명조, 잰 숫자는 폭이 좁은 표고 숫자, 나머지는 기기의 고딕입니다.",
+   "그림자와 카드가 없고 검은 1픽셀 선과 흙색 등고선 줄이 구획을 나눕니다.",
+   "걷는 길, 눈금, 삼각점, 빗금, 이중 도곽이 고도표의 어휘입니다."
+  ],
+  "rules": [
+   {
+    "name": "한 눈금 규칙",
+    "body": "고도 색은 언제나 같은 속도 구간을 뜻합니다. 5 아래는 물, 25 아래는 낮은 들, 100 아래는 중턱, 500 아래는 능선, 그 위는 봉우리입니다. 꾸미려고 이 색을 다른 뜻으로 쓰지 않습니다.",
+    "section": "colors"
+   },
+   {
+    "name": "걸은 길만 붉다 규칙",
+    "body": "빨강은 측정한 길과 그 길에서 생긴 문제의 색입니다. 강조하고 싶다는 이유로 버튼이나 제목에 쓰지 않습니다.",
+    "section": "colors"
+   },
+   {
+    "name": "잰 숫자는 표고 글꼴 규칙",
+    "body": "측정값과 세어 얻은 숫자는 모두 Pyogo로 적고 자릿수 폭을 맞춥니다. 문장 속에 섞인 숫자는 고딕 그대로 둡니다.",
+    "section": "typography"
+   },
+   {
+    "name": "명조는 제목뿐 규칙",
+    "body": "명조는 display와 headline에만 씁니다. 본문이나 버튼에 쓰지 않습니다.",
+    "section": "typography"
+   },
+   {
+    "name": "판정이 먼저 규칙",
+    "body": "측정이 끝난 화면의 맨 위는 언제나 한 문장 판정입니다. 그림과 목록은 그 아래에 옵니다.",
+    "section": "layout"
+   },
+   {
+    "name": "납작한 종이 규칙",
+    "body": "떠 있는 면이 없습니다. 눌린 느낌은 버튼이 1픽셀 내려가는 것으로만 줍니다.",
+    "section": "elevation"
+   }
+  ],
+  "dos": [
+   "고도 색을 쓸 때는 한 눈금 규칙의 구간을 지킵니다.",
+   "판정은 한 번에 하나만, 고도 색을 흐리지 않고 꽉 채운 띠로 말합니다.",
+   "소리와 눈금은 같은 박자로 냅니다. 소리를 꺼도 눈금은 찍힙니다.",
+   "숫자 옆에는 그 숫자가 어디서 왔는지를 적습니다. AI 추천에는 출처 GenRank.com과 측정 주를, 어림한 규격에는 어림이라고 적습니다.",
+   "누르는 것은 높이 2.75rem 아래로 내리지 않습니다."
+  ],
+  "donts": [
+   "그림자, 그라데이션, 유리 효과, 카드 속 카드를 쓰지 않습니다.",
+   "고도표 말고 다른 곳에 지도 장식을 흩뿌리지 않습니다. 나침반이나 축척 막대 같은 소품을 꾸밈으로 얹지 않습니다.",
+   "AI가 많이 부른 순서를 품질이나 판매 순위처럼 보이게 꾸미지 않습니다. 왕관, 메달, 별점을 쓰지 않습니다.",
+   "빨강을 강조색으로 쓰지 않습니다.",
+   "제목 위에 작은 꼬리말을 얹지 않습니다."
+  ]
+ }
+}

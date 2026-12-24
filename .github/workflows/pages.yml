@@ -23,6 +23,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: npm ci
       - run: pip install fonttools brotli
       - run: npm test
@@ -34,14 +37,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || (git commit -m "data: GenRank.com 새 측정 주" && git push)
+          if [ -d data ]; then
+            git add data
+            git diff --cached --quiet || (git commit -m "data: GenRank.com 새 측정 주" && git push)
+          fi
       - name: 사이트 만들기
         env:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           REPO_URL: https://github.com/${{ github.repository }}
           BASE_PATH: /${{ github.event.repository.name }}/
         run: npm run build
+      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

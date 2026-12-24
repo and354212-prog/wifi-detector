@@ -23,8 +23,8 @@ ${net ? '<p>어느 것을 봐야 하는지는 집마다 다릅니다. <a href=".
 <h2>질문</h2>
 <ul>${c.questions.map((s) => `<li><a href="../../q/${enc(s)}/">${esc(model.questions[s].text)}</a></li>`).join('')}</ul>
 <h2>부른 순서</h2>
-<div class="tablewrap"><table><thead><tr><th class="n">순위</th><th>이름</th>${net ? '<th>종류</th><th>세대</th>' : ''}<th class="n">부른 AI</th><th class="n">점수</th><th>지난주 대비</th></tr></thead><tbody>
-${c.rows.map((e) => `<tr><td class="n">${e.rank}</td><td><a href="../../e/${enc(e.slug)}/">${esc(e.name)}</a></td>${net ? `<td>${tag(e.kind)}</td><td>${wifi(e)}</td>` : ''}<td class="n">${e.said ?? ''}${e.said != null ? `/${e.cells.length}` : ''}</td><td class="n">${e.score}</td><td>${move(e)}</td></tr>`).join('\n')}
+<div class="tablewrap"><table><thead><tr><th class="n">순위</th><th>이름</th>${net ? '<th class="w">종류</th><th class="w">세대</th>' : ''}<th class="n">부른 AI</th><th class="n">점수</th><th class="w">지난주 대비</th></tr></thead><tbody>
+${c.rows.map((e) => `<tr><td class="n">${e.rank}</td><td><a href="../../e/${enc(e.slug)}/">${esc(e.name)}</a><span class="sub">${net ? `${tag(e.kind)} ${wifi(e)} ` : ''}<span class="mv">${net ? '· ' : ''}${move(e)}</span></span></td>${net ? `<td class="w">${tag(e.kind)}</td><td class="w">${wifi(e)}</td>` : ''}<td class="n">${e.said ?? ''}${e.said != null ? `/${e.cells.length}` : ''}</td><td class="n">${e.score}</td><td class="w">${move(e)}</td></tr>`).join('\n')}
 </tbody></table></div>
 <p class="src">부른 AI는 ${c.window.from_week} 주부터 ${c.window.to_week} 주까지 넉 주 동안 한 번이라도 이름을 말한 서비스 수입니다. 점수는 GenRank.com 점수이고 같은 카테고리 안에서만 견줄 수 있습니다.</p>
 ${c.domains.length ? `<h2>답이 인용한 곳</h2><p>${c.domains.map((d) => `${esc(d.domain)} ${d.responses}편`).join(', ')}. ${c.week} 주, 출처 GenRank.com.</p>` : ''}

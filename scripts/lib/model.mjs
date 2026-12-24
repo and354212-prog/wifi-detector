@@ -39,7 +39,8 @@ const excerpt = (t, n = 150) => { const c = clean(t); return c.length > n ? c.sl
 export async function load(dir) {
   if (!(await exists(join(dir, 'meta.json')))) return null;
   const meta = await json(join(dir, 'meta.json'));
-  const own = join(dir, '..', 'own');
+  // 견본 자료는 sample/data 에 있어 한 단계 더 위의 own 을 본다.
+  const own = (await exists(join(dir, '..', 'own'))) ? join(dir, '..', 'own') : join(dir, '..', '..', 'own');
   const specs = (await exists(join(own, 'specs.json'))) ? await json(join(own, 'specs.json')) : {};
   const model = { meta, week: meta.week, sample: !!meta.sample, categories: {}, questions: {}, entities: {}, surfaces: [], facts: null };
 

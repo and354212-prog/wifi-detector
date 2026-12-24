@@ -1,1 +1,50 @@
-{}
+{
+ "TP-Link Deco BE63": {
+  "kind": "mesh",
+  "wifi": "7",
+  "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be63/",
+  "note": "제조사 표기 BE10000 Whole Home Mesh WiFi 7 System"
+ },
+ "Deco X50": {
+  "kind": "mesh",
+  "wifi": "6",
+  "source": "https://www.tp-link.com/kr/products/details/deco-x50.html",
+  "note": "제조사 표기 AX3000 통합 홈 메시 Wi-Fi 6 시스템"
+ },
+ "TP-Link RE705X": {
+  "kind": "extender",
+  "wifi": "6",
+  "source": "https://static.tp-link.com/upload/product-overview/2021/202112/20211227/RE705X(US)_V1_%EC%A0%9C%ED%92%88%20%EA%B0%9C%EC%9A%94.pdf",
+  "note": "제조사 표기 AX3000 Wi-Fi 6 범위 확장기"
+ },
+ "티피링크 RE305": {
+  "kind": "extender",
+  "wifi": "5",
+  "source": "https://www.tp-link.com/products/details/?model=RE305_V3",
+  "note": "제조사 표기 AC1200 Wi-Fi Range Extender. AC는 802.11ac 규격이라 와이파이 5"
+ },
+ "tp-link-deco-be63": {
+  "kind": "mesh",
+  "wifi": "7",
+  "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be63/",
+  "note": "제조사 표기 BE10000 Whole Home Mesh WiFi 7 System"
+ },
+ "deco-x50": {
+  "kind": "mesh",
+  "wifi": "6",
+  "source": "https://www.tp-link.com/kr/products/details/deco-x50.html",
+  "note": "제조사 표기 AX3000 통합 홈 메시 Wi-Fi 6 시스템"
+ },
+ "tp-link-re705x": {
+  "kind": "extender",
+  "wifi": "6",
+  "source": "https://static.tp-link.com/upload/product-overview/2021/202112/20211227/RE705X(US)_V1_%EC%A0%9C%ED%92%88%20%EA%B0%9C%EC%9A%94.pdf",
+  "note": "제조사 표기 AX3000 Wi-Fi 6 범위 확장기"
+ },
+ "티피링크-re305": {
+  "kind": "extender",
+  "wifi": "5",
+  "source": "https://www.tp-link.com/products/details/?model=RE305_V3",
+  "note": "제조사 표기 AC1200 Wi-Fi Range Extender. AC는 802.11ac 규격이라 와이파이 5"
+ }
+}
