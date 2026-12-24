@@ -29,6 +29,11 @@ jobs:
       - run: npm ci
       - run: pip install fonttools brotli
       - run: npm test
+      - name: 키가 어디에 들어 있는지 확인
+        # 값은 찍지 않는다. 있는지 없는지만 true 와 false 로 남긴다.
+        run: |
+          echo "저장소 secret 있음: ${{ secrets.GENRANK_API_KEY != '' }}"
+          echo "저장소 variable 있음: ${{ vars.GENRANK_API_KEY != '' }}"
       - name: 새 측정 주 받기
         env:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
