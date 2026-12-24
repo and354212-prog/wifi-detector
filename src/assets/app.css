@@ -173,6 +173,7 @@ td.w, th.w { white-space: nowrap; }
   .sub .tag { margin-right: 0.3rem; color: var(--ink); }
   .sub .mv { white-space: nowrap; }
 }
+.video { display: block; width: min(100%, 22rem); height: auto; margin-block: 1rem; border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 3px; background: var(--ink); }
 .hits { list-style: none; margin: 0.5rem 0 0; padding: 0; border-top: 1px solid var(--ink); }
 .hits li { padding: 0.8rem 0; border-bottom: 1px solid var(--contour-line); display: grid; gap: 0.3rem; }
 .hits .quote { padding-left: 0.9rem; border-left: 2px solid var(--contour-line); color: var(--ink-2); }

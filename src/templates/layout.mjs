@@ -54,7 +54,7 @@ ${body}
 </main>
 <footer><div class="wrap">
 <p>${model ? `AI 추천 자료의 출처는 <a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a>입니다. ${model.week} 주 측정, 방법론 ${esc(model.methodology || '')}. AI가 많이 부른 순서이고 품질이나 판매 순위가 아닙니다.` : 'AI 추천 자료의 출처는 <a href="https://www.genrank.com/ko-kr" rel="noopener">GenRank.com</a>입니다.'}</p>
-<p>속도는 Cloudflare의 공개 측정 지점에서 내려받는 시간을 잰 간이값입니다. <a href="${root}how/">재는 법과 한계</a></p>
+<p>속도는 Cloudflare의 공개 측정 지점에서 내려받는 시간을 잰 간이값입니다. <a href="${root}how/">재는 법과 한계</a> · <a href="${root}demo/">시연 영상</a></p>
 <p>GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작. <a href="${REPO}" rel="noopener">코드 저장소</a></p>
 </div></footer>
 ${scripts}

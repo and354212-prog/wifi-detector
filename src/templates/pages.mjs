@@ -125,6 +125,21 @@ export function how(model) {
   return layout({ path: 'how/', title: '재는 법과 한계', description: '와이파이 탐지기가 속도를 재는 방법, 간이값인 까닭, 색띠와 판정 규칙, 데이터 사용량과 개인정보.', og: 'og/how.png', current: 'how', body, model });
 }
 
+export function demo(model) {
+  const body = `<div class="wrap page">
+<p class="crumbs"><a href="../">와이파이 탐지기</a></p>
+<h1>시연 영상</h1>
+<p>이 사이트를 휴대폰 폭 브라우저로 처음부터 끝까지 써 보는 71초짜리 영상입니다. 소리를 켜면 속도에 따라 촘촘해지는 똑딱 소리가 들립니다.</p>
+<video class="video" controls playsinline preload="metadata" poster="../assets/demo-poster.jpg" width="540" height="960"><source src="../assets/demo.mp4" type="video/mp4">영상을 틀 수 없는 브라우저입니다. <a href="../assets/demo.mp4">파일로 받기</a></video>
+<h2>영상에 나오는 것</h2>
+<p>AI 답에서 재 보라는 말을 센 결과로 시작합니다. 이어서 재기 시작을 누르고 공유기 옆, 거실, 작은방 순서로 속도를 기록합니다. 판정이 한 문장으로 나오고, 고도표의 가장 가파른 구간에 빗금이 쳐지고, 요금제를 고르면 그 속도에 선이 그어집니다. 마지막에 AI가 부른 제품 가운데 이 집을 고치는 종류만 남는 것을 보여 줍니다.</p>
+<h2>어떻게 찍었나</h2>
+<p>공개된 이 주소를 자동 브라우저로 실제로 눌러 가며 찍었습니다. 방을 옮기는 것은 브라우저의 연결 속도를 430메가, 200메가, 9메가쯤으로 바꿔 흉내 냈고 영상 자막에도 그렇게 적었습니다. 화면의 값은 그 연결로 측정 지점에서 실제로 내려받아 잰 값입니다. 똑딱 소리는 화면에서 눈금이 찍힌 시각에 사이트와 같은 파형으로 얹었습니다. 찍는 스크립트는 <a href="${REPO}/tree/main/scripts/demo" rel="noopener">코드 저장소</a>에 있습니다.</p>
+<p class="src">AI 추천 자료의 출처는 GenRank.com입니다.</p>
+</div>`;
+  return layout({ path: 'demo/', title: '와이파이 탐지기 시연 영상', description: '와이파이 탐지기를 휴대폰 폭으로 처음부터 끝까지 써 보는 71초 시연 영상입니다. 출처 GenRank.com.', og: 'og/demo.png', current: '', body, model });
+}
+
 export function notFound(model) {
   const base = process.env.BASE_PATH || '/wifi-detector/';
   return layout({ path: '404.html', base, title: '없는 주소입니다', description: '찾는 페이지가 없습니다.', body: `<div class="wrap page"><h1>이 주소에는 지도가 없습니다</h1><p>주소가 바뀌었거나 잘못 들어왔습니다.</p><p><a class="btn small" href="${base}">첫 화면으로 가기</a></p></div>`, model });

@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 import { load } from './lib/model.mjs';
 import { SITE, NAME } from '../src/templates/layout.mjs';
 import { home } from '../src/templates/home.mjs';
-import { category, entity, question, found, how, notFound } from '../src/templates/pages.mjs';
+import { category, entity, question, found, how, demo, notFound } from '../src/templates/pages.mjs';
 import { HEADS } from '../src/assets/copy.js';
 import { BANDS } from '../src/assets/diagnose.js';
 
@@ -32,6 +32,7 @@ const og = []; // [파일 이름, 제목, 아랫줄]
 await page('', home(model)); og.push(['home', '공유기를 사기 전에 그 방에서 먼저 재 보세요', '걸으며 재는 와이파이 탐지기']);
 await page('how/', how(model)); og.push(['how', '재는 법과 한계', '브라우저로 잰 값은 간이값입니다']);
 await page('found/', found(model)); og.push(['found', model?.facts?.total ? `재 보라는 말은 ${model.facts.total}편 가운데 ${model.facts.counts.measure}편` : 'AI 답에서 찾은 것', 'AI의 공유기 추천을 한 편씩 세었습니다']);
+await page('demo/', demo(model)); og.push(['demo', '시연 영상', '처음부터 끝까지 써 보는 71초']);
 await page('404.html', notFound(model));
 if (model) {
   for (const key of Object.keys(model.categories)) {

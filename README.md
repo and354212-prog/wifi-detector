@@ -6,9 +6,13 @@
 
 ## 화면
 
-휴대폰 390 폭에서 찍은 첫 화면, 걷는 중, 판정 화면입니다. 태블릿 820 폭과 데스크톱 1440 폭에서도 가로 넘침 없이 열리는 것을 확인했습니다.
+휴대폰 폭에서 찍은 첫 화면, 걷는 중, 판정, 남은 추천입니다. 태블릿 820 폭과 데스크톱 1440 폭에서도 가로 넘침 없이 열리는 것을 확인했습니다.
 
-<img src="docs/phone-first.png" width="260" alt="와이파이 탐지기 첫 화면. 재기 시작 버튼과 빈 속도 고도표"> <img src="docs/phone-walk.png" width="260" alt="걷는 중 화면. 방 이름 버튼과 고도표에 그려지는 속도"> <img src="docs/phone-verdict.png" width="260" alt="판정 화면. 범인은 공유기가 아니라 자리입니다"> 
+<img src="docs/phone-first.jpg" width="200" alt="첫 화면. 재기 시작 버튼과 빈 속도 고도표"> <img src="docs/phone-walk.jpg" width="200" alt="걷는 중. 방 이름 버튼과 고도표에 그려지는 속도"> <img src="docs/phone-verdict.jpg" width="200" alt="판정. 범인은 공유기가 아니라 자리입니다"> <img src="docs/phone-picks.jpg" width="200" alt="판정 뒤에 남은 AI 추천. 출처 GenRank.com">
+
+## 시연 영상
+
+https://and354212-prog.github.io/wifi-detector/demo/ 에 71초짜리 영상이 있습니다. 공개된 주소를 자동 브라우저로 실제로 눌러 가며 찍었고, 방을 옮기는 것은 브라우저의 연결 속도를 바꿔 흉내 냈습니다. 찍는 스크립트는 scripts/demo 에 있습니다.
 
 ## 찾은 것
 
