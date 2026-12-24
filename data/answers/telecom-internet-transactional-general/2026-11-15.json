@@ -1,0 +1,541 @@
+{
+ "question": {
+  "slug": "telecom-internet-transactional-general",
+  "text": "요금 저렴한 케이블 인터넷 업체 추천해 줘",
+  "status": "active",
+  "intent": "transactional"
+ },
+ "week_start": "2026-11-15",
+ "methodology_version": "4.3",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "weight": 0.18,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "weight": 0.15,
+   "web_search": true
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "weight": 0.24,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "name": "Microsoft Copilot",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "name": "Google AI Mode",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "weight": 0.09,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "weight": 0.07,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "weight": 0.21,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "국내에서 케이블 기반으로 저렴하게 쓸 수 있는 곳은 주로 **알뜰인터넷 5사**입니다. LG헬로비전, KT스카이라이프, KT HCN, 딜라이브, SK알뜰(B tv pop)이 여기에 해당합니다.\n\n**1. LG헬로비전 (160M 상품)**\n- 1인 가구나 자취 환경에 맞는 상품으로 소개되고, 4K OTT 스트리밍과 재택근무에 충분한 속도를 제공한다고 합니다. LG헬로비전 160M 역시 일반 가정 및 1인 가구에서 4K OTT 스트리밍과 재택근무를 쾌적하게 즐길 수 있는 최고의 스테디셀러 실속 상품입니다.\n- 3년 약정 기준 월 1만 원대 상품도 안내되어 있습니다(WiFi 전용 상품 기준). 3년 약정 기준 월 1만원대로 저렴하게 이용할 수 있으며 인터넷 사용 환경에 충분한 속도를 제공합니다.\n\n**2. KT스카이라이프 (200M 상품)**\n- 100M 요금으로 두 배 빠른 200M 속도를 쓸 수 있고, TV를 함께 결합하면 월 2만 원 초반대로 이용할 수 있다고 합니다. 스카이라이프 200M는 100M 요금에 2배 빠른 속도를 제공하며 TV 결합 시 월 2만원 초반대에 이용 가능합니다.\n\n**3. BTV POP, HCN, 딜라이브**\n- BTV POP은 SK 인터넷망을 사용해 품질이 안정적이라는 평가가 있습니다. 다만 최근 가격을 확인할 수 있는 자료가 부족합니다.\n- HCN과 딜라이브도 같은 알뜰 5사에 포함되며, 지역에 따라 가입 가능 여부가 다릅니다.\n\n**가격 비교 시 참고할 점**\n- 한 비교 자료에 따르면 100M+TV 기준 최저 요금은 헬로비전 29,530원, BTV POP 29,700원, 스카이라이프 30,800원 수준입니다. 다만 이 자료는 약 6개월 전 것이라 지금 가격과 다를 수 있습니다. 알뜰 통신사 중 가장 저렴한 요금제라는 표현도 그 자료에서 헬로비전에 붙은 설명입니다.\n- 1~2인 가구라면 100~200M 상품으로 웹서핑과 영상 시청에 충분한 경우가 많습니다. 1~2인 가구의 웹서핑·영상 시청에는 100~200M급 상품으로 충분한 경우가 많고\n- 설치비는 별도입니다. 알뜰인터넷 5사 모두 인터넷 단독 36,000원, TV 결합 56,100원의 설치비가 최초 1회 청구됩니다.\n- 약정 기간이 끝난 뒤 요금이 오를 수 있으므로 약정 종료 후 금액도 꼭 확인하세요. 약정 종료 후 요금 조건은 상품마다 다르므로 약정 기간과 이후 요금도 함께 확인하세요.\n- 알뜰폰 요금제와 묶으면 추가 할인을 받을 수 있는 곳이 많습니다. 예를 들어 헬로비전은 LG U+와 SKT/KT 결합, 헬로모바일 결합을 지원합니다.\n\n**추천 정리**\n- **1인 가구·자취생, 인터넷만 필요**: LG헬로비전 160M\n- **TV까지 함께 쓰고 속도도 중요**: KT스카이라이프 200M + TV 결합\n- **최저가 우선**: 헬로비전, BTV POP, 스카이라이프 가격을 살고 있는 지역 기준으로 비교\n\n정확한 요금은 지역과 시기에 따라 달라지므로, 각 사 공식 홈페이지나 비교 사이트에서 거주지 주소로 가능 여부를 확인한 뒤 가입하시는 것을 권합니다.",
+   "entities": [
+    {
+     "id": "b66d1feb-bbf5-49b4-b3b0-6c775090505e",
+     "slug": "lg헬로비전",
+     "name": "LG헬로비전",
+     "rank": 1
+    },
+    {
+     "id": "83d007b9-b697-4621-a8b6-e7ec410f158c",
+     "slug": "kt스카이라이프",
+     "name": "KT스카이라이프",
+     "rank": 3
+    },
+    {
+     "id": "e1225cfa-9f8e-4932-8c8f-e129641c9028",
+     "slug": "kt-hcn",
+     "name": "KT HCN",
+     "rank": 6
+    },
+    {
+     "id": "5ba4187b-7421-4a70-8e72-d649b7194fe7",
+     "slug": "딜라이브",
+     "name": "딜라이브",
+     "rank": 7
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://gogoido.com/budget",
+     "domain": "gogoido.com",
+     "title": "2026 알뜰인터넷 5사 요금 비교"
+    },
+    {
+     "url": "https://www.lghellovision.net/product/internet/internetPriceList.do",
+     "domain": "lghellovision.net",
+     "title": "인터넷 요금제"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%95%8C%EB%9C%B0_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%9A%94%EA%B8%88%EC%A0%9C_%EB%B9%84%EA%B5%90_%EC%B4%9D%EC%A0%95%EB%A6%AC,_%EC%9D%B4_%EA%B8%80%EB%A7%8C_%EC%9D%BD%EC%9C%BC%EB%A9%B4_%EC%95%9E%EC%9C%BC%EB%A1%9C_%EC%97%AC%EB%9F%AC_%EA%B8%80_%ED%81%B4%EB%A6%AD%ED%95%A0_%ED%95%84%EC%9A%94_%EC%97%86%EC%96%B4%EC%9A%94.-24407",
+     "domain": "ajd.co.kr",
+     "title": "알뜰 인터넷 요금제 종류 비교 추천, 이 글 하나로 총정리!"
+    },
+    {
+     "url": "https://homelan.kr/budget",
+     "domain": "homelan.kr",
+     "title": "2026 알뜰인터넷 5사 요금 비교"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "status": "ok",
+   "response_text": "요금을 아끼기 위해 저렴한 인터넷을 찾으신다면 메이저 통신사(SK, KT, LG)의 본상품보다는 요금이 저렴한 **알뜰 케이블 인터넷(SO)**이나 **통신사 자회사 알뜰 인터넷**을 고려하시는 것이 좋습니다. \n\n대표적인 업체들과 각각의 특징을 정리해 드릴 테니 거주 지역과 이용 목적에 맞춰 선택해 보세요.\n\n---\n\n### 1. 주요 알뜰 인터넷 업체 및 특징\n\n*   **KT 스카이라이프 (가장 대중적이고 안정적)**\n    *   **특징:** KT의 망을 그대로 사용하기 때문에 메이저 통신사와 거의 동일한 넓은 커버리지와 안정적인 품질을 자랑합니다. \n    *   **장점:** 전국 어디든 설치가 수월하고, 가성비 좋은 요금제와 셋톱박스를 제공합니다. \n    *   **추천 대상:** 품질 안정성이 가장 중요하면서 요금도 절약하고 싶은 분.\n*   **LG헬로비전 (최대 규모의 케이블 알뜰 통신사)**\n    *   **특징:** LG U+ 망을 기반으로 하며, 다양한 TV 채널 요금제와 결합 상품을 보유하고 있습니다.\n    *   **장점:** 인터넷과 TV를 함께 결합했을 때 요금 경쟁력이 매우 높으며, 넷플릭스·유튜브·티빙·디즈니+ 등 다양한 OTT 지원이 원활합니다.\n    *   **추천 대상:** TV 시청 비중이 높고 다양한 OTT를 즐기는 가구.\n*   **SKB 알뜰 (Btv pop 등) 및 딜라이브·HCN 등 지역 케이블**\n    *   **특징:** SK브로드밴드 망 등을 제휴·활용하거나 지역별 케이블 방송국에서 제공하는 상품입니다.\n    *   **장점:** 인터넷 **단독** 상품의 경우 딜라이브 같은 지역 케이블이나 특정 알뜰 상품이 비용 경쟁력이 높은 경우가 있습니다.\n    *   **주의점:** 지역에 따라 망이 깔려있지 않으면 **설치가 불가능한 지역**이 있으므로 사전 확인이 필수입니다.\n\n---\n\n### 2. 가입 시 꼭 알아야 할 꿀팁 및 주의사항\n\n1.  **인터넷 '단독'보다는 'TV 결합'이 유리**\n    *   알뜰 인터넷은 TV와 결합했을 때 할인 폭이 커져 가성비가 극대화됩니다. 만약 인터넷만 단독으로 쓸 경우, 메이저 통신사 본사 가입이나 제휴 카드 할인 등을 비교했을 때 요금 차이가 크지 않을 수도 있습니다.\n2.  **설치 가능 지역(커버리지) 확인 필수**\n    *   KT 스카이라이프는 KT망을 써서 전국 어디든 되지만, LG헬로비전이나 SK계열 알뜰/지역 케이블은 **우리 집 주소에 망이 들어와 있는지** 먼저 조회해야 합니다.\n3.  **약정 기간 및 제휴 카드 활용**\n    *   대부분 3년 약정 기준으로 가장 저렴한 요금 적용을 받습니다. 여기에 통신비 할인 제휴 카드를 함께 쓰면 월 요금을 대폭 낮추거나 0원 가까이 줄일 수도 있습니다.\n\n### 요약 추천\n*   **어디든 무난하고 끊김 없는 곳을 원한다면:** `KT 스카이라이프`\n*   **TV 채널을 많이 보고 인터넷+TV 결합 가성비를 챙기고 싶다면:** `LG헬로비전`\n*   **인터넷 단독으로 가장 저렴한 곳을 찾는다면:** 거주 지역 설치 여부를 확인한 뒤 `딜라이브` 및 각 지역 케이블사 견적 비교\n\n가입을 진행하시기 전에 인터넷 비교 가입 센터나 공식 대리점을 통해 **\"현재 거주하는 주소지에 설치가 가능한지\"** 먼저 조회해 보시는 것을 추천해 드립니다.",
+   "entities": [
+    {
+     "id": "83d007b9-b697-4621-a8b6-e7ec410f158c",
+     "slug": "kt스카이라이프",
+     "name": "KT스카이라이프",
+     "rank": 1
+    },
+    {
+     "id": "b66d1feb-bbf5-49b4-b3b0-6c775090505e",
+     "slug": "lg헬로비전",
+     "name": "LG헬로비전",
+     "rank": 2
+    },
+    {
+     "id": "5ba4187b-7421-4a70-8e72-d649b7194fe7",
+     "slug": "딜라이브",
+     "name": "딜라이브",
+     "rank": 5
+    },
+    {
+     "id": "e1225cfa-9f8e-4932-8c8f-e129641c9028",
+     "slug": "kt-hcn",
+     "name": "KT HCN",
+     "rank": 6
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://miso.kr/blog/%EC%95%8C%EB%9C%B0-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%9A%94%EA%B8%88%EC%A0%9C",
+     "domain": "miso.kr",
+     "title": "miso.kr"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%95%8C%EB%9C%B0_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%9A%94%EA%B8%88%EC%A0%9C_%EB%B9%84%EA%B5%90_%EC%A0%95%EB%A6%AC!_%EC%95%8C%EB%9C%B0_%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%A2%85%EB%A5%98%EB%B6%80%ED%84%B0_%EC%B6%94%EC%B2%9C%EA%B9%8C%EC%A7%80_%ED%95%9C%EB%B2%88%EC%97%90!%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%94%84,_%ED%97%AC%EB%A1%9C%EB%B9%84%EC%A0%84,_BTV_POP-72093",
+     "domain": "ajd.co.kr",
+     "title": "ajd.co.kr"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%95%8C%EB%9C%B0_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%9A%94%EA%B8%88%EC%A0%9C_%EB%B9%84%EA%B5%90_%EC%B4%9D%EC%A0%95%EB%A6%AC,_%EC%9D%B4_%EA%B8%80%EB%A7%8C_%EC%9D%BD%EC%9C%BC%EB%A9%B4_%EC%95%9E%EC%9C%BC%EB%A1%9C_%EC%97%AC%EB%9F%AC_%EA%B8%80_%ED%81%B4%EB%A6%AD%ED%95%A0_%ED%95%84%EC%9A%94_%EC%97%86%EC%96%B4%EC%9A%94.-24407",
+     "domain": "ajd.co.kr",
+     "title": "ajd.co.kr"
+    },
+    {
+     "url": "https://www.skylife.co.kr/contents/best-budget-internet-plans",
+     "domain": "skylife.co.kr",
+     "title": "skylife.co.kr"
+    },
+    {
+     "url": "https://gogoido.com/community/tips/cable-internet-provider-comparison",
+     "domain": "gogoido.com",
+     "title": "gogoido.com"
+    },
+    {
+     "url": "https://www.hcn.co.kr/www/prod/internet/speed.jsp",
+     "domain": "hcn.co.kr",
+     "title": "hcn.co.kr"
+    }
+   ]
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "한국에서 **인터넷만 저렴하게** 쓰려는 거라면, 우선 **LG헬로비전**과 **딜라이브**를 비교해 보세요.\n\n- **LG헬로비전 — 먼저 확인할 만한 선택지:** 공식 직영몰에 3년 약정 기준으로 160M 월 18,200원, 500M 월 21,200원, 1G 월 22,200원 상품이 안내돼 있어요. 부가세 포함 가격이고, 제휴카드 할인가와는 별도입니다. 다만 설치 방식에 따라 최대 속도가 달라질 수 있어요. ([lghellovision.net](https://www.lghellovision.net/product/internet/internetPriceList.do?sub=true))\n- **딜라이브 — 서비스 지역이면 비교 추천:** 인터넷과 TV 결합 할인도 살펴볼 만해요. 다만 지역과 건물 환경에 따라 설치 가능 여부나 실제 속도가 달라질 수 있고, 공식 안내상 인터넷 단독 설치비는 38,500원입니다. ([m.dlive.kr](https://m.dlive.kr/front/direct/MainDirectAction.do?method=view))\n- **케이블에 한정하지 않는다면:** SK브로드밴드 다이렉트샵도 100M·500M 온라인 할인 상품을 안내하고 있어, 케이블 업체와 함께 총비용을 비교해 볼 만합니다. ([bworld.co.kr](https://www.bworld.co.kr/shop/product/prd/inet_list.do?utm_source=openai))\n\n**제 추천:** 1인 가구·웹서핑·영상 시청 위주면 LG헬로비전 160M부터 확인하고, 게임이나 대용량 업로드가 중요하면 가입 전에 **주소지에서 광케이블 방식인지, 케이블모뎀 방식인지** 물어보세요. 약정 기간, 설치비, 와이파이 임대료까지 합친 실제 월 부담액도 확인하는 게 좋습니다. 딜라이브도 설치 가능 지역과 건물별 최대 속도를 먼저 확인해야 해요. ([lghellovision.net](https://www.lghellovision.net/product/internet/internetPriceList.do?sub=true))\n\n**사는 시·구나 동네**를 알려주시면, 그 지역에서 설치 가능한 업체 위주로 좁혀서 추천해 드릴게요.",
+   "entities": [
+    {
+     "id": "b66d1feb-bbf5-49b4-b3b0-6c775090505e",
+     "slug": "lg헬로비전",
+     "name": "LG헬로비전",
+     "rank": 1
+    },
+    {
+     "id": "5ba4187b-7421-4a70-8e72-d649b7194fe7",
+     "slug": "딜라이브",
+     "name": "딜라이브",
+     "rank": 2
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.lghellovision.net/product/internet/internetPriceList.do?sub=true",
+     "domain": "lghellovision.net",
+     "title": "인터넷 요금제 | LG 알뜰인터넷 가입 설치 | LG헬로비전"
+    },
+    {
+     "url": "https://m.dlive.kr/front/direct/MainDirectAction.do?method=view",
+     "domain": "m.dlive.kr",
+     "title": "다이렉트 가입센터 - (주)딜라이브"
+    },
+    {
+     "url": "https://www.bworld.co.kr/shop/product/prd/inet_list.do",
+     "domain": "bworld.co.kr",
+     "title": "인터넷 < 가입 상품 < 인터넷/B tv < B 다이렉트샵 | B world"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "status": "ok",
+   "response_text": "## 📌 한국 인터넷 최저가 요금 비교(100Mbps 기준)\n\n웹 결과에 따르면 통신 3사의 기본 요금은 동일하며 실제 요금은 결합 할인 + 사은품 할인을 적용한 금액입니다 +1 .\n\nLG | 22,000원 | -5,500원 | -5,555원 | 10,945원 2\n\nKT | 22,000원 | -5,500원 | -2,500원 | 14,000원 2\n\nSK | 22,000원 | -4,400원 | -3,055원 | 14,545원 2\n\n→ 결론: LG가 가장 저렴합니다.\n\n## 💡 왜 LG가 가장 저렴한가?\n\n- 휴대폰 결합 할인 폭이 큼(최대 5,500원) 1\n\n- 현금 사은품이 가장 큼(100M 기준 20만 원 + @) 2\n\n- 와이파이 대여료 무료(KT·SK는 1,100원) 1\n\n이 세 가지가 합쳐져 실제 월 요금이 가장 낮아집니다.\n\n## 📌 어떤 속도를 선택해야 가장 저렴한가?\n\n웹 자료는 100Mbps가 대부분의 사용자에게 충분하다고 강조합니다 +1 .\n\n- 유튜브, 웹서핑, 게임 → 100Mbps로 충분 1\n\n- 재택근무·고용량 다운로드 → 500Mbps\n\n- 방송·기업용 → 1Gbps\n\n→ 가장 저렴하게 쓰려면 100Mbps 선택이 필수입니다.\n\n## 💰 더 싸게 가입하는 방법(중요)\n\n웹 결과는 공통적으로 온라인 대리점 가입이 가장 저렴하다고 설명합니다 +2 .\n\n## 온라인 대리점 장점\n\n- 모든 통신사 비교 가능 2\n\n- 현금 사은품 최대 지급(최대 48~49만 원) 2\n\n- 비대면 가입 가능\n\n## 오프라인·본사 가입의 단점\n\n- 현금 사은품 거의 없음 또는 상품권 지급 2\n\n- 실제 월 요금이 더 비싸짐\n\n## 📌 추천 조합(가성비 기준)\n\n## ✅ 가장 저렴하게 쓰고 싶다면\n\n- LG유플러스 100Mbps + 온라인 대리점 가입\n\n- 실제 월 요금: 약 10,945원 2\n\n## ✅ 와이파이까지 포함해 저렴하게 쓰고 싶다면\n\n- LG는 와이파이 대여료 무료 → 추가 비용 없음 1\n\n## ✅ 휴대폰이 KT라면\n\n- KT 결합 할인 폭이 커서 월 14,000원 수준 2\n\n## 📌 가입 전 체크리스트\n\n웹 자료에서 강조하는 필수 체크 포인트입니다 +1 :\n\n- ✅ 인터넷 속도(100Mbps로 충분)\n\n- ✅ 휴대폰 결합 여부 확인\n\n- ✅ 사은품 최대 지급 여부(온라인 대리점)\n\n- ✅ 와이파이 대여료 포함 여부\n\n## ❓ 다음 질문\n\n휴대폰은 어떤 통신사를 사용하고 계신가요? 결합 할인 여부에 따라 추천이 조금 달라질 수 있어요.",
+   "entities": [
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 1
+    },
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 2
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://netpick.co.kr/internet-compare#:~:text=KT%C2%B7SK%EB%B8%8C%EB%A1%9C%EB%93%9C%EB%B0%B4%EB%93%9C%C2%B7LG%EC%9C%A0%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%99%80%20%EC%95%8C%EB%9C%B0%C2%B7%EC%BC%80%EC%9D%B4%EB%B8%94%20%EC%9D%B8%ED%84%B0%EB%84%B7%20%EC%9A%94%EA%B8%88%C2%B7%ED%98%9C%ED%83%9D%EC%9D%84%20%EC%A0%95%EC%A7%81%ED%95%98%EA%B2%8C%20%EB%B9%84%EA%B5%90%ED%95%98%EA%B3%A0%2C%20%EC%9B%94%20%EC%9A%94%EA%B8%88%C2%B7%EC%A7%80%EC%9B%90%EA%B8%88%EA%B9%8C%EC%A7%80,%EC%95%8C%EB%9C%B0%C2%B7%EB%94%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C%C2%B7HCN%20%EC%9D%80%20%EC%A7%80%EC%9B%90%EA%B8%88%20%EB%8C%80%EC%8B%A0%20%EC%9B%94%20%EC%9A%94%EA%B8%88%EC%9D%B4%20%EC%A0%80%EB%A0%B4%ED%95%9C%20%EA%B5%AC%EC%A1%B0%EC%9E%85%EB%8B%88%EB%8B%A4.",
+     "domain": "netpick.co.kr",
+     "title": "인터넷 가입 비교 2026 | KT·SK·LG·알뜰 요금·현금사은품 + 요금·지원금 비교 | 넷픽"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%B5%9C%EC%A0%80%EA%B0%80_%EC%9A%94%EA%B8%88,_%EC%9B%94_8%EC%B2%9C_%EC%9B%90%EC%9C%BC%EB%A1%9C_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%9D%B4%EC%9A%A9%ED%95%98%EB%8A%94_%EB%B0%A9%EB%B2%95!_KT,_SK,_LG_%EB%B9%84%EA%B5%90-28546",
+     "domain": "ajd.co.kr",
+     "title": "가장 저렴한 인터넷 요금제 가격, 월 1만 원 최저가로 이용하는 방법!"
+    },
+    {
+     "url": "https://www.selfpick.co.kr/blog/cheapest-internet-plan",
+     "domain": "selfpick.co.kr",
+     "title": "가장 저렴한 인터넷 요금제 추천 (2026)"
+    },
+    {
+     "url": "https://internet.danawa.com/",
+     "domain": "internet.danawa.com",
+     "title": "인터넷 가입비교 | KT·SK·LGU+ 요금·사은품 비교 | 다나와"
+    },
+    {
+     "url": "https://miso.kr/internet",
+     "domain": "miso.kr",
+     "title": "KT, SK, LG 인터넷가입 요금 비교 사은품 현금 지원 | 대한민국 1등 홈서비스 - 미소"
+    },
+    {
+     "url": "https://shop.tworld.co.kr/magazine/wire/internet-monthly-discount.html",
+     "domain": "shop.tworld.co.kr",
+     "title": "월 1만 원대 인터넷 요금 최고의 선택 — 명확한 추천 요금제, B tv, 결합 할인, 혜택 안내"
+    },
+    {
+     "url": "https://blog.naver.com/ddokddok_13/224440715032",
+     "domain": "blog.naver.com",
+     "title": "인터넷 요금제 비교 TOP5 | 3년 쓰면 가장 저렴한 곳은? : 네이버 블로그"
+    },
+    {
+     "url": "https://www.highspeedinternet.com/resources/best-cheap-internet-plans",
+     "domain": "highspeedinternet.com",
+     "title": "Best Cheap Internet Providers | Plans Starting at $30 ..."
+    },
+    {
+     "url": "https://www.purunline.co.kr/comparison/comparison_main.php",
+     "domain": "purunline.co.kr",
+     "title": "SK, KT, LG 인터넷가입비교 : 현금사은품 요금비교"
+    },
+    {
+     "url": "https://mangi.kr/internet",
+     "domain": "mangi.kr",
+     "title": "인터넷 요금제 비교 한눈에 — KT·SK브로드밴드·LG유플러스 약정별 요금표 (2026년 11월) | 인터넷만기"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "status": "ok",
+   "response_text": "저렴한 케이블 및 알뜰 인터넷을 찾고 계신다면, 대표적인 사업자와 요금 구조를 비교해 보고 선택하는 것이 좋습니다. 케이블 인터넷은 단독 상품인지, TV 결합인지, 그리고 거주 지역에 따라 실제 체감 요금과 가입 가능 여부가 달라집니다. [0] [1]\n\n### 1. 주요 케이블 / 알뜰 인터넷 업체 비교\n\n- 딜라이브 \\(D'LIVE\\) [1]\n  - 특징: 인터넷 단독 상품 가성비가 매우 우수한 편.\n  - 요금 \\(3년 약정 기준\\):\n    - 100M 단독: 월 약 17,600원 수준\n    - 500M 단독: 월 약 20,900원 수준\n  - 장점: 인터넷만 단독으로 저렴하게 쓰고 싶을 때 유리함. [1]\n- LG헬로비전 \\(LG HelloVision\\) [0] [2] [3]\n  - 특징: 전국 커버리지가 가장 넓은 대표 케이블 인터넷.\n  - 요금 \\(결합/할인 기준\\):\n    - 100M \\+ TV 결합: 월 20,000원대 중반\n    - 500M \\+ TV 결합: 월 29,000원대 전후\n  - 장점: LG U\\+망을 일부 활용하거나 제휴 결합 혜택이 다양함. [0] [2] [3]\n- KT스카이라이프 \\(KT Skylife\\) [0] [2]\n  - 특징: 엄밀히는 위성/IPTV 기반이지만 알뜰 인터넷 카테고리로 묶이며 KT망을 사용해 품질 안정성이 높음.\n  - 요금:\n    - 100M \\~ 500M \\+ TV 결합 시 월 22,000원\\~28,000원대 구성 가능.\n  - 장점: 케이블 단독 대비 대기업\\(KT\\)망 품질을 저렴하게 이용 가능. [0] [2]\n- SK B tv pop \\(SK브로드밴드 알뜰 케이블 연계\\) [3]\n  - 특징: SK브로드밴드망을 활용하는 제휴 상품.\n  - 요금: [3]\n    - 100M \\+ TV 결합 시 월 23,100원\\~ \\(요금 할인형 기준\\) [3]\n\n### 2. 선택 시 체크리스트\n\n- 설치 가능 지역 확인\n  - 케이블 인터넷은 메이저 통신사\\(KT, SKT, LG U\\+\\)와 달리 지역별로 서비스 가능 업체가 다릅니다. \\(예: 딜라이브는 특정 서울·경기 권역 중심\\)\n- TV 시청 여부 결정 [0]\n  - 인터넷 단독보다 인터넷\\+TV 결합이 할인율이 높아 월요금 차이가 크지 않거나 오히려 이득인 경우가 많습니다. [0]\n- 사은품 vs 월요금 비교 [1] [2]\n  - 알뜰 케이블은 메이저 통신사에 비해 현금 사은품이 적거나 없는 대신, 매달 나가는 고정 요금 자체가 저렴합니다. 3년 총비용\\(월요금×36개월 \\+ 설치비 \\- 사은품\\)을 따져보는 것이 현명합니다.\n  - 요금 비교와 플랫폼별 견적은 [모요\\(Moyo\\) 인터넷 요금 비교](https://www.moyoplan.com/internets) 등에서 실시간 확인이 가능합니다. [1] [2]\n\n거주하시는 지역\\(시/구/동\\)과 인터넷 단독으로 쓸지, TV랑 결합할 예정인지 알려주시면 더 정확한 업체와 최적 요금대를 추천해 드릴 수 있습니다.\n\n\n### References\n\n[0] [알뜰 인터넷 요금제 비교 정리\\! 알뜰 통신사 종류부터 추천까지 한번에 ...](https://www.google.com/goto?url=CAES3wMBxCJF12LxGppEd5WBUz0T8mQ_JZ8fapCxriyz2AfUY7PdqZcox7-gNv5PmIDueyVyKf-EEwAMRIjouiRStHPBE-K1DjQGEOHAS5SzOGBYhQUNuB6gPUe43El7aUN7W7sCC7UQ69v49oW--EnXhLKuEeSlHGBcQ2s3-G7YDhVulC9WcGOjAZadAlB1pq44N5apI13IqC2lT18Gfhe8MoLMlhVTbZUg_dDH4czF5KUpEb3LZkkK-_YT30jxPUjtBa1Jk8PnQJkv4lH4rgX5KGO1vsgi9d2sW7GtyXL87PR1c36oIee9ca0LoNEvtfgStJir9jpKLc6-L_Qju9DuWT0qsOkYs-ARlDxpFwg2hXPtpDWGXGrGedE1dH8PuWmB-ptTDzU16mvT5c6gw_JNFxqpZcbb28CqyNxyDmcjs2WBZ3hSsxFP9_BfBap041IP2vtvK1Bt17BBrWI7lGvgneGieFyXTzXNlrE1x8YKVX7F32FjyTcG08pp3OcknIwsDhaWi27OgmSJCLtWs3lPOBiIsnQcybg6WioImFIlSdDudmMnk1IDLC85kq4Gkq533NNVogM6bEIJ_6odOujqwL54JTsVbTTUOhNwWWDhSHa5sZ-zG2xs_vIosTP7k9fJ9A) — ✓ 인터넷 TV를 결합해야 저렴해져요. 알뜰 절대 아닙니다\\! \\[메이저 3사 통신사 월요금\\] ; 통신사. SK. KT. LG U\\+ · 22,000원. 1G. 38,500원.\n\n[1] [LG헬로비전·딜라이브·KT HCN·스카이라이프 어디가 저렴할까? 알뜰 ...](https://www.google.com/goto?url=CAESgQEBxCJF1xOQY12NGXQZJoBDhIKe_GPRgDSMP6Kl97r99nYxiAzLS3xcHe3CQYx3f10ooUII0HOAL3vaSwMTYrQfwYTXLxLkiv9J1AA-Mr-9tpUYHugmRMb8mpd0eF2207z_ij2qfp1DhPXo9eqx8h02Id0et5VZY8RGKydMaIth1vg) — 100M 인터넷 단독은 딜라이브가 월 17,600원, 1G 인터넷 단독에서도 딜라이브는 이득온 비교 데이터상 779,700원으로 계산됩니다. 1,044,300원입니다.\n\n[2] [나에게 맞는 인터넷 찾기 \\| 모요, 모두의요금제](https://www.google.com/goto?url=CAESXgHEIkXXrUsE_L33UyZZ-69MOJC7ztYCNDSmAx6_bFV6R-O26kvMnHzC8BAuugkRhOhWOOLv8nf1VGazWyZZp4f3w0MPOyVHNMnYIa0fwyya0UU77UmzFvMrm_dqxrY) — 모요 인터넷 요금 비교 \\(500Mbps \\+ TV 3년 약정, 부가세 포함\\): LG U\\+: 월 18,892원. KT: 월 27,100원. SKylife: 월 28,512원 ・ 월 23,258원 ・ 108채널, 지역 확인 필요\\)\n\n[3] [케이블 인터넷 요금 총정리 \\- 전국 23개 권역 어디나 같은 가격 \\(2026년 ...](https://www.google.com/goto?url=CAESaAHEIkXXNZ74KgaYC92wBtRVqf4fwsxe1okmhwDu6ayEEI2ZBXKeu_bGaBgRF4b_OKmTuYz4qUT5SPvzBw7a3nF2B-m8JKOKc2fqIbWvX0YiiasP7jBhVLqLJtWcB0NFAcwO9NEmYfbm) — 인터넷 100M \\+ B tv POP 180. 결합 19,800원. 인터넷 100M \\+ B tv POP 230. 결합 22,000원. 결합 24,200원.",
+   "entities": [
+    {
+     "id": "5ba4187b-7421-4a70-8e72-d649b7194fe7",
+     "slug": "딜라이브",
+     "name": "딜라이브",
+     "rank": 1
+    },
+    {
+     "id": "b66d1feb-bbf5-49b4-b3b0-6c775090505e",
+     "slug": "lg헬로비전",
+     "name": "LG헬로비전",
+     "rank": 2
+    },
+    {
+     "id": "83d007b9-b697-4621-a8b6-e7ec410f158c",
+     "slug": "kt스카이라이프",
+     "name": "KT스카이라이프",
+     "rank": 3
+    },
+    {
+     "id": "55ce53e7-8809-43ea-9d31-1ff6c48a56f4",
+     "slug": "모요",
+     "name": "모요",
+     "rank": 5
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%95%8C%EB%9C%B0_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%9A%94%EA%B8%88%EC%A0%9C_%EB%B9%84%EA%B5%90_%EC%A0%95%EB%A6%AC!_%EC%95%8C%EB%9C%B0_%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%A2%85%EB%A5%98%EB%B6%80%ED%84%B0_%EC%B6%94%EC%B2%9C%EA%B9%8C%EC%A7%80_%ED%95%9C%EB%B2%88%EC%97%90!%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%94%84,_%ED%97%AC%EB%A1%9C%EB%B9%84%EC%A0%84,_BTV_POP-72093",
+     "domain": "ajd.co.kr",
+     "title": "알뜰 인터넷 요금제 비교 정리! 알뜰 통신사 종류부터 추천까지 한번에 ..."
+    },
+    {
+     "url": "https://gogoido.com/community/tips/cable-internet-provider-comparison",
+     "domain": "gogoido.com",
+     "title": "LG헬로비전·딜라이브·KT HCN·스카이라이프 어디가 저렴할까? 알뜰 ..."
+    },
+    {
+     "url": "https://www.moyoplan.com/internets",
+     "domain": "moyoplan.com",
+     "title": "나에게 맞는 인터넷 찾기 | 모요, 모두의요금제"
+    },
+    {
+     "url": "https://blog.naver.com/beomchjb/224385146318",
+     "domain": "blog.naver.com",
+     "title": "케이블 인터넷 요금 총정리 - 전국 23개 권역 어디나 같은 가격 (2026년 ..."
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "status": "ok",
+   "response_text": "요금이 가장 저렴한 케이블(알뜰) 인터넷 업체로는 딜라이브, LG헬로비전, KT스카이라이프를 가장 많이 추천합니다. 통신 3사(KT·SK·LG)의 기본 요금인 월 22,000원(100M 단독 기준)보다 매월 고정으로 나가는 요금이 저렴해 실속을 챙기기에 좋습니다 .\n\n## 주요 케이블 인터넷 요금 비교 (3년 약정·부가세 포함)\n\n각 업체는 서비스 권역과 주력 할인 방식이 다르므로 거주 지역과 TV 결합 여부에 따라 유불리가 나뉩니다.\n\n## 상황별 업체 추천 가이드\n\n- 인터넷 단독 최저가를 원할 때. 딜라이브 는 100M 기준 월 17,600원, 320M~500M급도 월 19,800원~20,900원대로 통신사 중 기본 월 납부액이 가장 낮습니다. 단, 수도권 일부 지역에서만 설치되므로 먼저 딜라이브 설치 가능 지역 조회 를 거쳐야 합니다.\n\n- 휴대폰 결합과 OTT 시청을 중시할 때. LG헬로비전 은 사용 중인 휴대폰 통신사(SK·KT·LG)와 관계없이 결합 할인을 받을 수 있어 유리합니다. 넷플릭스, 유튜브, 티빙, 디즈니+ 등 주요 OTT 앱을 셋톱박스에서 폭넓게 지원하는 점도 강점입니다 .\n\n- 지방 거주자나 전국 설치가 필요할 때. 지역 케이블망이 들어오지 않는 곳이라면 전국 서비스가 가능한 KT스카이라이프 가 대안이 됩니다. 사은품을 현금 대신 월 요금 추가 할인(홈결합 등)으로 선택하면 매월 나가는 고정비를 크게 줄일 수 있습니다.\n\n## 가입 전 필수 확인 사항\n\n- 설치 가능 지역 확인. 케이블 인터넷은 업체별로 서비스 권역(SO)이 나뉘어 있어 주소지 조회가 필수입니다.\n\n- 대칭형 망 여부 체크. 일부 구형 케이블(HFC) 망은 업로드 속도가 느린 비대칭형일 수 있으므로 상담 시 대칭형 광케이블 설치가 가능한 주소인지 먼저 확인하는 것이 좋습니다.\n\n- 총비용(월 요금 + 현금 사은품) 비교. 100M 단독 상품은 사은품이 적은 케이블 인터넷이 유리하지만, 500M 이상이나 TV 결합 상품은 통신 3사 온라인 대리점의 현금 사은품(30만~40만 원대)을 36개월로 나누어 계산했을 때 체감 요금이 더 저렴해지는 경우도 많습니다.\n\n거주 중이신 시·구 지역명과 TV 결합 여부(또는 원하시는 인터넷 속도)를 알려주시면, 해당 주소에서 설치 가능한 업체 중 실제 체감 월 요금이 가장 저렴한 조합을 딱 맞춰 추천해 드릴게요.",
+   "entities": [
+    {
+     "id": "5ba4187b-7421-4a70-8e72-d649b7194fe7",
+     "slug": "딜라이브",
+     "name": "딜라이브",
+     "rank": 1
+    },
+    {
+     "id": "b66d1feb-bbf5-49b4-b3b0-6c775090505e",
+     "slug": "lg헬로비전",
+     "name": "LG헬로비전",
+     "rank": 2
+    },
+    {
+     "id": "83d007b9-b697-4621-a8b6-e7ec410f158c",
+     "slug": "kt스카이라이프",
+     "name": "KT스카이라이프",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%95%8C%EB%9C%B0_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%9A%94%EA%B8%88%EC%A0%9C_%EB%B9%84%EA%B5%90_%EC%A0%95%EB%A6%AC!_%EC%95%8C%EB%9C%B0_%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%A2%85%EB%A5%98%EB%B6%80%ED%84%B0_%EC%B6%94%EC%B2%9C%EA%B9%8C%EC%A7%80_%ED%95%9C%EB%B2%88%EC%97%90!%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%94%84,_%ED%97%AC%EB%A1%9C%EB%B9%84%EC%A0%84,_BTV_POP-72093",
+     "domain": "ajd.co.kr",
+     "title": "알뜰 인터넷 요금제 비교 정리! 알뜰 통신사 종류부터 추천까지 한번에!(스카이라이프, 헬로비전, BTV POP)"
+    },
+    {
+     "url": "https://gogoido.com/community/tips/cable-internet-provider-comparison",
+     "domain": "gogoido.com",
+     "title": "LG헬로비전·딜라이브·KT HCN·스카이라이프 어디가 저렴할까? 알뜰 케이블 인터넷 4사 비교"
+    },
+    {
+     "url": "https://acstory.tistory.com/997",
+     "domain": "acstory.tistory.com",
+     "title": "2026 인터넷 요금제 비교 완벽 가이드 | 가격표·결합할인·위약금 총정리"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/LG%ED%97%AC%EB%A1%9C%EB%B9%84%EC%A0%84_%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B0%80%EC%9E%85,_%EC%9C%A0%EC%9D%BC%ED%95%98%EA%B2%8C_%EB%AA%A8%EB%93%A0_%ED%86%B5%EC%8B%A0%EC%82%AC%EC%99%80_%EA%B2%B0%ED%95%A9_%EA%B0%80%EB%8A%A5!-27743",
+     "domain": "ajd.co.kr",
+     "title": "헬로비전 인터넷, 왜 이렇게 쌀까? 요금·속도·품질까지 한눈에 정리!"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EB%94%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C_%EC%9A%94%EA%B8%88%EC%A0%9C_%EC%A0%95%EB%A6%AC!_%EC%A0%80%EB%A0%B4%ED%95%9C_%EC%9D%B8%ED%84%B0%EB%84%B7,_%EC%86%8D%EB%8F%84,_%EC%82%AC%EC%9D%80%ED%92%88%EA%B9%8C%EC%A7%80_%EC%A0%84%EB%B6%80_%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94.%EC%85%8B%ED%86%B1%EB%B0%95%EC%8A%A4,_VOD-67610",
+     "domain": "ajd.co.kr",
+     "title": "딜라이브 요금제 정리! 저렴한 인터넷, 속도, 사은품까지 전부 알려드릴게요 ..."
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%95%8C%EB%9C%B0_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%9A%94%EA%B8%88%EC%A0%9C_%EB%B9%84%EA%B5%90_%EC%B4%9D%EC%A0%95%EB%A6%AC,_%EC%9D%B4_%EA%B8%80%EB%A7%8C_%EC%9D%BD%EC%9C%BC%EB%A9%B4_%EC%95%9E%EC%9C%BC%EB%A1%9C_%EC%97%AC%EB%9F%AC_%EA%B8%80_%ED%81%B4%EB%A6%AD%ED%95%A0_%ED%95%84%EC%9A%94_%EC%97%86%EC%96%B4%EC%9A%94.-24407",
+     "domain": "ajd.co.kr",
+     "title": "알뜰 인터넷 요금제 종류 비교 추천, 이 글 하나로 총정리!"
+    },
+    {
+     "url": "https://gogoido.com/guide/tv-only",
+     "domain": "gogoido.com",
+     "title": "인터넷 없이 TV만 설치하는 TV 단독 요금 - 스카이라이프·헬로비전·딜라이브·HCN | 이득온"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=f7c430-19ik",
+     "domain": "youtube.com",
+     "title": "인터넷 요금이 겨우 국밥 한그릇? 이것만 알면 됩니다! (알뜰 인터넷 KT스카이라이프vs LG헬로비전 vs SK T브로드밴드 비교)"
+    },
+    {
+     "url": "https://www.bohumpixel.com/post/%EA%B0%80%EC%9E%A5%EC%A0%80%EB%A0%B4%ED%95%9C%EC%9D%B8%ED%84%B0%EB%84%B7%EC%9A%94%EA%B8%88",
+     "domain": "bohumpixel.com",
+     "title": "2026 가장 저렴한 인터넷요금 ✔️최저가 8,167원 만드는법"
+    },
+    {
+     "url": "http://internet-sol.com/board_free01/board_list.asp?search_txt=&search_key=&page=126&nowblock=8",
+     "domain": "internet-sol.com",
+     "title": "초고속인터넷 가입 | 요금제·현금사은품 비교"
+    },
+    {
+     "url": "https://m.blog.naver.com/dicagallery/224066004431",
+     "domain": "m.blog.naver.com",
+     "title": "알뜰인터넷 딜라이브 현대 hcn 요금 가입 비교 kt 스카이라이프 lg 헬로비전 티비 연결 설치(아파트 tv 수신료) : 네이버 블로그 - NAVER"
+    },
+    {
+     "url": "https://gogoido.com/officenet/budget-business",
+     "domain": "gogoido.com",
+     "title": "알뜰·케이블 인터넷 사업자 가입 - 헬로비전·딜라이브·스카이라이프·HCN·SK 알뜰 사업장 요금과 서류 | 이득온"
+    },
+    {
+     "url": "https://m.blog.naver.com/eunkk1357/223166681761",
+     "domain": "m.blog.naver.com",
+     "title": "짠테크 :: 내돈내산 인터넷비용비교(KT/LG/헬로비전/스카이라이프/딜라이브) - 네이버 블로그"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "status": "ok",
+   "response_text": "월 요금만 보면 **딜라이브 27,500원, SKB 29,700원, LG헬로비전 32,890원** 순으로 저렴해 딜라이브를 우선 추천해요. 다만 지역별 설치 가능 여부와 속도, 사은품 유무, 약정 종료 후 요금을 함께 비교하는 편이 좋습니다. [1, 2, 3, 4]\n\n### 케이블 인터넷 업체별 요금 비교\n\n| 업체 | 월 요금 | 주요 특징 | 확인 사항 |\n|---|---:|---|---|\n| 딜라이브 | 27,500원 | 수도권 중심, 낮은 월 부담 | 지역·채널·실효 속도 |\n| SKB | 29,700원 | 케이블·알뜰 상품, 사은품 거의 없음 | 약정·부가서비스·사후관리 |\n| LG헬로비전 | 32,890원 | 지역 케이블 기반, 일부 결합 혜택 | 주소별 속도·사후관리 |\n| KT스카이라이프 | 37,400원 | 위성방송 결합형 | 기가급 속도·지역망 |\n\n [1, 5, 3, 4]\n\n표의 요금은 **500메가 인터넷과 TV 결합 상품**을 기준으로 제시된 자료라서, 인터넷 단독이나 다른 속도를 원하면 견적이 달라져요. 특히 딜라이브와 SKB는 사은품이 없거나 매우 적은 대신 월 요금을 낮춘 구조이므로, 초기 지원금보다 약정 기간의 누적 납부를 기준으로 비교하는 편이 적절합니다. [1, 2, 5]\n\n### 저가형 케이블 인터넷의 장단점과 주의사항\n\n- **장점:** 통신 3사 본상품보다 월 납부액이 낮고, 약정 기간 동안 누적 비용을 줄이기 쉬워요. [2, 5]\n- **주의점:** 케이블 회선은 동축 케이블을 이용하므로 광케이블보다 전송 속도가 느릴 수 있고, 주변 가구의 사용량이 몰리는 시간에는 끊김이나 속도 저하가 나타날 수 있어요. [2, 5]\n- **제품 구분:** SK 알뜰은 케이블과 POP 방식으로 나뉘며, POP는 광랜을 이용하지만 케이블 방식은 회선 특성에 따른 품질 편차가 있을 수 있습니다. [5]\n- **지원금 착시:** 케이블·알뜰 상품은 현금 사은품이 없거나 미미한 경우가 많아, 큰 지원금을 기대하기보다는 월 요금 절감 효과를 보는 구조예요. [2, 5]\n\n### 실제 가입 시 고려해야 할 조건\n\n1. **설치 주소:** 모든 주소에서 같은 업체의 모든 상품을 이용할 수 있는 것은 아니므로, 계약 전에 설치 가능 여부를 확인해야 해요. [5]\n2. **인터넷 단독 여부:** TV 결합 요금과 인터넷 단독 요금은 다르므로 원하는 구성으로 견적을 받아야 합니다. [1, 2]\n3. **속도와 회선 방식:** 100메가인지 500메가인지뿐 아니라 케이블 방식인지 POP 방식인지도 확인하는 편이 좋아요. [1, 5]\n4. **약정 총비용:** 월 요금에 약정 개월 수를 곱하고, 약정 종료 후 정상 요금 전환 여부와 장비 임대료를 함께 계산해야 합니다. [2]\n5. **결합 할인:** 휴대폰이나 가족 결합이 가능하다면 할인 폭을 확인하되, 결합 때문에 월 요금이 높아지는지도 따로 비교해야 해요. [6, 1]\n6. **사후관리 범위:** 지역 케이블 사업자는 주소에 따라 서비스 범위가 달라질 수 있으므로 장애 대응과 방문 수리 조건을 확인하는 것이 안전합니다. [1, 2]\n\n원하시는 인터넷 구성과 속도에 맞춰 업체별 정확한 견적을 다시 비교해 드릴 수 있어요.\n인터넷 단독 상품을 찾으시나요, 아니면 TV 결합 상품을 찾으시나요?\n\n[1] [인터넷 어디서 가입해야 제일 싸요? | 인터넷 가입 FAQ](https://netpick.co.kr/internet-faq/price/q7l3fz4)\n[2] [지역 유선방송(케이블) 인터넷 요금과 속도, 장단점 정리 | 인터넷 가이드](https://netpick.co.kr/internet-guide/speed/speed-157)\n[3] [인터넷 AS 수리기사가 오면 출장비를 내야 하나요? | 인터넷 가입 FAQ](https://netpick.co.kr/internet-faq/account/q17f7pl)\n[4] [인터넷 TV 결합 KT 기가지니 활용법과 블루투스 연결 정리 | 인터넷 가이드](https://netpick.co.kr/internet-guide/bundle/bundle-147)\n[5] [SK 인터넷 알뜰(BTV 케이블·POP) 요금과 설치 가능 지역 정리 | 인터넷 가이드](https://netpick.co.kr/internet-guide/carrier/carrier-525)\n[6] [딜라이브 요금제 정리! 저렴한 인터넷, 속도, 사은품까지 전부 알려드릴게요.(셋톱박스, VOD)](https://www.ajd.co.kr/contents/basic-tip/detail/%EB%94%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C_%EC%9A%94%EA%B8%88%EC%A0%9C_%EC%A0%95%EB%A6%AC!_%EC%A0%80%EB%A0%B4%ED%95%9C_%EC%9D%B8%ED%84%B0%EB%84%B7,_%EC%86%8D%EB%8F%84,_%EC%82%AC%EC%9D%80%ED%92%88%EA%B9%8C%EC%A7%80_%EC%A0%84%EB%B6%80_%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94.%EC%85%8B%ED%86%B1%EB%B0%95%EC%8A%A4,_VOD-67610)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "5ba4187b-7421-4a70-8e72-d649b7194fe7",
+     "slug": "딜라이브",
+     "name": "딜라이브",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "b66d1feb-bbf5-49b4-b3b0-6c775090505e",
+     "slug": "lg헬로비전",
+     "name": "LG헬로비전",
+     "rank": 3
+    },
+    {
+     "id": "83d007b9-b697-4621-a8b6-e7ec410f158c",
+     "slug": "kt스카이라이프",
+     "name": "KT스카이라이프",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://netpick.co.kr/internet-faq/price/q7l3fz4",
+     "domain": "netpick.co.kr",
+     "title": "인터넷 어디서 가입해야 제일 싸요? | 인터넷 가입 FAQ"
+    },
+    {
+     "url": "https://netpick.co.kr/internet-guide/speed/speed-157",
+     "domain": "netpick.co.kr",
+     "title": "지역 유선방송(케이블) 인터넷 요금과 속도, 장단점 정리 | 인터넷 가이드"
+    },
+    {
+     "url": "https://netpick.co.kr/internet-faq/account/q17f7pl",
+     "domain": "netpick.co.kr",
+     "title": "인터넷 AS 수리기사가 오면 출장비를 내야 하나요? | 인터넷 가입 FAQ"
+    },
+    {
+     "url": "https://netpick.co.kr/internet-guide/bundle/bundle-147",
+     "domain": "netpick.co.kr",
+     "title": "인터넷 TV 결합 KT 기가지니 활용법과 블루투스 연결 정리 | 인터넷 가이드"
+    },
+    {
+     "url": "https://netpick.co.kr/internet-guide/carrier/carrier-525",
+     "domain": "netpick.co.kr",
+     "title": "SK 인터넷 알뜰(BTV 케이블·POP) 요금과 설치 가능 지역 정리 | 인터넷 가이드"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EB%94%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C_%EC%9A%94%EA%B8%88%EC%A0%9C_%EC%A0%95%EB%A6%AC!_%EC%A0%80%EB%A0%B4%ED%95%9C_%EC%9D%B8%ED%84%B0%EB%84%B7,_%EC%86%8D%EB%8F%84,_%EC%82%AC%EC%9D%80%ED%92%88%EA%B9%8C%EC%A7%80_%EC%A0%84%EB%B6%80_%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94.%EC%85%8B%ED%86%B1%EB%B0%95%EC%8A%A4,_VOD-67610",
+     "domain": "ajd.co.kr",
+     "title": "딜라이브 요금제 정리! 저렴한 인터넷, 속도, 사은품까지 전부 알려드릴게요.(셋톱박스, VOD)"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "status": "ok",
+   "response_text": "요금 저렴한 케이블 인터넷 업체를 찾으신다면, SK BTV 알뜰 인터넷이나 지역 케이블 방송 사업자가 제공하는 상품을 고려해 볼 수 있으나, 지역 및 회선 방식의 한계가 있다는 점을 염두에 두셔야 합니다.[1] [2]\n\n### 저렴한 인터넷 옵션 비교[1] [2]\n\n| 구분 | 주요 특징 | 장점 | 단점 |\n|---|---|---|---|\n| SK BTV 알뜰 인터넷 | SK 통신망 기반의 알뜰 상품 | 통신 3사 대비 월 요금이 저렴함 | 케이블 기반으로 지역 및 회선 한계가 있음 |\n| 지역 케이블 인터넷 | 딜라이브, CMB 등 케이블 사업자 제공 | 통신 3사 대비 월 요금이 저렴한 경우가 많음 | 동축 케이블 사용으로 속도 불안정 및 노후 장비 문제 발생 가능 |\n| LG헬로비전 광랜 | 지역 케이블 사업자 상품 | 광랜 상품은 메이저 통신사와 유사한 속도를 제공 | 설치 가능 지역을 반드시 확인해야 함 |\n\n### 고려 시 유의사항\n\n*   지역적 제약: 알뜰 인터넷이나 지역 케이블 인터넷은 전국적으로 설치가 불가능하거나 특정 지역에 한정될 수 있으므로, 가입 전 반드시 설치 가능 지역을 확인해야 합니다.[1] [2]\n*   품질과 요금의 관계: 월 요금이 저렴한 대신 현금 사은품이 미미하거나, 동축 케이블 사용으로 인해 속도 불안정이나 품질 이슈가 발생할 수 있습니다.[2] [6]\n*   최적 선택: 인터넷 사용량이 적고 월 고정비를 낮추고 싶다면 지역 유선 방송이 현실적인 선택이 될 수 있으나, 사용 패턴과 인입 상황에 맞춰 비교하는 것이 중요합니다.[2] [6]",
+   "entities": [
+    {
+     "id": "5ba4187b-7421-4a70-8e72-d649b7194fe7",
+     "slug": "딜라이브",
+     "name": "딜라이브",
+     "rank": 2
+    },
+    {
+     "id": "2e039208-524f-4b3a-95a7-cdbd91185a15",
+     "slug": "cmb-케이블-방송사",
+     "name": "CMB (케이블 방송사)",
+     "rank": 3
+    },
+    {
+     "id": "b66d1feb-bbf5-49b4-b3b0-6c775090505e",
+     "slug": "lg헬로비전",
+     "name": "LG헬로비전",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://netpick.co.kr/internet-guide/carrier/carrier-535",
+     "domain": "netpick.co.kr",
+     "title": "SK BTV 알뜰 인터넷 요금, 케이블·POP 저렴한 이유와 지역 한계 정리 | 인터넷 가이드"
+    },
+    {
+     "url": "https://netpick.co.kr/internet-guide/price/price-206",
+     "domain": "netpick.co.kr",
+     "title": "지역(케이블) 인터넷 요금이 싼 이유와 가입 전 확인할 단점 | 인터넷 가이드"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%A7%80%EC%97%AD_%EC%9C%A0%EC%84%A0_%EB%B0%A9%EC%86%A1,_%EC%99%9C_%EC%A0%80%EB%A0%B4%ED%95%9C%EA%B1%B8%EA%B9%8C_%EC%A7%80%EC%97%AD%EB%B0%A9%EC%86%A1_%EC%9D%B8%ED%84%B0%EB%84%B7%EC%9D%98_%ED%8A%B9%EC%A7%95,_%EC%9A%94%EA%B8%88,_%EC%86%8D%EB%8F%84,_%EC%9E%A5%EB%8B%A8%EC%A0%90_%EC%A0%84%EB%B6%80_%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94!%EC%BC%80%EC%9D%B4%EB%B8%94-65035",
+     "domain": "ajd.co.kr",
+     "title": "지역 유선 방송, 왜 저렴한걸까? 지역방송 인터넷의 특징, 요금, 속도, 장단점 전부 알려드릴게요!(케이블)"
+    }
+   ]
+  }
+ ]
+}

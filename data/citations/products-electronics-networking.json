@@ -1,0 +1,1110 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-24T08:16:01.569Z"
+ },
+ "category": {
+  "key": "products-electronics-networking",
+  "name_ko": "공유기 및 네트워크 기기",
+  "name_en": "Wi-Fi Routers & Networking",
+  "name_ja": "Wi-Fiルーター・ネットワーク機器",
+  "level": 3,
+  "geo_mode": null
+ },
+ "week_start": "2026-12-20",
+ "weeks": [
+  "2026-12-20",
+  "2026-12-13",
+  "2026-12-06",
+  "2026-11-29",
+  "2026-11-22",
+  "2026-11-15",
+  "2026-11-08",
+  "2026-11-01",
+  "2026-10-25",
+  "2026-09-27",
+  "2026-08-30",
+  "2026-07-05"
+ ],
+ "answers": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  }
+ ],
+ "types": [
+  {
+   "type": "portal",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "social",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "community",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "directory",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "shopping",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "reference",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "public",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "other",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  }
+ ],
+ "domains": [
+  {
+   "domain": "iptime.com",
+   "type": "other",
+   "responses": 10,
+   "questions": 4,
+   "models": 4,
+   "urls": [
+    {
+     "url": "https://iptime.com/support/faq/27673",
+     "title": "[Easy Mesh] 아파트 전용면적별 공유기 추천 가이드 | 고객지원 - ipTIME",
+     "responses": 4
+    },
+    {
+     "url": "https://iptime.com/support/faq/27713",
+     "title": "[ipTIME 공유기] 가성비 좋은 공유기 6종 추천",
+     "responses": 2
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "blog.naver.com",
+   "type": "portal",
+   "responses": 8,
+   "questions": 4,
+   "models": 2,
+   "urls": [
+    {
+     "url": "https://blog.naver.com/techclip-/224516819508",
+     "title": "와이파이7 공유기 추천 2026, 이름만 보고 샀다가 속도 그대로인 함정 3가지",
+     "responses": 2
+    },
+    {
+     "url": "https://blog.naver.com/107jj/224443544605",
+     "title": "집에서 와이파이가 특정 방에서만 안 터진다면? 공유기 위치·와이파이 증폭기·메시 와이파이 완벽 비교",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "tilnote.io",
+   "type": "other",
+   "responses": 5,
+   "questions": 3,
+   "models": 3,
+   "urls": [
+    {
+     "url": "https://tilnote.io/pages/6a39c9fa478fbed2738008b0",
+     "title": null,
+     "responses": 2
+    },
+    {
+     "url": "https://tilnote.io/en/pages/6a39c9fa478fbed2738008b0",
+     "title": "2026 와이파이 공유기 추천 Wi-Fi 6·7 비교 가이드 - TILNOTE",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "product.shopping.naver.com",
+   "type": "shopping",
+   "responses": 4,
+   "questions": 4,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12384725353&tr=aitab",
+     "title": "ipTIME AX3000SE 와이파이6 듀얼밴드 기가비트 유무선 공유기 이지메시 VPN",
+     "responses": 2
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10298289144&tr=aitab",
+     "title": "[아이피타임 쇼핑몰] AX3000SM 와이파이6 기가비트 유무선공유기",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "tp-link.com",
+   "type": "other",
+   "responses": 4,
+   "questions": 3,
+   "models": 2,
+   "urls": [
+    {
+     "url": "https://www.tp-link.com/kr/best-wifi6-router/",
+     "title": "WiFi 6 공유기가 무엇인가요? 어떤 것을 사용하는 것이 좋을까요? - TP-Link",
+     "responses": 1
+    },
+    {
+     "url": "https://www.tp-link.com/kr/home-networking/deco/deco-be65/v2%20%281-pack%29/",
+     "title": "Deco BE65 | BE11000 통합 홈 메시 Wi-Fi 7 시스템 | TP-Link 대한민국",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "youtube.com",
+   "type": "social",
+   "responses": 4,
+   "questions": 3,
+   "models": 2,
+   "urls": [
+    {
+     "url": "https://www.youtube.com/watch?v=kJS1bMUWaGs",
+     "title": null,
+     "responses": 2
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0oFFbPpKRfI",
+     "title": null,
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "internet.dallago.me",
+   "type": "other",
+   "responses": 2,
+   "questions": 2,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://internet.dallago.me/Article/Detail/74",
+     "title": "dallago.me",
+     "responses": 2
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "note.com",
+   "type": "portal",
+   "responses": 2,
+   "questions": 2,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://note.com/mocchan/n/n09d4f6026c6f?hl=ko",
+     "title": null,
+     "responses": 1
+    },
+    {
+     "url": "https://note.com/mocchan/n/nee24c03da70f?hl=ko",
+     "title": null,
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "prod.danawa.com",
+   "type": "shopping",
+   "responses": 2,
+   "questions": 2,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://prod.danawa.com/info/?pcode=124154477",
+     "title": "EFM ipTIME BE3600plus 유무선공유기 : 다나와 가격비교",
+     "responses": 1
+    },
+    {
+     "url": "https://prod.danawa.com/list/?cate=112804",
+     "title": "공유기 : 다나와 가격비교",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "ajd.co.kr",
+   "type": "other",
+   "responses": 1,
+   "questions": 1,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4_%EC%A6%9D%ED%8F%AD%EA%B8%B0,_%EC%9B%90%EB%A6%AC_%EB%AA%A8%EB%A5%B4%EB%A9%B4_%EC%95%84%EB%AC%B4%EB%9F%B0_%ED%9A%A8%EA%B3%BC_%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4.-41369",
+     "title": "무선 와이파이 증폭기 뭐가 좋을까? 추천 제품부터 유리한 방법까지!",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "asus.com",
+   "type": "other",
+   "responses": 1,
+   "questions": 1,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://www.asus.com/kr/networking-iot-servers/wifi-7/all-series/filter/",
+     "title": "All series｜WiFi 7｜ASUS 한국",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "atobshop.co.kr",
+   "type": "other",
+   "responses": 1,
+   "questions": 1,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://atobshop.co.kr/iptime_router/?idx=255",
+     "title": "아이피타임 BE3600 PLUS 와이파이 유무선공유기 (4포트/기가비트 ...",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  }
+ ]
+}

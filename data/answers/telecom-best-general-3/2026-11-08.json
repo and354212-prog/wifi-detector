@@ -1,0 +1,487 @@
+{
+ "question": {
+  "slug": "telecom-best-general-3",
+  "text": "집 인터넷 설치하려는데 어느 통신사가 좋아?",
+  "status": "active",
+  "intent": "best"
+ },
+ "week_start": "2026-11-08",
+ "methodology_version": "4.2",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "weight": 0.18,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "name": "Gemini 3.6 Flash",
+   "weight": 0.15,
+   "web_search": true
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "weight": 0.24,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "name": "Microsoft Copilot",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "name": "Google AI Mode",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "weight": 0.09,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "weight": 0.07,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "weight": 0.21,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "**한 곳을 딱 꼽기는 어렵고, 이미 쓰고 있는 휴대폰 통신사와 거주 지역에 따라 달라집니다.** 최근 자료를 기준으로 정리하면 다음과 같습니다.\n\n**1. 기본 요금은 거의 같습니다.**\n정가 기준으로 3사 차이는 크지 않습니다. 3년 약정 단독 기준 100M는 대체로 2만 원대 초반이고, 500M와 1G는 3만 원대 중후반입니다. 다만 자료마다 수치가 조금씩 달라서(예: 100M가 LG U+ 22,000원 또는 23,100원) 가입 전 공식 홈페이지에서 최종 확인하는 것이 좋습니다.\n\n**2. 휴대폰 결합 할인이 가장 큰 변수입니다.**\n현재 쓰는 휴대폰 통신사와 맞추면 월 요금이 크게 줄어드는 경우가 많습니다. 한 비교 자료에서도 현재 사용 중인 휴대폰 통신사와 맞추는 것이 대부분의 경우 가장 저렴합니다라고 정리하고 있습니다. SK는 온가족 결합 할인이 강점인 것으로 소개되고, LG U+는 결합 시 인터넷 요금 할인 폭을 내세웁니다.\n\n**3. 품질 평가는 KT가 앞서는 편입니다.**\n한국표준협회의 2026 한국품질만족지수 조사에서 KT가 초고속인터넷 부문 1위를 차지했다고 KT가 발표했습니다(초고속인터넷과 IPTV, 이동통신 등 3개 부문 1위). 다만 이는 KT의 보도자료이므로 참고용으로 보세요.\n\n**4. 거주지에 따라 유리한 곳이 달라집니다.**\n아파트나 빌라가 케이블 방송 권역이라면 SK브로드밴드 케이블 상품이 휴대폰 결합 없이도 저렴하다는 분석이 있습니다. 인터넷과 TV를 함께 쓸 계획이라면 이 부분을 꼭 확인하세요.\n\n**5. 설치비와 추가 비용도 비교하세요.**\n요금제만 보고 가입하면 설치비나 출동비에서 차이가 날 수 있습니다. 예를 들어 KT는 출동비가 36,000원으로 고정되어 있다고 소개되고, SK브로드밴드는 프로모션 기간에 설치비를 면제하기도 합니다.\n\n**추천 진행 순서**\n1. 설치 주소로 통신사별 인터넷 가입 가능 여부와 케이블/인터넷 망 종류를 확인합니다.\n2. 현재 휴대폰 통신사의 결합 할인 금액을 계산합니다.\n3. 약정 기간(3년 기준 총비용), 설치비, 사은품을 합쳐서 비교합니다.\n4. 인터넷과 TV를 함께 쓰는지, 속도(100M/500M/1G)는 얼마나 필요한지 정합니다.\n\n원하시면 사용 중인 휴대폰 통신사, 거주 지역(아파트 여부 포함), 원하는 속도와 TV 시청 여부를 알려주세요. 그에 맞춰 대략적인 월 요금을 비교해 드리겠습니다.",
+   "entities": [
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://netpublic.kr/gnuboard/bbs/board.php?bo_table=notice&wr_id=13",
+     "domain": "netpublic.kr",
+     "title": "KT·SK·LG 인터넷 속도별 요금 비교 (2026년 기준) > 통신꿀팁"
+    },
+    {
+     "url": "https://www.seoultimes.news/news/article.html?no=2000101472",
+     "domain": "seoultimes.news",
+     "title": "[서울타임즈뉴스] KT, 한국품질만족지수 통신 3개 부문 1위…초고속인터넷 11년 연속"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "status": "ok",
+   "response_text": "집 인터넷은 **\"어디가 무조건 1등이다\"**라기보다는, **본인의 핸드폰 통신사**와 **주거 환경(아파트 vs 빌라/주택)**에 따라 최적의 선택이 달라집니다.\n\n통신 3사(KT, SK, LG U+)의 특징과 선택 기준을 정리해 드립니다.\n\n---\n\n### 1. 통신사별 장단점 비교\n\n#### 🟦 **KT (인터넷 품질 & 안정성이 최우선일 때)**\n* **장점:** \n  * **전국 최고 수준의 안정성:** 다운로드와 업로드 속도가 동일한 **대칭형 인터넷 비율이 가장 높습니다.**\n  * **해외 서버 & 온라인 게임 최적화:** 스팀 게임, 해외 서버 게임, 롤/발로란트 등 핑(Ping) 반응 속도가 가장 안정적입니다.\n  * **주택/빌라 거주 시 유용:** 아파트가 아닌 빌라나 단독주택은 KT 망이 가장 잘 들어가 있는 편입니다.\n* **단점:** 할인 혜택이나 현금 사은품 규모가 SK/LGU+에 비해 아주 약간 박한 편입니다.\n\n#### 🟥 **SK 브로드밴드 (가족이나 본인이 SKT 모바일 쓸 때)**\n* **장점:** \n  * **강력한 결합 할인:** 가족 중 SKT 휴대폰 사용자가 많다면 '요즘가족결합' 등을 통해 월 인터넷/통신 요금을 가장 많이 할인받을 수 있습니다.\n* **단점:** \n  * 오래된 주택/빌라의 경우 간혹 **비대칭형 인터넷**(업로드 속도가 느리고 핑이 튀는 방식)이 들어갈 수 있어, 설치 전 라인 확인이 필요합니다. (아파트는 문제없음)\n\n#### 🟪 **LG U+ (TV 콘텐츠 & LG 모바일 쓸 때)**\n* **장점:** \n  * **IPTV/콘텐츠 특화:** 넷플릭스, 디즈니+, 아이들나라 등 TV 셋톱박스 기능과 UI 반응 속도가 가장 빠르고 편리합니다.\n  * **기본 혜택:** 고성능 와이파이 공유기 임대 혜택이나 사은품 규모가 비교적 넉넉합니다.\n  * LG U+ 모바일과 결합 시 할인 혜택이 큽니다.\n* **단점:** SK와 마찬가지로 일부 노후 주택/빌라에서는 비대칭형 라인이 걸릴 수 있어 사전 확인이 필요합니다.\n\n---\n\n### 2. 나에게 맞는 통신사 찾는 결정 공식\n\n1. **1순위: 핸드폰 통신사와 동일하게 맞추기 (가장 중요)**\n   * **본인 또는 가족 휴대폰이 SKT** ➡️ **SK 브로드밴드**\n   * **본인 또는 가족 휴대폰이 KT** ➡️ **KT**\n   * **본인 또는 가족 휴대폰이 LG U+** ➡️ **LG U+**\n   * *(모바일+인터넷 결합 할인이 월 몇 천 원~몇 만 원 이상 차이 나기 때문에 웬만하면 맞추는 것이 유리합니다.)*\n\n2. **2순위: 알뜰폰 사용 중이거나 결합할 휴대폰이 없을 때**\n   * **게임(LOL, 스팀 등)을 즐기거나 주택/빌라에 산다** ➡️ **KT**\n   * **TV로 넷플릭스/유튜브/아이들나라 등을 자주 본다** ➡️ **LG U+**\n   * **극가성비를 원한다** ➡️ **KT 스카이라이프** 또는 **LG 헬로비전** (알뜰 인터넷)\n\n---\n\n### 3. 인터넷 가입 시 꼭 알아야 할 팁 3가지\n\n1. **속도 선택 가이드 (3년 약정 기준)**\n   * **100메가:** 1인 가구, 웹서핑, 유튜브 시청 위주 (기본용)\n   * **500메가 (가장 추천):** 2인 이상 가구, 온라인 게임, 4K 영상 시청, 빠른 다운로드 필요시\n   * **1기가:** 방송 송출, 대용량 파일 업로드/다운로드가 빈번한 환경\n\n2. **설치 전 \"대칭형 인터넷\"인지 확인하기**\n   * 주택/빌라에 설치할 경우, 신청 시 상담원에게 **\"저희 주소지에 대칭형(FTTH) 인터넷이 들어가나요?\"**라고 물어보세요. 비대칭형이면 업로드 속도가 느리고 렉이 심할 수 있습니다.\n\n3. **가입 경로 (사은품 혜택)**\n   * 통신사 본사 공식 홈페이지보다는 **공식 승인받은 인터넷 비교/가입 대리점**을 통해 가입할 때 경품고시제 기준 최대 현금 사은품(3년 약정, 인터넷+TV 가입 기준 약 40만 원대)을 지원받을 수 있습니다.",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    },
+    {
+     "id": "83d007b9-b697-4621-a8b6-e7ec410f158c",
+     "slug": "kt스카이라이프",
+     "name": "KT스카이라이프",
+     "rank": 5
+    },
+    {
+     "id": "b66d1feb-bbf5-49b4-b3b0-6c775090505e",
+     "slug": "lg헬로비전",
+     "name": "LG헬로비전",
+     "rank": 6
+    }
+   ],
+   "citations": []
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "**휴대폰 결합이 있으면 그 통신사 인터넷부터 비교**하는 게 보통 가장 유리해요. 할인 때문에 3년간 총요금 차이가 꽤 날 수 있거든요.\n\n결합 조건이 비슷하다면 **집 주소에서 광케이블(FTTH)로 설치되는 통신사**를 우선 추천해요. 같은 통신사라도 건물에 따라 실제 설치 방식이나 품질이 다를 수 있습니다. 참고로 2025년 고객만족도 조사에서는 SK브로드밴드가 초고속인터넷 부문 1위였지만, 이 순위만으로 집에서의 품질까지 판단하긴 어려워요. ([ncsi.or.kr](https://www.ncsi.or.kr/_upload/news/941157264610230.pdf?utm_source=openai))\n\n- **보통 가정용:** 500메가면 대체로 무난\n- **휴대폰 결합 할인:** 총요금이 가장 낮은 곳 우선\n- **게임·재택근무·대용량 업로드:** 설치 주소의 유선망 종류와 품질 확인\n\n동네나 아파트명(정확한 주소는 말고), 휴대폰 통신사, TV도 같이 가입할지 알려주시면 더 구체적으로 골라드릴게요.",
+   "entities": [],
+   "citations": [
+    {
+     "url": "https://www.ncsi.or.kr/_upload/news/941157264610230.pdf",
+     "domain": "ncsi.or.kr",
+     "title": "2025D 04Ô 29| ¤l©"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "status": "ok",
+   "response_text": "## ✅ 통신사별 핵심 비교\n\n웹 결과에 따르면 한국 주요 통신사(SK·KT·LG)는 속도·요금·혜택에서 차이가 있습니다.\n\n## 📡 KT — 안정성·속도 최강\n\n- 국내 통신사 중 인터넷 품질이 가장 뛰어나다는 평가 1\n\n- 대칭형 인터넷 비율이 높아 업·다운로드 속도가 안정적 1\n\n- 게임, 스트리밍, 재택근무처럼 속도·지연이 중요한 환경에 최적\n\n## 📶 SK — 속도·혜택 균형형\n\n- SK는 속도 순위 상위권으로 평가됨 1\n\n- 사은품·요금제 선택 폭이 넓어 가성비와 혜택을 중시하는 사용자에게 적합\n\n## 📺 LG — 저렴한 요금·가성비\n\n- LG는 요금이 비교적 저렴하고 결합상품이 다양함 1\n\n- 기본 사용(웹서핑·영상 시청) 중심이라면 가성비가 좋음\n\n## 📊 간단 비교표\n\n속도·안정성 | ⭐ 최고 수준 1 | 상위권 1 | 중간\n\n요금 | 중간 | 중간 | ⭐ 저렴\n\n사은품/혜택 | 보통 | ⭐ 다양함 1 | 다양함\n\n추천 사용자 | 게임·재택근무·스트리밍 | 가성비+속도 균형 | 기본 사용·저렴한 요금\n\n## 🧭 어떤 기준으로 선택하면 좋을까?\n\n- 게임·재택근무·영상 스트리밍이 많다 → KT\n\n- 요금·사은품 혜택을 중시한다 → SK 또는 LG\n\n- 가족 결합상품을 쓰고 있다 → 기존 통신사 유지가 유리\n\n- 신규 설치 시 최대 혜택을 받고 싶다 → SK·LG가 유리한 경우 많음 1\n\n## 📝 추가 팁\n\n- 실제 설치 가능 여부는 주소별로 대칭형/비대칭형 여부가 달라질 수 있음\n\n- 설치 전 상담 시 “대칭형 여부”를 꼭 확인하면 품질 차이를 크게 줄일 수 있음\n\n- 여러 통신사 조건을 한 번에 비교해주는 서비스도 있음 1\n\n원하시면 **사용 패턴(게임, 재택근무, 가족 결합 여부, 예산)**을 알려주시면 더 정확하게 추천해드릴게요!",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://rentre.kr/story/%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%88%9C%EC%9C%84-%EB%B9%84%EA%B5%90-%EC%B6%94%EC%B2%9C/telecom-internet-ranking-comparison-recommendation#:~:text=%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EA%B2%8C%EC%9E%84%EC%9D%B4%EB%82%98%20%EB%8C%80%EC%9A%A9%EB%9F%89%20%ED%8C%8C%EC%9D%BC%20%EC%86%A1%EC%88%98%EC%8B%A0%2C%20%EC%95%88%EC%A0%95%EC%A0%81%EC%9D%B8%20%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%20%ED%99%98%EA%B2%BD%EC%9D%B4,%EB%94%B1%20%EB%A7%9E%EB%8A%94%20%ED%86%B5%EC%8B%A0%EC%82%AC%EB%A5%BC%20%EA%B3%A0%EB%A5%B4%EB%8A%94%20%EA%B0%80%EC%9D%B4%EB%93%9C%EA%B0%80%20%EB%8F%84%EC%9B%80%EC%9D%B4%20%EB%90%98%EC%85%A8%EA%B8%B0%EB%A5%BC%20%EB%B0%94%EB%9E%8D%EB%8B%88%EB%8B%A4.",
+     "domain": "rentre.kr",
+     "title": "통신사 인터넷 어디가 좋을지 모르겠다면 클릭! 2026년 최신 순위 비교 가이드 | 렌트리 스토리"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%96%B4%EB%94%94%EA%B0%80_%EC%A2%8B%EC%9D%84%EA%B9%8C_2025%EB%85%84_%EC%B5%9C%EC%8B%A0_%EC%A0%95%EB%B3%B4%EB%A1%9C_%EC%88%9C%EC%9C%84_%EB%B9%84%EA%B5%90%ED%95%B4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94.-33805",
+     "domain": "ajd.co.kr",
+     "title": "통신사 인터넷 어디가 좋을까? 최신 정보로 순위 비교해드릴게요."
+    },
+    {
+     "url": "https://homelan.kr/community/tips/128",
+     "domain": "homelan.kr",
+     "title": "SK·KT·LG 인터넷 차이, 어떤 통신사가 우리 집에 가장 잘 맞을까?"
+    },
+    {
+     "url": "https://h-yeoun.com/%EC%9D%B8%ED%84%B0%EB%84%B7-%EA%B0%80%EC%9E%85-%ED%86%B5%EC%8B%A0%EC%82%AC%EB%B3%84-%EB%B9%84%EA%B5%90-%EC%B4%9D%EC%A0%95%EB%A6%AC-kt%C2%B7sk%C2%B7lg-2026%EB%85%84-%EC%B5%9C%EC%8B%A0-%EA%B8%B0/",
+     "domain": "h-yeoun.com",
+     "title": "인터넷 가입 통신사별 비교 총정리 | KT·SK·LG 2026년 최신"
+    },
+    {
+     "url": "https://housecontents.co.kr/entry/%EC%A0%84%EC%9B%90%EC%A3%BC%ED%83%9D-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95-%EB%B9%84%EA%B5%90-%ED%86%B5%EC%8B%A0%EC%82%AC%EB%B3%84-%EC%86%8D%EB%8F%84%C2%B7%EB%B9%84%EC%9A%A9-%EC%A0%95%EB%A6%AC",
+     "domain": "housecontents.co.kr",
+     "title": "전원주택 인터넷 설치 방법 비교, 통신사별 속도·비용 정리"
+    },
+    {
+     "url": "https://homelan.tistory.com/entry/SK-KT-LG-%EC%9D%B8%ED%84%B0%EB%84%B7-%EA%B0%80%EC%9E%85-%EB%B9%84%EA%B5%90-2026-%EC%B5%9C%EC%8B%A0-%EC%A0%95%EB%A6%AC-%EC%96%B4%EB%94%94%EA%B0%80-%EA%B0%80%EC%9E%A5-%EC%9C%A0%EB%A6%AC%ED%95%A0%EA%B9%8C",
+     "domain": "homelan.tistory.com",
+     "title": "SK KT LG 인터넷 가입 비교 2026 최신 정리, 어디가 가장 유리할까?"
+    },
+    {
+     "url": "https://m.blog.naver.com/gsamo/223557261054",
+     "domain": "m.blog.naver.com",
+     "title": "집에 인터넷 설치 각 통신사 별 장점 요약정리! : 네이버 블로그"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "status": "ok",
+   "response_text": "집 인터넷은 KT, SK\\(SK브로드밴드\\), LG유플러스\\(LGU\\+\\) 통신 3사 중 하나를 고르게 되는데, 본인의 사용 패턴\\(휴대전화 결합, 주거지 위치, TV 시청 여부\\)에 따라 정답이 달라집니다.\n\n한눈에 비교하기 쉽게 정리해 드립니다. [0]\n\n### 1. 통신사별 핵심 특징\n\n- KT \\(올레 / 지니TV\\) [0] [1] [2]\n  - 장점: 압도적인 대칭형 인터넷 보급률과 안정성. 산간벽지나 시골까지 전국 어디든 설치 가능하며 핑\\(Ping\\)값이 낮아 온라인 게임 유저들이 가장 선호합니다.\n  - 단점: 현금 사은품이나 결합 혜택의 유연함이 타사보다 다소 짜다는 평이 많습니다.\n  - 추천 유형: 게임을 자주 하거나, 끊김 없는 안정성을 최우선으로 생각하는 분. [0] [1] [2]\n- SK \\(SK브로드밴드 / Btv\\) [0] [1]\n  - 장점: 가족 중에 SK 휴대전화를 쓰는 사람이 있다면 결합 할인 효율이 통신 3사 중 가장 강력합니다 \\(온가족할인 등\\). 인터넷\\+TV 결합 시 사은품 혜택도 공격적인 편입니다.\n  - 단점: 대규모 가족 결합이 아닐 경우 단독 혜택은 무난하며, 일부 지역에서 대칭형/비대칭형 여부를 꼭 체크해야 합니다.\n  - 추천 유형: 가족들이 SK 휴대전화를 쓰고 있어서 요금 할인을 크게 받고 싶은 분. [0] [1]\n- LG유플러스 \\(LGU\\+ / U\\+tv\\) [0] [1] [2]\n  - 장점: 인터넷 단독 가입 시 현금 사은품 혜택이 3사 중 가장 좋습니다. 와이파이 공유기 기본 제공 혜택이 좋고, 알뜰폰\\(MVNO\\) 결합도 매우 활성화되어 있습니다.\n  - 단점: KT 대비 미세하게 망 안정성이 아쉽다는견해도 있으나 일반적인 웹서핑, 유튜브 4K 스트리밍에는 전혀 지장이 없습니다.\n  - 추천 유형: TV 없이 인터넷만 단독으로 쓰면서 사은품을 많이 받고 싶거나, 알뜰폰 요금제를 쓰는 분. [0] [1] [2]\n\n### 2. 속도 선택 가이드 \\(100M vs 500M vs 1G\\)\n\n- 100Mbps \\(표준형\\): 혼자 살면서 웹서핑, 문서작업, 유튜브/넷플릭스 FHD\\~4K 감상 정도만 한다면 충분합니다. \\(가장 저렴함\\)\n- 500Mbps \\(기가텐트/추천\\): 가장 추천하는 속도. 2인 이상 가구이거나, 게임 다운로드를 자주 하거나, 재택근무로 대용량 파일 업/다운로드가 잦다면 500M가 가성비와 속도의 타협점입니다.\n- 1Gbps \\(1기가\\): 집 안에 스마트 기기가 수십 개 연결되어 있거나, 1인방송 크리에이터처럼 초대용량 데이터를 다루는 게 아니라면 굳이 안 하셔도 됩니다.\n\n### 3. 가입 전 필수 체크리스트\n\n- 휴대전화 결합 확인하기: 본인뿐만 아니라 가족 구성원이 어떤 통신사를 쓰는지가 요금을 아끼는 핵심입니다. \\(가족 중 SK/KT/LG 쓰는 사람이 있다면 그 통신사로 가는 게 정답인 경우가 많음\\)\n- 사은품 비교하기: 본사 공식 홈페이지보다는 전문 비교사이트나 대리점을 통해 가입할 때 현금/상품권 사은품을 주는데, 너무 과장된 금액을 부르는 곳은 사기일 수 있으니 [다나와 인터넷 가입 비교](https://internet.danawa.com/) 같은 공인된 비교 플랫폼이나 여러 곳을 비교해 보세요. [3] [4]\n- 약정은 3년: 보통 3년 약정으로 가입하며, 중도 해지 시 위약금이 발생하므로 이사 계획 등을 미리 고려하세요. [2] [3]\n\n더 정확하게 추천해 드릴 수 있도록 아래 내용을 알려주시겠어요?\n\n- 현재 본인과 가족들이 쓰고 있는 휴대전화 통신사는 어디인가요?\n- 인터넷 단독으로 쓸 예정이신가요, 아니면 TV도 함께 설치하시나요?\n\n\n### References\n\n[0] [인터넷 요금 비교 2026 \\| SK·KT·LG 통신사별 차이 한눈에 정리 정보마당 \\| 통신나라](https://www.google.com/goto?url=CAESiQEBxCJF19kgnAWYQQZxGNZlKBjj5_xeOwcib4pwe_FOsuh6p3sNFpF3wGFdjZlKScR6coOBcfQFMtsIF4ZfwbIAH0IIkgn83ByEEJTbW-TzuR3H_SIbQeiGBHziESbuJDY0F7rY17dDGCVL_TLAwErEZGHqvifzd4aijSMLgZzHuRGJwHOValZTNA) — 통신 3사 500M 인터넷 기본 요금: 월 34,100원 \\(3년 약정, VAT·공유기 포함\\). 전국 대부분 설치 가능. LG유플러스: 500M 이상 공유기 2대 무료.\n\n[1] [인터넷 가입 사은품 많이 주는 곳 2026년 최신\\! SK KT LG 혜택 ...](https://www.google.com/goto?url=CAES7QIBxCJF10KPLJn__k-QvT-PHzmniFyRpeBnA99pkIU9a47TYVOapQwd2avJgEKEivwZAqirr1vjhjr3mBB_07afvUWyRQRleMLIVhQDyZMWOBpCuOphwhscMxeLzDEbXm2i1hcNyCx7CVape_Rm5Ur-gl-VzyCsot75nAhXrf1EOfbEZwg4L634vicOgjD7uo8fdDiO2V9iUOFIZf55grq6ir8q51c3eYVQETPNI77kWLW4-w3HhqDMyQQUUROZO_7ptifS_l2aIShwNoAYJkvWHP-xYZ_SCU2N-cUzQPTgQ-fCQJNeze8sQtxuKQ-GLPSyG8ElxfblI-_LgVd7KtQwXGXSTphTo513b55SZ8ArtN5vaVM1W23OCzBuIhFTEwidvkkc_SBffiLS2eDhaKL88mR6dkHZwecoUDe6Nup2AJYd5T3s6Lnfank-vVZBVsUeP1Ce_XyEZEtB0eImahHBO9vK7OPrjymn5SwfbA) — LG는 인터넷 단독으로도 23만 원으로,. 인터넷 \\+ TV 결합 시. 인터넷 품질에 문제가 있어요...\n\n[2] [인터넷 가입 추천 2026, 통신사별 요금·혜택 비교 기준 \\- 폰사와](https://www.google.com/goto?url=CAES6wIBxCJF1_m0qWnPFS-AfUzFSdCWxE5x0fXRd0Y-AjPz3a9fCupDAN4qisWmJ5ina3i3ppitdrOHRhuaed5xUbTnHZZoPaFOc3FNFl1CYCON_CiQuR4r5E_FG3vI0g2QNkb9lMkM0TB2xlf8LS3WkoInIgfH8KOc-sm74mq-UIzLCDgWnV2nbg_mkmuuKa8VGaPvBpISGmk7hogBe8WDbWmZ8X7ZwrMObPJyqIpUnr0-kQmgXs_xQJx1pZyZPYDLa_mW4G4pCSankQkoc-gesjpEBfmnvS0TjKRTPpPQjYv6NWNd4YNLNYPbn64TQB5-d64sGWGUX40Q0VuAu6f3D0Yz51AzgFUDnTvhHfU0cgXbV6SYMhGCDc9fTccVAKHsc2aNqJGV8gsQ7YsMRA8gOo96Q5GZBQQ_At1gpLERJvoUR3xPS3nac3T5uy3YQRvoQn4X7iWAVqkR3hcoJzC7LxQnjeU_bEvZS-79mxo) — 인터넷\\+TV 결합 사은품은 SK·KT 1기가\\+TV 페이지 확인, LG 500메가·1기가\\+TV 페이지 확인으로 단독 상품과 금액 기준이 다르므로 혼용하지 않습니다.\n\n[3] [인터넷 가입비교 \\| KT·SK·LGU\\+ 요금·사은품 비교 \\| 다나와](https://www.google.com/goto?url=CAESWAHEIkXXTGoOp83mm2ZIqxrUTzA2-IjXTqKfR-fQMzu_19wOhJqX18rPDCXPoRICv2pR3Y6JkwIJ36nCxg1L-IKFH0z6V_yYY88QNVZnI1PdC9OYfVNvUeo) — 통신사 \\(KT, LG, SK\\) 인터넷 가입 비교 및 사은품\\(최대 …\n\n[4] [SK LG KT 인터넷가입 사은품많이주는곳 비교 및 IPTV 결합 ...](https://www.google.com/goto?url=CAESZgHEIkXXvG1KhTDGYvuy3ZS5BLsmO7qW1tIdu6oe7PXUpm61WEVh1xE_HeRZBGzQ-u9qPSYfAALp6cLd17RYcxSiXHJzs1oYeaRpX8Kn9xp3xCb84iUpdxcVbJfR3RqXDdny8PDmnQ) — 인터넷 가입은 단순히 월 요금만 비교해서 결정하기보다는 사은품과 휴대폰 결합 할인, 설치 조건까지 함께 확인해야 훨씬 만족스러운",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    },
+    {
+     "id": "ba71eeed-5441-43a0-a710-aafdf90f6a2d",
+     "slug": "다나와-인터넷-가입비교",
+     "name": "다나와 인터넷 가입비교",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://telenation.co.kr/article/%EC%A0%95%EB%B3%B4%EB%A7%88%EB%8B%B9/2/3122/",
+     "domain": "telenation.co.kr",
+     "title": "인터넷 요금 비교 2026 | SK·KT·LG 통신사별 차이 한눈에 정리 정보마당 | 통신나라"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9D%B8%ED%84%B0%EB%84%B7_%EA%B0%80%EC%9E%85_%EC%82%AC%EC%9D%80%ED%92%88_%EB%A7%8E%EC%9D%B4_%EC%A3%BC%EB%8A%94_%EA%B3%B3_2025%EB%85%84_%EC%B5%9C%EC%8B%A0!_SK_KT_LG_%EB%B9%84%EA%B5%90%ED%95%98%EA%B3%A0_%EC%B5%9C%EB%8C%80%EB%A1%9C_%EB%B0%9B%EC%9E%90!-40925",
+     "domain": "ajd.co.kr",
+     "title": "인터넷 가입 사은품 많이 주는 곳 2026년 최신! SK KT LG 혜택 ..."
+    },
+    {
+     "url": "https://www.phonesawa.co.kr/board/internet/%EC%9D%B8%ED%84%B0%EB%84%B7-%EA%B0%80%EC%9E%85-%EC%B6%94%EC%B2%9C-2026-%ED%86%B5%EC%8B%A0%EC%82%AC%EB%B3%84-%EC%9A%94%EA%B8%88%C2%B7%ED%98%9C%ED%83%9D-%EB%B9%84%EA%B5%90-%EA%B8%B0%EC%A4%80-41563?srsltid=AYCX9vKfmMCBA1FgAqkwoYm47sBquEyHq5z6UU42Q8udwLl2GUV4EKtL",
+     "domain": "phonesawa.co.kr",
+     "title": "인터넷 가입 추천 2026, 통신사별 요금·혜택 비교 기준 - 폰사와"
+    },
+    {
+     "url": "https://internet.danawa.com/",
+     "domain": "internet.danawa.com",
+     "title": "인터넷 가입비교 | KT·SK·LGU+ 요금·사은품 비교 | 다나와"
+    },
+    {
+     "url": "https://blog.naver.com/119dud/224340405363",
+     "domain": "blog.naver.com",
+     "title": "SK LG KT 인터넷가입 사은품많이주는곳 비교 및 IPTV 결합 ..."
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "status": "ok",
+   "response_text": "집 인터넷은 KT, SK브로드밴드(SK), LG유플러스(LG) 3사 모두 3년 약정 기준 기본 요금이 동일합니다. (100M 기준 월 22,000원, 500M 기준 월 33,000원, 1G 기준 월 38,500원)\n\n따라서 어떤 통신사가 절대적으로 좋다기보다 본인의 주거 환경이나 이용 목적에 따라 고르는 것이 가장 현명합니다.\n\n## 1. KT (품질 및 안정성 최고)\n\n- 주요 특징\n\n  - 업로드와 다운로드 속도가 똑같은 대칭형 인터넷 비율이 100%로 끊김이 가장 적습니다.\n\n  - 빌라, 주택 등 인터넷 설치 환경이 까다로운 곳에서도 전국 어디나 설치 가능하며 커버리지가 가장 넓습니다.\n\n- 추천 대상: 재택근무가 잦은 분, 온라인 게임/실시간 방송을 하는 분, 건물 환경이 오래된 빌라나 지방에 거주하는 분.\n\n- 아쉬운 점: 신규 가입 시 제공되는 현금 사은품이 3사 중 가장 적습니다.\n\n## 2. SK브로드밴드 (가족 결합 및 요금 혜택)\n\n- 주요 특징\n\n  - 가족 중 SKT 휴대폰을 오래 썼거나 결합 회선 수가 많다면 모바일 결합 할인율(최대 50%) 혜택이 가장 파격적입니다.\n\n  - 인터넷+TV 결합 시 가입 현금 사은품도 3사 중 높은 편입니다.\n\n- 추천 대상: 온가족이 SKT 휴대폰을 쓰고 있어서 결합 할인을 크게 받을 수 있는 가구.\n\n- 아쉬운 점 : 비대칭형 인터넷 비율이 타사보다 상대적으로 높으므로 설치 전 주소지 대칭형 가능 여부 확인이 필요합니다.\n\n## 3. LG유플러스 (OTT·공유기·알뜰폰 결합)\n\n- 주요 특징\n\n  - 공유기 임대료가 기본 무료 입니다 (KT·SK는 월 1,100원 내외 부과).\n\n  - 넷플릭스, 디즈니+, 티빙 등 OTT 연동과 키즈 콘텐츠(아이들나라)가 가장 잘 되어 있습니다.\n\n  - 알뜰폰(MVNO) 결합 이 가능한 사업자가 36개로 3사 중 가장 많습니다.\n\n- 추천 대상: 알뜰폰을 사용하면서 인터넷도 묶고 싶은 분, 넷플릭스 등 OTT를 자주 보는 분.\n\n- 아쉬운 점: 대칭형 인터넷 비율이 약 95% 수준입니다.\n\n## 요약 및 선택 가이드\n\n- 인터넷 품질/끊김 없는 게 제일 중요하다면 ➔ KT\n\n- 가족들이 SK 휴대폰을 쓰고 결합할 수 있다면 ➔ SK브로드밴드\n\n- 알뜰폰을 쓰거나 넷플릭스 등 OTT를 많이 본다면 ➔ LG유플러스\n\n전체적인 요금과 사은품 조건을 비교하고 싶다면 다나와 인터넷 가입비교 같은 비교 플랫폼이나 전문 상담을 활용해 가입하시는 것이 유리합니다.\n\n현재 사용 중이신 휴대폰 통신사나 TV도 함께 설치하실지 알려주시면, 가장 유리한 결합 상품과 사은품을 골라드릴 수 있습니다.",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    },
+    {
+     "id": "ba71eeed-5441-43a0-a710-aafdf90f6a2d",
+     "slug": "다나와-인터넷-가입비교",
+     "name": "다나와 인터넷 가입비교",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%22%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%96%B4%EB%94%94%EA%B0%80_%EC%A2%8B%EC%A7%80%22_%EC%A7%81%EC%A0%91_%EB%B9%84%EA%B5%90%ED%95%98%EA%B3%A0_%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94SK_KT_LG_%EC%B6%94%EC%B2%9C,_%EC%86%8D%EB%8F%84-33805",
+     "domain": "ajd.co.kr",
+     "title": "통신사 인터넷 어디가 좋을까? 최신 정보로 순위 비교해드릴게요. - 아정당"
+    },
+    {
+     "url": "https://dajooda.com/blog/305/%ED%86%B5%EC%8B%A0-3%EC%82%AC-%EB%B9%84%EA%B5%90-ktsklg-%EB%AD%90%EA%B0%80-%EB%8B%A4%EB%A5%BC%EA%B9%8C",
+     "domain": "dajooda.com",
+     "title": "통신사 비교 KT SK LG, 5사로 넓히면 답이 달라집니다 - 다주다"
+    },
+    {
+     "url": "https://blog.3o3.co.kr/kt-vs-sk-vs-lg-inteones-tongsinsa-teugjinggwa-yogeum-bigyo/",
+     "domain": "blog.3o3.co.kr",
+     "title": "KT vs SKT vs LG 인터넷 통신사 비교 — 요금·사은품·특징 완벽 정리 | 삼쩜삼"
+    },
+    {
+     "url": "https://www.megapass-skbroadband-powercomm.com/m/board.html?code=inter01_board1&board_cate=4&num1=999837&num2=00000&type=v&&s_id=&stext=&ssubject=&shname=&scontent=&sbrand=&sgid=&datekey=&branduid=&lock=N",
+     "domain": "megapass-skbroadband-powercomm.com",
+     "title": "비교원-KT·LG·SK 인터넷 차이, 통신사별 장단점 한 번에 정리"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/KT,_SK,_LG_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%B6%94%EC%B2%9C,_1%EB%B6%84_%EB%A7%8C%EC%97%90_%EB%B9%84%EA%B5%90_%EB%81%9D%EB%82%B4%EB%8A%94_%EB%B0%A9%EB%B2%95-28417",
+     "domain": "ajd.co.kr",
+     "title": "KT, SK, LG 인터넷 추천, 1분 만에 비교 끝내는 방법"
+    },
+    {
+     "url": "https://telenation.co.kr/article/%EC%A0%95%EB%B3%B4%EB%A7%88%EB%8B%B9/2/3122/",
+     "domain": "telenation.co.kr",
+     "title": "인터넷 요금 비교 2026 | SK·KT·LG 통신사별 차이 한눈에 정리 정보마당 | 통신나라"
+    },
+    {
+     "url": "https://quasarzone.com/bbs/qf_net/views/121258",
+     "domain": "quasarzone.com",
+     "title": "인터넷 품질 요즘에 3사 다 비슷한가요? > 네트워크/인터넷 | 퀘이사존 QUASARZONE"
+    },
+    {
+     "url": "https://m.blog.naver.com/never_sleep/223834043165",
+     "domain": "m.blog.naver.com",
+     "title": "집 인터넷 설치 비용 비교 가입 결과 (SK LG KT) - 블로그"
+    },
+    {
+     "url": "https://internet.danawa.com/",
+     "domain": "internet.danawa.com",
+     "title": "인터넷 가입비교 | KT·SK·LGU+ 요금·사은품 비교 | 다나와"
+    },
+    {
+     "url": "https://blog.naver.com/404errorkr/223834290491",
+     "domain": "blog.naver.com",
+     "title": "[인터넷종류] 자취집인터넷 와이파이 설치할까? 알뜰통신사 데이터무제한 가입할까?"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "status": "ok",
+   "response_text": "**가족 휴대폰이 SKT면 SKT, KT면 KT, LG U+면 LG U+를 우선 추천해요.** 인터넷 기본요금은 세 통신사가 비슷하므로 설치 주소의 망과 속도, 결합 할인, 설치비와 사은품을 같은 조건으로 비교해 3년 총비용이 가장 낮은 곳을 고르는 것이 유리합니다. [1, 2, 3, 4]\n\n### 통신사별 요금과 결합 할인 비교\n\n| 비교 항목 | SKT | KT | LG U+ |\n|---|---|---|---|\n| 결합 상품 | 요즘가족결합 | 총액결합할인 | 휴대폰 회선 수 기반 결합 |\n| 결합 기준 | 인터넷과 SKT 휴대폰 | 가족 휴대폰 월정액 총액 | 휴대폰 회선 수와 인터넷 결합 |\n| 인터넷 단독 요금 | 100메가 22,000원·500메가 33,000원·1기가 38,500원 | 100메가 22,000원·500메가 33,000원·1기가 38,500원 | 100메가 22,000원·500메가 33,000원·1기가 38,500원 |\n| 약정 조건 | 3년 약정 | 3년 약정 | 3년 약정 |\n| 비교 포인트 | 휴대폰 결합 회선 수 | 가족 휴대폰 월정액 총액 | 휴대폰 회선 수와 결합 조건 |\n\n [1, 2]\n\n같은 속도의 인터넷 단독 요금은 서로 같습니다. 따라서 통신사 이름보다 **현재 휴대폰 통신사와 결합 가능한 회선 수**, 그리고 실제로 적용되는 할인액을 기준으로 비교하는 편이 좋아요. [1, 2]\n\n### 설치 환경과 장비 조건 확인\n\n#### 망 환경과 설치 가능 여부\n\n새 주소에서는 도로명이나 지번 주소로 설치 가능 지역과 제공 속도를 먼저 조회해야 해요. 같은 지역이어도 건물과 주소에 따라 결과가 달라질 수 있으며, 기존 통신사가 새 주소에 들어오지 못하면 이전 설치가 어려울 수도 있습니다. [3]\n\n특히 게임이나 화상회의처럼 반응 속도가 중요하다면 **광케이블이 집 안까지 들어오는 대칭형 망인지** 확인하는 편이 좋아요. 같은 500메가 상품이라도 비대칭형 망은 업로드 속도와 지연 시간이 크게 달라질 수 있습니다. [4]\n\n#### 공유기 및 장비 지원 조건\n\n공유기 비용이 월요금에 포함되는지, 별도 임대료가 붙는지 확인해야 해요. 높은 속도 상품을 골라도 공유기 비용이 자동으로 포함되는 것은 아니며, 공유기 종류에 따라 추가 비용이 발생할 수 있습니다. [5]\n\n기존 공유기와 셋톱박스는 새 주소에서 자동으로 연결되지 않을 수 있고, 통신사에 따라 이동·교체·반납 조건이 달라집니다. 임의로 처분하지 말고 현재 장비의 처리 방법과 새 설치에 필요한 장비를 미리 확인하는 편이 안전해요. [6]\n\n### 가입 전 필수 체크사항\n\n#### 약정 기간과 위약금 주의점\n\n약정 기간을 채우지 못하고 해지하면 할인 반환금이 발생할 수 있습니다. 약정 만료가 가까워졌다고 위약금이 계속 줄어드는 구조가 아니며, **24개월에서 30개월 사이에 누적 할인액이 커져 위약금 상한에 가까워지는 구간**이 있을 수 있어요. [4]\n\n이사를 앞뒀다면 새 주소의 이전 설치 가능 여부도 함께 확인해야 합니다. 고객 사유로 설치가 불가능하면 위약금 면제가 제한될 수 있으므로, 기존 회지의 해지 비용과 새 상품의 약정 조건을 같은 기준으로 비교하는 것이 중요합니다. [6, 4]\n\n#### 사은품 지급 조건과 총비용 계산\n\n사은품은 인터넷 단독 가입과 티비 동시 가입에 따라 달라질 수 있으므로, 원하는 구성에 해당하는 금액인지 확인해야 해요. 현금과 상품권을 구분하고 지급 수단과 지급 시점, 추가 서비스 유지 조건까지 같은 방식으로 맞춰 비교하는 편이 좋습니다. [5, 7]\n\n총비용은 다음과 같이 계산하면 비교하기 쉽습니다. [2, 8]\n\n$$ \\text{3년 총비용} = (\\text{월요금} \\times 36) + \\text{설치비} + \\text{장비 관련 비용} - \\text{결합 할인} - \\text{확인된 사은품} $$\n\n월요금뿐 아니라 설치비와 장비 비용을 더하고, 확정된 할인과 사은품을 빼야 실제 부담액이 나와요. 상담 받은 금액이 할인 전인지 후인지, 티비와 셋톱박스가 포함됐는지, 사은품 지급 조건이 충족됐는지도 계약서에서 다시 대조하는 편이 좋습니다. [7, 9]\n\n통신사별 요금 체계가 비슷하더라도 결합할 TV 상품 구성에 따라 사은품 혜택이 크게 달라질 수 있어요.\n인터넷과 TV를 함께 결합했을 때 받을 수 있는 사은품 혜택을 비교해 드릴까요?\n\n[1] [2026년 최신 인터넷 결합할인 통신사별 혜택 총정리｜SKT·KT·LG U+ 비교](https://blog.naver.com/r_limi/224378367110)\n[2] [인터넷요금 비교 총정리, 통신사별 속도별 월요금·약정 기간별 차이·결합 할인과 3년 실부담까지 (2026년 10월)](https://blog.naver.com/shd__/224455159518)\n[3] [인터넷 이전설치와 신규가입, 월 요금·지원금으로 고르는 법 | 인터넷 가이드](https://netpick.co.kr/internet-guide/install/install-101)\n[4] [[심층 기획] 현금 사은품의 덫과 과장 광고… 초고속 인터넷 신규 가입·재약정 시 핵심 유의사항 온라인 대리점 ....](http://www.inkwononair.com/news/549454)\n[5] [인터넷비교사이트, LG KT SKT 인터넷설치 어디가 더 유리할까?](https://blog.naver.com/58qjijwjwf/224461902378)\n[6] [SK KT LG 김천시 지좌동 신혼집인터넷추천 설치 가입, 이사 전 방문 일정과 공백을 줄이는 확인 순서](https://blog.naver.com/berrytwist14/224468817259)\n[7] [SK KT LG 영등포 통신사인터넷가입 설치 가입, 속도 숫자만 비교하면 놓치는 조건](https://blog.naver.com/moment28533/224468841166)\n[8] [SKT KT LG U+ 인터넷 가격은 무엇이 다를까? | 옆집통신](https://xn--zv4bp1di6d4uk.kr/guides/skt-kt-lgu-internet-comparison/)\n[9] [SK KT LG 임당동 집인터넷추천 설치 가입, 남은 약정부터 비교하는 순서](https://blog.naver.com/stipneaoia43797/224468165177)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "77de7f04-b21a-4100-ba97-08eb11e33fc2",
+     "slug": "sk텔레콤",
+     "name": "SK텔레콤",
+     "rank": 1
+    },
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://blog.naver.com/r_limi/224378367110",
+     "domain": "blog.naver.com",
+     "title": "2026년 최신 인터넷 결합할인 통신사별 혜택 총정리｜SKT·KT·LG U+ 비교"
+    },
+    {
+     "url": "https://blog.naver.com/shd__/224455159518",
+     "domain": "blog.naver.com",
+     "title": "인터넷요금 비교 총정리, 통신사별 속도별 월요금·약정 기간별 차이·결합 할인과 3년 실부담까지 (2026년 10월)"
+    },
+    {
+     "url": "https://netpick.co.kr/internet-guide/install/install-101",
+     "domain": "netpick.co.kr",
+     "title": "인터넷 이전설치와 신규가입, 월 요금·지원금으로 고르는 법 | 인터넷 가이드"
+    },
+    {
+     "url": "http://www.inkwononair.com/news/549454",
+     "domain": "inkwononair.com",
+     "title": "[심층 기획] 현금 사은품의 덫과 과장 광고… 초고속 인터넷 신규 가입·재약정 시 핵심 유의사항 온라인 대리점 ...."
+    },
+    {
+     "url": "https://blog.naver.com/58qjijwjwf/224461902378",
+     "domain": "blog.naver.com",
+     "title": "인터넷비교사이트, LG KT SKT 인터넷설치 어디가 더 유리할까?"
+    },
+    {
+     "url": "https://blog.naver.com/berrytwist14/224468817259",
+     "domain": "blog.naver.com",
+     "title": "SK KT LG 김천시 지좌동 신혼집인터넷추천 설치 가입, 이사 전 방문 일정과 공백을 줄이는 확인 순서"
+    },
+    {
+     "url": "https://blog.naver.com/moment28533/224468841166",
+     "domain": "blog.naver.com",
+     "title": "SK KT LG 영등포 통신사인터넷가입 설치 가입, 속도 숫자만 비교하면 놓치는 조건"
+    },
+    {
+     "url": "https://xn--zv4bp1di6d4uk.kr/guides/skt-kt-lgu-internet-comparison/",
+     "domain": "xn--zv4bp1di6d4uk.kr",
+     "title": "SKT KT LG U+ 인터넷 가격은 무엇이 다를까? | 옆집통신"
+    },
+    {
+     "url": "https://blog.naver.com/stipneaoia43797/224468165177",
+     "domain": "blog.naver.com",
+     "title": "SK KT LG 임당동 집인터넷추천 설치 가입, 남은 약정부터 비교하는 순서"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "status": "ok",
+   "response_text": "집 인터넷 통신사 선택 시에는 단순히 통신사 이름만 비교하기보다, 사용 환경과 결합 조건을 종합적으로 고려하는 것이 중요합니다.\n\n### 통신사 선택 시 고려사항\n*   사용 환경 파악: 인터넷을 사용하는 인원수, 동시에 발생하는 작업(영상 시청, 화상회의, 대용량 전송 등)을 정리하여 필요한 속도를 구체화해야 합니다.[1]\n*   설치 가능 여부 확인: KT, SK, LG 등 각 통신사의 공식 홈페이지에서 주소를 입력하여 해당 지역에 어떤 속도의 상품이 설치 가능한지 먼저 확인해야 합니다.[3] [9]\n*   결합 및 요금 비교: 인터넷 단독보다는 휴대폰이나 TV와 결합하는 것이 유리하며, 사은품보다는 3년 총액을 기준으로 월 요금, 약정 기간, 할인 적용 여부를 비교해야 합니다.[4] [6]\n*   신규 가입 vs 재약정: 약정이 끝났다면 신규 가입과 재약정의 혜택을 비교해보고, 기존 결합 할인이 크다면 재약정이 유리할 수 있습니다.[8]\n\n### 주요 통신사별 특징 (참고)\n| 통신사 | 결합 특징 | 요금 비교 시 유의점 |\n| :--- | :--- | :--- |\n| KT | 가족 휴대폰 요금 합계에 따라 할인 폭이 달라지는 총액결합 구조입니다.[7] | 가족 요금제가 높을수록 할인이 커지며, 프리미엄 가족결합 조건 확인이 필요합니다.[7] |\n| SK | TV 결합 시 가장 싼 속도와 가장 빠른 속도에서 강점을 보이며, 사은품이 많은 경우가 있습니다.[4] | 월 요금과 사은품을 합산한 3년 총액을 비교하는 것이 중요합니다.[4] |\n| LG | TV 없이 회선만 사용할 경우 LG 쪽 금액이 앞설 수 있으나, TV 결합 시 요금이 상대적으로 높을 수 있습니다.[4] | 공유기 임대료 포함 여부와 TV 상품 등급에 따른 요금 차이를 확인해야 합니다.[4] |\n\n인터넷 품질은 속도 외에도 건물과 지역의 망 환경, 공유기 연결 방식 등에 영향을 받으므로, 주소지를 기준으로 각 통신사의 설치 가능 여부와 망 관련 안내를 비교하는 것이 안전합니다.[1] [3]",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://blog.naver.com/moment28533/224468840665",
+     "domain": "blog.naver.com",
+     "title": "SK KT LG 장유 SKB기가인터넷 설치 가입 상담 전 동시 사용량부터 정리하세요"
+    },
+    {
+     "url": "https://blog.naver.com/bekyoone/224449217046",
+     "domain": "blog.naver.com",
+     "title": "인터넷 설치 가능 지역 조회｜KT·SK·LG 통신사별 확인 방법 정리"
+    },
+    {
+     "url": "https://blog.naver.com/7andsoul/224464649338",
+     "domain": "blog.naver.com",
+     "title": "인터넷가입사은품많이주는곳 비교, SK KT LG 유플러스 TV 결합 요금제와 신규가입 재약정 혜택"
+    },
+    {
+     "url": "https://blog.naver.com/heading100/224462611526",
+     "domain": "blog.naver.com",
+     "title": "인터넷비교사이트 LG유플러스 KT SK 요금제 TV결합 신규가입 재약정 사은품 혜택정리"
+    },
+    {
+     "url": "https://blog.naver.com/bekyoone/224443702449",
+     "domain": "blog.naver.com",
+     "title": "KT 인터넷 가입 혜택｜요금·총액결합 할인·설치비 한 번에 정리"
+    },
+    {
+     "url": "https://cafe.naver.com/dmpz/79761?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haS1icmllZmluZw.eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiYXJ0aWNsZUlkIjo3OTc2MSwiY2FmZVVybCI6ImRtcHoiLCJpc3N1ZWRBdCI6MTc5NDA5ODY2MDc1OX0.qmmgytOu44eEyDf0pWcLeSiODkEI2om0PYSOaRBTRJ4&tc=naver_search_aib",
+     "domain": "cafe.naver.com",
+     "title": "집 인터넷 설치 신규 가입과 재약정, 어느 쪽이 유리할까?"
+    },
+    {
+     "url": "https://kkulbot.kr/guide/internet-coverage-check",
+     "domain": "kkulbot.kr",
+     "title": "우리 집도 인터넷 되나요? (설치 가능 지역·회선 확인하는 법) | 절차 가이드 · 2026년 9월 30일 기준 · 꿀봇"
+    }
+   ]
+  }
+ ]
+}

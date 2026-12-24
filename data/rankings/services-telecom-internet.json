@@ -1,0 +1,299 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-24T08:16:06.269Z"
+ },
+ "category": {
+  "key": "services-telecom-internet",
+  "name_ko": "인터넷 및 IPTV",
+  "name_en": "Home Internet & IPTV",
+  "name_ja": "光回線・ホームインターネット",
+  "level": 3,
+  "geo_mode": null
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 34,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+   "slug": "kt",
+   "name": "KT",
+   "rank": 1,
+   "score": 170.3337,
+   "previous_rank": 1
+  },
+  {
+   "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+   "slug": "sk브로드밴드",
+   "name": "SK브로드밴드",
+   "rank": 2,
+   "score": 154.4791,
+   "previous_rank": 2
+  },
+  {
+   "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+   "slug": "lg-u",
+   "name": "LG유플러스",
+   "rank": 3,
+   "score": 144.2504,
+   "previous_rank": 3
+  },
+  {
+   "id": "bf9843f6-6513-4489-85e9-0ee7277c1964",
+   "slug": "kt-지니-tv",
+   "name": "KT 지니 TV",
+   "rank": 4,
+   "score": 87.0983,
+   "previous_rank": 4
+  },
+  {
+   "id": "ebf7a2d0-1663-4ecf-b082-935f201b9192",
+   "slug": "u-tv",
+   "name": "U+tv",
+   "rank": 5,
+   "score": 73.7068,
+   "previous_rank": 5
+  },
+  {
+   "id": "b66d1feb-bbf5-49b4-b3b0-6c775090505e",
+   "slug": "lg헬로비전",
+   "name": "LG헬로비전",
+   "rank": 6,
+   "score": 67.0221,
+   "previous_rank": 6
+  },
+  {
+   "id": "5ba4187b-7421-4a70-8e72-d649b7194fe7",
+   "slug": "딜라이브",
+   "name": "딜라이브",
+   "rank": 7,
+   "score": 52.2593,
+   "previous_rank": 7
+  },
+  {
+   "id": "83d007b9-b697-4621-a8b6-e7ec410f158c",
+   "slug": "kt스카이라이프",
+   "name": "KT스카이라이프",
+   "rank": 8,
+   "score": 43.3963,
+   "previous_rank": 9
+  },
+  {
+   "id": "36af1aba-e460-4cbc-bef4-85e726538e7b",
+   "slug": "sk-b-tv",
+   "name": "SK B tv",
+   "rank": 9,
+   "score": 39.7663,
+   "previous_rank": 10
+  },
+  {
+   "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+   "slug": "넷플릭스",
+   "name": "넷플릭스",
+   "rank": 10,
+   "score": 34.8543,
+   "previous_rank": 8
+  },
+  {
+   "id": "77de7f04-b21a-4100-ba97-08eb11e33fc2",
+   "slug": "sk텔레콤",
+   "name": "SK텔레콤",
+   "rank": 11,
+   "score": 27.1707,
+   "previous_rank": 12
+  },
+  {
+   "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+   "slug": "디즈니",
+   "name": "디즈니+",
+   "rank": 12,
+   "score": 23.5222,
+   "previous_rank": 11
+  },
+  {
+   "id": "e1225cfa-9f8e-4932-8c8f-e129641c9028",
+   "slug": "kt-hcn",
+   "name": "KT HCN",
+   "rank": 13,
+   "score": 20.8149,
+   "previous_rank": 13
+  },
+  {
+   "id": "0fa0035e-fed2-4857-91a9-d897e7a8c03e",
+   "slug": "tving",
+   "name": "TVING",
+   "rank": 14,
+   "score": 16.2624,
+   "previous_rank": 14
+  },
+  {
+   "id": "e2d37283-bbe6-4d1b-83ff-161debf90f6c",
+   "slug": "btv",
+   "name": "Btv",
+   "rank": 15,
+   "score": 8.0606,
+   "previous_rank": 15
+  },
+  {
+   "id": "41e2e2b8-3e18-4ab7-a590-92f076f34777",
+   "slug": "apple-tv-셋톱박스",
+   "name": "Apple TV (셋톱박스)",
+   "rank": 16,
+   "score": 7.1722,
+   "previous_rank": 17
+  },
+  {
+   "id": "cc42e485-0bec-40b0-94d4-271b6a631c2a",
+   "slug": "youtube-2",
+   "name": "YouTube",
+   "rank": 17,
+   "score": 6.8993,
+   "previous_rank": 16
+  },
+  {
+   "id": "a642e42d-42a2-41d0-b4fa-03b6c6458e8a",
+   "slug": "wavve",
+   "name": "Wavve",
+   "rank": 18,
+   "score": 6.1438,
+   "previous_rank": 18
+  },
+  {
+   "id": "3e769851-0f29-43f6-a736-303b0929c043",
+   "slug": "spectrum-2",
+   "name": "Spectrum",
+   "rank": 19,
+   "score": 5.7607,
+   "previous_rank": 22
+  },
+  {
+   "id": "2e039208-524f-4b3a-95a7-cdbd91185a15",
+   "slug": "cmb-케이블-방송사",
+   "name": "CMB (케이블 방송사)",
+   "rank": 20,
+   "score": 4.8039,
+   "previous_rank": 19
+  },
+  {
+   "id": "56bd7a14-b901-4a2e-a4b3-db368f819ccf",
+   "slug": "푸른방송",
+   "name": "푸른방송",
+   "rank": 21,
+   "score": 3.8927,
+   "previous_rank": null
+  },
+  {
+   "id": "ba48cab4-6266-45c7-9288-7fe6460dec49",
+   "slug": "티브로드",
+   "name": "티브로드",
+   "rank": 22,
+   "score": 3.651,
+   "previous_rank": 21
+  },
+  {
+   "id": "61d8b931-6867-4613-87eb-b9577874759a",
+   "slug": "breezeline-2",
+   "name": "Breezeline",
+   "rank": 23,
+   "score": 2.6713,
+   "previous_rank": null
+  },
+  {
+   "id": "dda3470b-5837-4226-8b07-356aedab66a5",
+   "slug": "astound-2",
+   "name": "Astound",
+   "rank": 24,
+   "score": 2.6713,
+   "previous_rank": 24
+  },
+  {
+   "id": "32ab209b-baf7-4e06-937d-015954f549e9",
+   "slug": "lg헬로모바일",
+   "name": "LG헬로모바일",
+   "rank": 25,
+   "score": 2.3544,
+   "previous_rank": null
+  },
+  {
+   "id": "d94ac39e-b1c1-47ed-8f6c-61e274665ae0",
+   "slug": "쿠팡플레이",
+   "name": "쿠팡플레이",
+   "rank": 26,
+   "score": 2.3544,
+   "previous_rank": 20
+  },
+  {
+   "id": "f8f05180-d3b1-4880-9468-7ba84eeed949",
+   "slug": "아정당",
+   "name": "아정당",
+   "rank": 27,
+   "score": 2.1018,
+   "previous_rank": null
+  },
+  {
+   "id": "9882a27e-58a2-4902-91f2-9b9cbbe8c491",
+   "slug": "폰사와",
+   "name": "폰사와",
+   "rank": 28,
+   "score": 2.0468,
+   "previous_rank": null
+  },
+  {
+   "id": "79fa948b-ee4d-4068-a7b8-83d7bcd2622d",
+   "slug": "다나와",
+   "name": "다나와",
+   "rank": 29,
+   "score": 2,
+   "previous_rank": null
+  },
+  {
+   "id": "829633e2-508d-4cb3-a1e7-d8e033f82d4c",
+   "slug": "딜라이브-d-live",
+   "name": "딜라이브 (D'LIVE)",
+   "rank": 30,
+   "score": 1.5232,
+   "previous_rank": 25
+  },
+  {
+   "id": "2b01cd23-ba56-454f-b1ad-0bd9d0f00f8f",
+   "slug": "헬로비전",
+   "name": "헬로비전",
+   "rank": 31,
+   "score": 1.4044,
+   "previous_rank": null
+  },
+  {
+   "id": "5e94a546-a85e-4844-bdc6-d40d683c609e",
+   "slug": "한국지능정보사회진흥원-nia",
+   "name": "한국지능정보사회진흥원 (NIA)",
+   "rank": 32,
+   "score": 1.4044,
+   "previous_rank": null
+  },
+  {
+   "id": "e7288d65-a33d-4ed7-97c2-4d2c599f0c7f",
+   "slug": "이득온-알뜰인터넷-요금-비교",
+   "name": "이득온 알뜰인터넷 요금 비교",
+   "rank": 33,
+   "score": 1.3243,
+   "previous_rank": 26
+  },
+  {
+   "id": "ba71eeed-5441-43a0-a710-aafdf90f6a2d",
+   "slug": "다나와-인터넷-가입비교",
+   "name": "다나와 인터넷 가입비교",
+   "rank": 34,
+   "score": 1.2654,
+   "previous_rank": 27
+  }
+ ]
+}

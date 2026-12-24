@@ -1,0 +1,659 @@
+{
+ "question": {
+  "slug": "mesh-wi-fi-systems-large-homes-ko",
+  "text": "넓은 집에 좋은 메시 와이파이 시스템은?",
+  "status": "active",
+  "intent": null
+ },
+ "week_start": "2026-11-29",
+ "methodology_version": "4.3",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "weight": 0.18,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "weight": 0.15,
+   "web_search": true
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "weight": 0.24,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "name": "Microsoft Copilot",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "name": "Google AI Mode",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "weight": 0.09,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "weight": 0.07,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "weight": 0.21,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "넓은 집(대략 150평 이상)에는 **TP-Link Deco BE63(Wi-Fi 7)**이나 **NETGEAR Orbi 770(Wi-Fi 7)**이 가장 많이 추천되고, 예산을 줄이면 **TP-Link Deco XE75(Wi-Fi 6E)**가 균형이 좋습니다. 다만 아래 정보는 주로 해외 리뷰 사이트에서 가져온 것이라 국내 출시 여부와 가격은 따로 확인하셔야 합니다.\n\n**추천 제품**\n\n- **TP-Link Deco BE63 (최상위 추천):** 대형 주택 테스트에서 3개월간 3,500~8,000 sq ft 주택에서 평가했고, Deco BE63이 최고 선택으로 꼽혔습니다. 약 214평(7,600 sq ft) 정도까지를 제조사 기준으로 내세웁니다(3팩 기준 7,600 sq ft 커버리지와 전용 무선 백홀). \n- **NETGEAR Orbi 770 (최대 커버리지):** 최대 8,000 sq ft(약 225평)까지 커버한다고 하며, 복층이나 별채가 있는 넓은 집에 적합하다는 평가가 많습니다. 별채나 게스트하우스가 있는 다층 구조의 6,000 sq ft 이상 주택에 특히 권장됩니다. 가격은 비싼 편입니다.\n- **TP-Link Deco XE75 (가성비 Wi-Fi 6E):** Wi-Fi 6E 트라이밴드, 7,200 sq ft 커버리지, AI 기반 메시 최적화를 합리적인 가격에 제공한다고 평가받습니다. \n- **TP-Link Deco X55 (예산형 Wi-Fi 6):** 6,500 sq ft 커버리지와 150개 기기 연결을 지원하며, 가격 대비 성능이 좋다는 평이 많습니다.\n- **Amazon eero Pro 7 (설치 편의성):** Wi-Fi 7 기반이며 유선 백홀을 지원하는 대형 주택용 선택지로 소개되며, 설정이 가장 쉽다는 평가가 있습니다.\n\n**선택 팁**\n\n- **인터넷 회선 속도:** Deco X55는 인터넷 요금제가 700Mbps 미만인 환경에 적합하다는 평이 있습니다. 회선이 빠르지 않다면 Wi-Fi 7 제품이 꼭 필요하지는 않습니다.\n- **유선 백홀 지원 여부:** 노드 사이를 유선랜으로 연결할 수 있는 제품이 안정적입니다. 벽이 두껍거나 층이 많은 집이라면 이 기능이 중요합니다.\n- **실제 면적:** 표기 면적은 이상적인 조건 기준입니다. 콘크리트 벽, 층수, 구조에 따라 실제 커버리지는 줄어들 수 있으니 노드는 보통 3개 이상을 고려하세요.\n- **주의:** 여러 리뷰 사이트 내용이 서로 조금씩 다르고, 상당수가 판매 연계 콘텐츠입니다. 최종 결정 전에 국내 사용자 후기나 공식 사양을 함께 확인하시는 것을 권합니다.\n\n**요약**\n- 최고 성능·넓은 집: Orbi 770 또는 Deco BE63\n- 가성비: Deco XE75\n- 예산 절약: Deco X55\n- 설치 편의: eero Pro 7\n\n집의 평수, 층수, 인터넷 속도, 예산을 알려주시면 더 좁혀서 추천해 드릴 수 있습니다.",
+   "entities": [
+    {
+     "id": "703514da-d716-4996-b80c-4fb42c71ce3e",
+     "slug": "tp-link-deco-be63",
+     "name": "TP-Link Deco BE63",
+     "rank": 1
+    },
+    {
+     "id": "6ac61667-64da-4c3e-ab6b-cc9f73a72c43",
+     "slug": "netgear-orbi-770-2",
+     "name": "Netgear Orbi 770",
+     "rank": 2
+    },
+    {
+     "id": "e9f64aea-d7d8-4877-aece-a222c023f1ad",
+     "slug": "tp-link-deco-xe75-2",
+     "name": "TP-Link Deco XE75",
+     "rank": 3
+    },
+    {
+     "id": "83f1eae8-b580-4d7a-abb2-1cee85c306a1",
+     "slug": "tp-link-deco-x55",
+     "name": "TP-Link Deco X55",
+     "rank": 4
+    },
+    {
+     "id": "be899d1b-bee9-453e-8b9b-ebfc227cec94",
+     "slug": "amazon-eero-pro-7",
+     "name": "Amazon eero Pro 7",
+     "rank": 5
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://mylyconet.com/best-mesh-wifi-systems-for-large-homes/",
+     "domain": "mylyconet.com",
+     "title": "8 Best Mesh WiFi Systems for Large Homes (October 2026)"
+    },
+    {
+     "url": "https://misec.net/best-mesh-wifi-systems-for-large-homes-for-juvenile/",
+     "domain": "misec.net",
+     "title": "8 Best Mesh WiFi Systems for Large Homes (September 2026) Trusted Reviews"
+    },
+    {
+     "url": "https://misec.net/best-mesh-wifi-systems-for-large-homes-for-bad/",
+     "domain": "misec.net",
+     "title": "12 Best Mesh WiFi Systems for Large Homes (September 2026) Honest Reviews"
+    },
+    {
+     "url": "https://www.kiddofspeed.com/best-mesh-wifi-systems-for-large-homes-for-zero/",
+     "domain": "kiddofspeed.com",
+     "title": "10 Best Mesh WiFi Systems for Large Homes (September 2026) Reviews"
+    },
+    {
+     "url": "https://www.hchsonline.org/best-wifi-mesh-systems-for-large-homes/",
+     "domain": "hchsonline.org",
+     "title": "8 Best WiFi Mesh Systems for Large Homes (November 2026) Complete Guide"
+    },
+    {
+     "url": "https://www.kiddofspeed.com/best-mesh-wifi-systems-for-large-homes-for-no-wifi/",
+     "domain": "kiddofspeed.com",
+     "title": "10 Best Mesh WiFi Systems for Large Homes (September 2026) Reviews"
+    },
+    {
+     "url": "https://misec.net/best-mesh-wifi-systems-for-large-homes-for-my-area",
+     "domain": "misec.net",
+     "title": "8 Best Mesh WiFi Systems for Large Homes (November 2026) Expert Reviews"
+    },
+    {
+     "url": "https://myguysknowhow.com/what-is-the-best-mesh-wifi-system-for-a-large-home/",
+     "domain": "myguysknowhow.com",
+     "title": "Best Mesh WiFi for Large Homes: 2026 Buyer's Guide"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "status": "ok",
+   "response_text": "넓은 집(30~40평 이상, 복층 구조, 콘크리트 벽이 두꺼운 주거 형태)에서 사각지대 없이 쾌적한 인터넷 환경을 구축하기 위해서는 **메시 와이파이(Mesh Wi-Fi) 시스템**이 필수적입니다. \n\n현재 시장에서 성능, 안정성, 가성비 측면에서 검증된 대표적인 메시 와이파이 시스템들을 용도별로 정리해 드립니다.\n\n---\n\n### 1. 최고의 성능과 미래 확장성 (Wi-Fi 7 / 트라이밴드 프리미엄)\n* **티피링크 데코 (TP-Link Deco BE63 또는 최신 BE 시리즈)**\n  * **특징:** 최신 Wi-Fi 7 규격을 지원하는 트라이밴드(Tri-Band) 메시 시스템입니다. 메인 노드와 서브 노드 간 통신을 위한 전용 대역(백홀)이 여유로워, 대형 평수나 복층 구조에서도 속도 저하가 거의 없습니다.\n  * **추천 대상:** 기기가 수십 대 이상 연결되는 스마트홈, 기가급 이상의 초고속 인터넷을 쓰며 지연 없는 환경을 원하시는 분.\n* **넷기어 오르비 (NETGEAR Orbi 770 / 870 / 970 시리즈)**\n  * **특징:** 전용 무선 백홀(Dedicated Backhaul) 기술을 탑재해 '끝판왕' 성능으로 불리는 프리미엄 라인업입니다. 유선 랜을 연결하기 어려운 구조에서도 본래의 인터넷 속도를 가장 잘 유지해 줍니다.\n  * **추천 대상:** 예산에 구애받지 않고 집 안 어디서나 최고 속도를 누리고 싶은 대형 평수 거주자.\n\n### 2. 성능과 가성비의 균형 (Wi-Fi 6E / Wi-Fi 6 실속형)\n* **티피링크 데코 (TP-Link Deco XE75 / XE5300 - Wi-Fi 6E)**\n  * **특징:** Wi-Fi 6E를 지원하여 혼잡도가 낮은 6GHz 대역을 활용할 수 있습니다. 성능과 가격의 타협점을 잘 찾아 전 세계적으로 가장 인기가 많은 스테디셀러 중 하나입니다.\n* **아수스 젠와이파이 (ASUS ZenWiFi 시리즈, 예: XT8, BT5000 등)**\n  * **특징:** ASUS의 AiMesh 기술을 기반으로 하여 강력한 커버리지를 자랑합니다. 네트워크 세부 설정이나 보안 기능, 게이밍 관련 옵션이 매우 직관적이고 강력합니다.\n  * **추천 대상:** 네트워크 설정을 입맛에 맞게 커스텀하는 것을 좋아하고, 안정적인 커버리지를 원하시는 분.\n\n### 3. 국내 환경 최적화 및 뛰어난 접근성\n* **아이피타임 이지메시 (ipTIME Easy Mesh 지원 모델들)**\n  * **특징:** 국내 사용자들에게 가장 익숙한 인터페이스를 제공하며, 보급형부터 고성능 라인업까지 폭넓게 이지메시를 지원합니다. 가격이 비교적 저렴하고 고장 시 A/S가 편리합니다.\n  * **추천 대상:** 국산 공유기 UI가 편하고, 비교적 합리적인 비용으로 넓은 집의 사각지대를 해소하고 싶으신 분.\n\n---\n\n### 💡 넓은 집에서 메시 와이파이를 성공적으로 구축하는 팁\n\n1. **가능하다면 '유선 백홀(Wired Backhaul)' 사용하기**\n   * 메시 공유기들(메인과 서브) 사이를 무선 전파로만 연결하면 속도가 절반 정도로 떨어질 수 있습니다. 집안 벽면에 랜 포트(매립 랜선)가 있다면 **공유기 간을 랜선으로 연결**해 보세요. 속도와 안정성이 비약적으로 좋아집니다.\n2. **트라이밴드(Tri-Band) 모델 고려하기**\n   * 집이 매우 넓거나 콘크리트 벽이 많아 무선으로 노드끼리 연결해야 한다면, 일반 듀얼밴드보다 전용 통로가 하나 더 있는 **트라이밴드** 제품을 선택해야 속도 손실을 방어할 수 있습니다.\n3. **노드(서브 공유기)의 배치 위치**\n   * 와이파이가 안 터지는 '가장 구석'에 서브 공유기를 두는 것이 아니라, **메인 공유기와 안 터지는 구역의 '중간 지점(신호가 적당히 닿는 곳)'**에 설치해야 전체적인 그물망(Mesh) 효율이 가장 좋아집니다.",
+   "entities": [
+    {
+     "id": "703514da-d716-4996-b80c-4fb42c71ce3e",
+     "slug": "tp-link-deco-be63",
+     "name": "TP-Link Deco BE63",
+     "rank": 1
+    },
+    {
+     "id": "3a4e96b7-31b5-412a-9edf-cf29b552d56e",
+     "slug": "티피링크-데코-be-시리즈",
+     "name": "티피링크 데코 BE 시리즈",
+     "rank": 2
+    },
+    {
+     "id": "2cd72df3-a284-48c3-b386-368a5b7468ab",
+     "slug": "넷기어-오르비-770-시리즈",
+     "name": "넷기어 오르비 770 시리즈",
+     "rank": 3
+    },
+    {
+     "id": "9349151a-6aa8-4965-82ec-075ae58f0088",
+     "slug": "넷기어-오르비-870-시리즈",
+     "name": "넷기어 오르비 870 시리즈",
+     "rank": 4
+    },
+    {
+     "id": "f953bc94-83a9-4d69-b8c6-f04b01b660b0",
+     "slug": "넷기어-오르비-970-시리즈",
+     "name": "넷기어 오르비 970 시리즈",
+     "rank": 5
+    },
+    {
+     "id": "e9f64aea-d7d8-4877-aece-a222c023f1ad",
+     "slug": "tp-link-deco-xe75-2",
+     "name": "TP-Link Deco XE75",
+     "rank": 6
+    },
+    {
+     "id": "e4844d6e-b466-41d0-bcc5-a9d25300b2e8",
+     "slug": "티피링크-데코-xe5300",
+     "name": "티피링크 데코 XE5300",
+     "rank": 7
+    },
+    {
+     "id": "d4b04b41-3b0d-4e17-8f1a-1315a8d6f270",
+     "slug": "asus-zenwifi-xt8",
+     "name": "ASUS ZenWiFi XT8",
+     "rank": 8
+    },
+    {
+     "id": "b268ff7f-ed44-431d-8873-432396ae49ef",
+     "slug": "아수스-젠와이파이-bt5000",
+     "name": "아수스 젠와이파이 BT5000",
+     "rank": 9
+    },
+    {
+     "id": "6231fad5-f8a4-4e98-b053-ab1e8603caa6",
+     "slug": "아이피타임-이지메시",
+     "name": "아이피타임 이지메시",
+     "rank": 10
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://tilnote.io/pages/6a39d2bc478fbed2738072b2",
+     "domain": "tilnote.io",
+     "title": "tilnote.io"
+    },
+    {
+     "url": "https://myguysknowhow.com/what-is-the-best-mesh-wifi-system-for-a-large-home/",
+     "domain": "myguysknowhow.com",
+     "title": "myguysknowhow.com"
+    },
+    {
+     "url": "https://medium.com/@mikahwiggins/5-best-wi-fi-routers-for-large-homes-2026-no-more-dead-zones-eb606c21868d",
+     "domain": "medium.com",
+     "title": "medium.com"
+    },
+    {
+     "url": "https://www.cnet.com/home/internet/best-mesh-wifi-routers/",
+     "domain": "cnet.com",
+     "title": "cnet.com"
+    },
+    {
+     "url": "https://www.reddit.com/r/HomeNetworking/comments/1sk3nhd/mesh_systems_for_stronger_home_internet_coverage/?tl=ko",
+     "domain": "reddit.com",
+     "title": "reddit.com"
+    },
+    {
+     "url": "https://www.rtings.com/router/reviews/best/mesh-wifi-system",
+     "domain": "rtings.com",
+     "title": "rtings.com"
+    },
+    {
+     "url": "https://uk.pcmag.com/wi-fi-mesh-networking-systems/87178/the-best-wi-fi-mesh-network-systems",
+     "domain": "uk.pcmag.com",
+     "title": "pcmag.com"
+    },
+    {
+     "url": "https://chamchamstudio.com/home-network-mesh-wifi-2026/",
+     "domain": "chamchamstudio.com",
+     "title": "chamchamstudio.com"
+    },
+    {
+     "url": "https://techpick.org/mesh-wifi-recommendation-2026/",
+     "domain": "techpick.org",
+     "title": "techpick.org"
+    }
+   ]
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "넓은 집이면 **TP-Link Deco BE65 2팩**을 우선 추천해요. 무선으로 노드끼리 연결해야 할 때 트라이밴드 Wi‑Fi 7이 여유가 있고, 각 기기에 2.5Gbps 포트가 있어 유선 연결에도 대응합니다. ([tp-link.com](https://www.tp-link.com/kr/home-networking/deco/?utm_source=openai))\n\n- **복층·방이 많거나 사각지대가 여러 곳:** BE65 **3팩**\n- **랜선으로 노드들을 연결할 수 있고 가성비가 중요:** **Deco X50** 2~3팩도 충분히 고려할 만해요. 유선 백홀이면 고급 무선 규격의 이점이 줄어듭니다. ([tp-link.com](https://www.tp-link.com/kr/home-networking/deco/?utm_source=openai))\n- **설정·네트워크 관리 기능을 세밀하게 조절하고 싶다면:** ASUS AiMesh 계열도 후보예요. ([asus.com](https://www.asus.com/kr/networking-iot-servers/whole-home-mesh-systems/all-series/filter?Series=AiMesh-WiFi-Routers-and-Systems&utm_source=openai))\n\n설치할 때는 보조 기기를 신호가 끊기는 방 안쪽에 두기보다, **메인 기기와 음영 구역 사이**에 두는 게 좋아요. 집의 평수만큼이나 층수·벽 재질·기기 간 거리가 성능에 영향을 줍니다. 평수와 복층 여부, 랜선 연결 가능 여부를 알려주시면 2팩과 3팩 중 더 잘 맞는 구성을 골라드릴게요.",
+   "entities": [
+    {
+     "id": "664b51a3-27fa-4e84-b35f-374564d42b82",
+     "slug": "tp-link-deco-be65",
+     "name": "TP-Link Deco BE65",
+     "rank": 1
+    },
+    {
+     "id": "f7257508-29d2-439c-b340-031afdbe9f54",
+     "slug": "tp-link-deco-be65-3팩",
+     "name": "TP-Link Deco BE65 3팩",
+     "rank": 2
+    },
+    {
+     "id": "22a083ba-6a6a-4f66-83bc-73361b998b25",
+     "slug": "deco-x50",
+     "name": "Deco X50",
+     "rank": 3
+    },
+    {
+     "id": "9f9f163f-742d-4d50-b5fb-e0116d6216cc",
+     "slug": "aimesh",
+     "name": "AiMesh",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.tp-link.com/kr/home-networking/deco/",
+     "domain": "tp-link.com",
+     "title": "Deco(데코) | TP-Link 대한민국"
+    },
+    {
+     "url": "https://www.asus.com/kr/networking-iot-servers/whole-home-mesh-systems/all-series/filter?Series=AiMesh-WiFi-Routers-and-Systems",
+     "domain": "asus.com",
+     "title": "AiMesh WiFi 라우터 및 시스템 - 전체 모델｜메쉬 WiFi 시스템｜ASUS 한국"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "status": "ok",
+   "response_text": "요약\n\n- Wi‑Fi 6E/7 메시는 6GHz 대역을 활용해 넓은 집에서 혼잡을 줄이고 속도를 유지합니다 1 .\n\n- 트라이밴드는 백홀 전용 대역을 확보해 넓은 공간에서도 속도 저하가 적습니다 1 .\n\n- 복층·벽 많은 구조·기기 많은 집은 메시가 특히 효과적입니다 2 .\n\n## 📶 넓은 집에서 메시가 필요한 이유\n\n- 33평 이상·복층·벽 많은 구조는 공유기 한 대로 커버하기 어렵습니다 1 .\n\n- 3,000 sq.ft(약 84평) 이상 주택은 메시가 큰 효과를 냅니다 1 .\n\n- 스마트홈·IoT 기기가 많을수록 트래픽 분산이 필요합니다 1 .\n\n## ✅ 어떤 메시 시스템이 좋은가 (넓은 집 기준)\n\n## 1) Wi‑Fi 규격 선택\n\n- Wi‑Fi 6 메시\n\n  - 가성비 좋고 500Mbps~1Gbps 회선이면 충분 1 .\n\n- Wi‑Fi 6E 메시\n\n  - 6GHz 대역으로 혼잡 줄임, 넓은 집에서 안정성↑ 1 .\n\n- Wi‑Fi 7 메시\n\n  - 6GHz + 320MHz 채널폭으로 최고 성능 1 .\n\n  - 최신 기기 많고 장기 사용 계획이면 최적.\n\n## 2) 밴드 구성\n\n- 트라이밴드 메시 추천\n\n  - 백홀 전용 대역 확보 → 넓은 집에서도 속도 유지 1 .\n\n  - 무선 백홀만 써야 하는 구조라면 필수.\n\n## 3) 백홀 방식\n\n- 유선 백홀 > 무선 백홀\n\n  - 가장 안정적이며 속도 손실 없음 1 .\n\n  - 방마다 랜포트 있는 집은 유선 백홀이 최적.\n\n- 무선 백홀\n\n  - 설치 쉬우나 거리·벽에 따라 속도 저하 가능 1 .\n\n  - 트라이밴드로 보완 가능.\n\n## 🏠 평수·구조별 추천 노드 수\n\n- 30~40평대 → 2노드\n\n- 40~60평대 → 3노드\n\n- 복층·단독주택 → 층마다 최소 1노드 2\n\n## 📍 넓은 집에서 특히 중요한 설치 팁\n\n- 노드는 음영지역 안이 아니라 음영 직전에 배치 1 .\n\n- TV 뒤·금속장·바닥은 피하고 허리 높이 이상 개방된 곳에 설치 1 .\n\n- 노드 간 거리는 7~10m, 벽은 1~2개 이하가 이상적 1 .\n\n- 노드 과다 설치는 간섭 증가로 오히려 성능 저하 1 .\n\n## 🔒 보안·관리 기능 체크\n\n- WPA3 지원 여부\n\n- 자동 업데이트\n\n- 게스트 네트워크\n\n- 앱 기반 관리(기기별 접속·트래픽 확인) 2\n\n## 🎯 결론: 넓은 집에 가장 적합한 메시 구성\n\n- Wi‑Fi 6E 또는 Wi‑Fi 7 메시\n\n- 트라이밴드 + 유선 백홀 지원\n\n- 3노드 구성(복층은 층마다 1노드)\n\n- 6GHz 대역 활용 가능 제품이 넓은 집에서 가장 안정적 1 .\n\n## 다음 질문 제안\n\n집 구조(평수·복층 여부·벽 재질)와 인터넷 속도를 알려주시면 **정확한 노드 수와 등급(Wi‑Fi 6E vs Wi‑Fi 7)**을 더 구체적으로 추천해 드릴 수 있어요.",
+   "entities": [],
+   "citations": [
+    {
+     "url": "https://hoft.tistory.com/entry/mesh-wifi-router-buying-guide",
+     "domain": "hoft.tistory.com",
+     "title": "메시 와이파이 공유기 추천 4종 비교 (2026년 9월) — 우리 집 평수별 배치까지 정리"
+    },
+    {
+     "url": "https://good-daylog.com/posts/%EB%A9%94%EC%8B%9C-%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4%EB%9E%80-%EC%A7%91%EC%9D%B4-%EB%84%93%EB%8B%A4%EB%A9%B4-%EA%B3%B5%EC%9C%A0%EA%B8%B0-%ED%95%98%EB%82%98%EB%B3%B4%EB%8B%A4-%EC%A2%8B%EC%9D%84%EA%B9%8C-%EC%99%84%EB%B2%BD-%EC%A0%95%EB%A6%AC",
+     "domain": "good-daylog.com",
+     "title": "메시 와이파이란? 집이 넓다면 공유기 하나보다 좋을까? 완벽 정리 | 굿데이로그"
+    },
+    {
+     "url": "https://blog.naver.com/people484/223840286551",
+     "domain": "blog.naver.com",
+     "title": "메시 와이파이 (Mesh Wi-Fi)란? 설치 전 알아둘 장단점 총정리 : 네이버 블로그"
+    },
+    {
+     "url": "https://monopick.kr/mesh-wifi-router-buying-guide/",
+     "domain": "monopick.kr",
+     "title": "메시 와이파이 라우터 추천, 비교 포인트랑 후기들 한방에 정리"
+    },
+    {
+     "url": "https://www.tp-link.com/kr/mesh-wifi/",
+     "domain": "tp-link.com",
+     "title": "Mesh Wi-Fi란 무엇입니까? | Whole Home Mesh Wi-Fi | TP-Link 대한민국"
+    },
+    {
+     "url": "https://telenation.co.kr/article/%EC%A0%95%EB%B3%B4%EB%A7%88%EB%8B%B9/2/3034/",
+     "domain": "telenation.co.kr",
+     "title": "메시 와이파이, 우리 집에 꼭 필요할까? 평수·구조·기기 수로 판단하는 법 정보마당 | 통신나라"
+    },
+    {
+     "url": "https://braindetox.kr/posts/mesh_wifi_guide.html",
+     "domain": "braindetox.kr",
+     "title": "메시 와이파이 완전 가이드 — 원리·장단점·설치·선택법"
+    },
+    {
+     "url": "https://wifioem.com/ko/best-mesh-wifi/",
+     "domain": "wifioem.com",
+     "title": "집 전체를 커버하는 메시 와이파이 최적의 구매 가이드"
+    },
+    {
+     "url": "https://www.supercoolgadgets.com/ko-KR/learn/wifi-router/what-is-mesh-wi-fi-and-how-does-it-work/",
+     "domain": "supercoolgadgets.com",
+     "title": "메시 와이파이란 무엇이며 어떻게 작동하나요?"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "status": "ok",
+   "response_text": "넓은 집에 적합한 메시 와이파이\\(Mesh Wi\\-Fi\\) 시스템은 \\[강조 표시 시작\\] 사용자 편의성, 커버리지, 성능 및 예산에 따라 대표적인 3가지 브랜드의 라인업 \\[강조 표시 끝\\] 으로 나뉩니다. [0] [1]\n\n### 주요 브랜드별 추천 메시 와이파이 시스템\n\n- 티피링크 \\(TP\\-Link\\) 데코\\(Deco\\) 시리즈 \\(예: Deco BE63 / [Deco XE75이 제품의 상세 페이지로 이동합니다.](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:576462576561118628,imageDocid:9266557324991722427,gpcid:1254579873035167463,headlineOfferDocid:16516415695637509628,catalogid:11784458922516806310,productDocid:9627122201339468918,rds:PC_1254579873035167463%7CPROD_PC_1254579873035167463&q=product) 등\\) [0]\n  - 장점: 압도적으로 간편한 설정과 훌륭한 가성비, 초보자도 앱 안내에 따라 10분 만에 전체 네트워크를 구축할 수 있습니다. 노드 크기가 아담해 인테리어 해치지 않고 집안 곳곳에 배치하기 좋습니다.\n  - 추천 대상: 복잡한 네트워크 설정보다 \"전체 방에서 끊김 없이 폰이나 태블릿이 연결되는 것\"이 최우선인 일반 가정. [0]\n- 아수스 \\(ASUS\\) 젠와이파이\\(ZenWiFi\\) 시리즈 \\(예: ZenWiFi BT10 / XT8 등\\) [2] [3]\n  - 장점: 강력한 하드웨어 스펙, 전문가 수준의 세부 네트워크 설정\\(VPN, QoS, 보안 기능 등\\) 지원, 그리고 ASUS 공유기 간의 유연한 AiMesh 확장성. 트라이밴드\\(Tri\\-Band\\) 및 고속 백홀 지원으로 넓은 평수에서도 속도 저하가 적습니다.\n  - 추천 대상: 기기 설정 만지는 것을 좋아하거나, 복층/대형 평수에서 고성능 유무선 백홀을 구축하려는 사용자. [2] [3]\n- 아이피타임 \\(ipTIME\\) Easy Mesh 시리즈 \\(예: BE3600plus / AX3000plus 등\\) [4]\n  - 장점: 합리적인 국내 최저가 수준의 비용과 한국의 인터넷 환경\\(IPTV, 반이중/전이중 등\\)에 최적화된 호환성. 기존에 쓰던 아이피타임 공유기도 이지메시 에이전트로 묶어 활용하기 좋습니다.\n  - 추천 대상: 저렴한 비용으로 넓은 집의 와이파이 사각지대를 가성비 좋게 줄이고 싶은 경우. [4]\n\n### 넓은 집에서 메시 와이파이 선택·배치 팁\n\n- 백홀\\(Backhaul\\) 방식 고려하기: 메인 노드와 서브 노드 사이를 유선\\(랜선\\)으로 연결할 수 있다면 유선 백홀이 속도와 안정성 면에서 가장 완벽합니다. 유선 공사가 어렵다면 트라이밴드 이상\\(6GHz 또는 전용 5GHz 대역을 노드 간 통신에 쓰는\\) 제품을 추천합니다. [0] [3] [5]\n- 노드 간의 적정 거리 유지: 서브 노드를 너무 멀리 두면 와이파이 확장이 안 되고, 너무 가까우면 메시의 의미가 없습니다. 메인 공유기와 음영 지역의 딱 중간 지점에 노드를 배치하세요. [5]\n\n현재 거주하시는 공간의 평형대\\(예: 30평대, 복층, 단독주택 등\\)와 예산대, 그리고 인터넷 통신사\\(SK/KT/LGU\\+\\)를 알려주시면 가장 알맞은 모델과 팩\\(2\\-pack 혹은 3\\-pack\\) 구성을 추천해 드릴 수 있습니다.\n\n\n### References\n\n[0] [The 4 Best Mesh Wi\\-Fi Systems \\- Black Friday 2026 \\- RTINGS.com](https://www.rtings.com/router/reviews/best/mesh-wifi-system) — The best mesh Wi\\-Fi system we've tested is the TP\\-Link Deco 7 Pro BE63. It's a tri\\-band Wi\\-Fi 7 system with 2.4GHz, 5GHz, and 6GHz bands\n\n[1] [Mesh Wi\\-Fi란 무엇입니까? \\| Whole Home Mesh Wi\\-Fi \\| TP\\-Link 대한민국](https://www.tp-link.com/kr/mesh-wifi/) — Mesh Wi\\-Fi: 적응형 라우팅, 자기 회복성, 간편한 설치 및 관리; 일부 Deco 모델은 스마트 허브 기능 제공.\n\n[2] [천백 제곱피트 집에 가장 좋은 메시 와이파이 시스템은? \\- Reddit](https://www.reddit.com/r/HomeNetworking/comments/1tue4v2/best_mesh_wifi_system_for_an_1100_sq_ft_home/?tl=ko) — ASUS를 추천하는 이유는 일반 소비자용 제품 중 신뢰성이 …\n\n[3] [Best Wi\\-Fi 7 Mesh Systems: 2026's Top Five](https://www.google.com/goto?url=CAESawHEIkXX2luRYXruAsFC3jkR4ijoaAdlfjrdyB8V5sPb0lCi8Ml5Wy2hzCEQlQRSmrCluCGNEB20uiIah2UEsiBmeI9Idd4JiyJH66behuPU_58O6raaKdRU3zOXVthvC7VmX6yvbLZGv1NG) — The ZenWiFi BT10 is ASUS's top\\-tier tri\\-band Wi\\-Fi 7 mesh system and has proven to be an excellent option thanks to its 10Gbps wired or MLO wireless backhaul.\n\n[4] [\\[Easy Mesh\\] 설정·관리가 쉬운 메시 와이파이 추천 \\| 고객지원 \\- ipTIME](https://www.google.com/goto?url=CAESXwHEIkXX9wWlQ8aRs8opn0gHmYEJjWidOC4QHj_4dFwrzYG97-l1IvdiSQmzHa-IpC2CQkV3oE_3HTKh-kQp3FMBerMvFF048ZH-LK8mn1-tDQx_tn4Je17zXfd-u4Z3) — BE3600plus 2대 \\| Wi\\-Fi 7 · Full Mesh \\| 10만 원대 중반 \\| \\| AX3000plus 2대 \\| Wi\\-Fi 6 · Full Mesh \\| 10만 원대 초반 \\| \\| BE5100plus … 2.5Gbps WAN \\| 20만 원대 초반\n\n[5] [집 어디서든 와이파이 끊김 없이 쓰는 법, 메시\\(Mesh\\) 5분 완전 ...](https://www.google.com/goto?url=CAESfgHEIkXXpRbj6hw3Uda8d6tr1cnGTySOQWA7vktjnLPO6SA3I2AMmUPjXSEF4Ke7_cdYaAsgA8lsUWNv1GWTrnhwF2p8-kFIQMcmoMaPa5HGGEOf5TZum6WhIQfzX1TMgSeJAgMPJ_sj_fqOYzqcuWUnuRGDcDPENctsg4Aftw) — 메시의 진짜 성능은 유선 백홀\\(메인↔서브 유선 연결\\) \\+ 무선 확장 조합에서 극대화되거든요",
+   "entities": [
+    {
+     "id": "703514da-d716-4996-b80c-4fb42c71ce3e",
+     "slug": "tp-link-deco-be63",
+     "name": "TP-Link Deco BE63",
+     "rank": 1
+    },
+    {
+     "id": "e9f64aea-d7d8-4877-aece-a222c023f1ad",
+     "slug": "tp-link-deco-xe75-2",
+     "name": "TP-Link Deco XE75",
+     "rank": 2
+    },
+    {
+     "id": "d7399da6-ef70-43e7-acb4-5b192e2d8086",
+     "slug": "asus-zenwifi-bt10",
+     "name": "ASUS ZenWiFi BT10",
+     "rank": 3
+    },
+    {
+     "id": "d4b04b41-3b0d-4e17-8f1a-1315a8d6f270",
+     "slug": "asus-zenwifi-xt8",
+     "name": "ASUS ZenWiFi XT8",
+     "rank": 4
+    },
+    {
+     "id": "f41bfe92-bd3e-432d-8a55-436e0d339b96",
+     "slug": "iptime-be3600plus",
+     "name": "ipTIME BE3600plus",
+     "rank": 5
+    },
+    {
+     "id": "ab2d4fed-d32c-438a-babf-f716e53bcd75",
+     "slug": "iptime-ax3000plus",
+     "name": "ipTIME AX3000PLUS",
+     "rank": 6
+    },
+    {
+     "id": "6231fad5-f8a4-4e98-b053-ab1e8603caa6",
+     "slug": "아이피타임-이지메시",
+     "name": "아이피타임 이지메시",
+     "rank": 7
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.rtings.com/router/reviews/best/mesh-wifi-system",
+     "domain": "rtings.com",
+     "title": "The 4 Best Mesh Wi-Fi Systems - Black Friday 2026 - RTINGS.com"
+    },
+    {
+     "url": "https://www.tp-link.com/kr/mesh-wifi/",
+     "domain": "tp-link.com",
+     "title": "Mesh Wi-Fi란 무엇입니까? | Whole Home Mesh Wi-Fi | TP-Link 대한민국"
+    },
+    {
+     "url": "https://www.reddit.com/r/HomeNetworking/comments/1tue4v2/best_mesh_wifi_system_for_an_1100_sq_ft_home/?tl=ko",
+     "domain": "reddit.com",
+     "title": "천백 제곱피트 집에 가장 좋은 메시 와이파이 시스템은? - Reddit"
+    },
+    {
+     "url": "https://dongknows.com/best-wi-fi-7-mesh-systems/",
+     "domain": "dongknows.com",
+     "title": "Best Wi-Fi 7 Mesh Systems: 2026's Top Five"
+    },
+    {
+     "url": "https://iptime.com/support/faq/27700",
+     "domain": "iptime.com",
+     "title": "[Easy Mesh] 설정·관리가 쉬운 메시 와이파이 추천 | 고객지원 - ipTIME"
+    },
+    {
+     "url": "https://www.100mb.kr/bbs/board.php?bo_table=information&wr_id=33787",
+     "domain": "100mb.kr",
+     "title": "집 어디서든 와이파이 끊김 없이 쓰는 법, 메시(Mesh) 5분 완전 ..."
+    },
+    {
+     "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:576462576561118628,imageDocid:9266557324991722427,gpcid:1254579873035167463,headlineOfferDocid:16516415695637509628,catalogid:11784458922516806310,productDocid:9627122201339468918,rds:PC_1254579873035167463%7CPROD_PC_1254579873035167463&q=product",
+     "domain": "shopping.google.com",
+     "title": "Deco XE75이 제품의 상세 페이지로 이동합니다."
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "status": "ok",
+   "response_text": "넓은 집에는 [강조 표시 시작] TP-Link Deco BE63, ASUS ZenWiFi BT8 , ipTIME BE5100plus [강조 표시 끝] (2대 구성)처럼 다중 노드 확장과 빠른 로밍을 지원하는 메시 와이파이 시스템이 적합합니다.\n\n## 대형·복층·고성능 환경 추천\n\n- ipTIME BE5100plus (2대 Full Mesh 구성): ipTIME 공식 안내 기준으로 Wi-Fi 7과 Easy Mesh(Full Mesh)를 지원하며, 2.5Gbps WAN 포트와 쿼드코어 2GHz CPU를 갖춰 다중 기기 및 넓은 공간 확장에 유리합니다. 국내 펌웨어 최적화와 2년 무상 A/S가 장점입니다.\n\n- TP-Link Deco BE63: 구매 가이드에서 80평 이상 대형 평수나 복층·스마트홈 환경용 Wi-Fi 7 메시 제품으로 꼽히며, 단일 네트워크와 원활한 로밍을 제공합니다.\n\n- ASUS ZenWiFi BT8: 대형 주택이나 복층 구조에서 고성능 무선 커버리지를 노릴 때 추천되는 Wi-Fi 7 메시 시스템입니다. 커뮤니티에서도 ASUS 공유기의 확장성과 신뢰성이 자주 언급됩니다.\n\n## 가성비·중대형 평수 추천\n\n- ipTIME BE3600plus (2대 Full Mesh 구성): Wi-Fi 7과 Full Mesh를 지원하는 실속형 구성으로, 50평 이하의 비교적 단순한 구조나 가성비 중심의 넓은 집에서 고려할 만합니다.\n\n- ipTIME AX3000plus (2대 Full Mesh 구성): 1Gbps 이하 인터넷 회선에서 Wi-Fi 6 기반 Full Mesh를 합리적으로 구축할 때 적합합니다.\n\n## 선택 시 체크포인트\n\n- 유선 백홀 활용: 노드 간을 무선 대신 랜선(유선 백홀)으로 연결하면 벽이나 층간 차폐로 인한 속도 저하를 크게 줄일 수 있습니다.\n\n- 인터넷 회선과 포트 속도: 1Gbps 초과 회선이나 NAS·PC 유선 속도가 중요하다면 2.5Gbps 포트를 지원하는 모델을 확인하세요. 더 자세한 설정 기준은 ipTIME Easy Mesh 안내 와 백메가 메시 가이드 에서도 확인할 수 있습니다.\n\n더 정확히 맞춰드리려면 아래 정보를 알려주세요:\n\n- 집 평수 와 구조 (단층, 복층, 단독주택 등)\n\n- 인터넷 요금제 속도 (예: 500Mbps, 1Gbps, 2.5Gbps 이상)\n\n- 노드 간 랜선 연결 가능 여부",
+   "entities": [
+    {
+     "id": "703514da-d716-4996-b80c-4fb42c71ce3e",
+     "slug": "tp-link-deco-be63",
+     "name": "TP-Link Deco BE63",
+     "rank": 1
+    },
+    {
+     "id": "13b82de4-48f0-404b-be54-4c533ab45af5",
+     "slug": "asus-zenwifi-bt8",
+     "name": "ASUS ZenWiFi BT8",
+     "rank": 2
+    },
+    {
+     "id": "16c1419f-5aa4-4f6d-885c-804d3bd626e8",
+     "slug": "be5100plus",
+     "name": "BE5100plus",
+     "rank": 3
+    },
+    {
+     "id": "f41bfe92-bd3e-432d-8a55-436e0d339b96",
+     "slug": "iptime-be3600plus",
+     "name": "ipTIME BE3600plus",
+     "rank": 4
+    },
+    {
+     "id": "ab2d4fed-d32c-438a-babf-f716e53bcd75",
+     "slug": "iptime-ax3000plus",
+     "name": "ipTIME AX3000PLUS",
+     "rank": 5
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.100mb.kr/bbs/board.php?bo_table=information&wr_id=33787",
+     "domain": "100mb.kr",
+     "title": "집 어디서든 와이파이 끊김 없이 쓰는 법, 메시(Mesh) 5분 완전 정복! > 꿀팁모음 : 백메가"
+    },
+    {
+     "url": "https://tilnote.io/pages/6a39d2bc478fbed2738072b2",
+     "domain": "tilnote.io",
+     "title": "2026 메시 와이파이 추천 비교 Wi-Fi 7 공유기 구매가이드 - TILNOTE"
+    },
+    {
+     "url": "https://iptime.com/support/faq/27700",
+     "domain": "iptime.com",
+     "title": "[Easy Mesh] 설정·관리가 쉬운 메시 와이파이 추천 | 고객지원 - ipTIME"
+    },
+    {
+     "url": "https://www.tp-link.com/kr/mesh-wifi/",
+     "domain": "tp-link.com",
+     "title": "Mesh Wi-Fi란 무엇입니까? | Whole Home Mesh Wi-Fi | TP-Link 대한민국"
+    },
+    {
+     "url": "https://iptime.com/support/faq/27713",
+     "domain": "iptime.com",
+     "title": "[ipTIME 공유기] 가성비 좋은 공유기 6종 추천"
+    },
+    {
+     "url": "https://www.reddit.com/r/HomeNetworking/comments/1tue4v2/best_mesh_wifi_system_for_an_1100_sq_ft_home/?tl=ko",
+     "domain": "reddit.com",
+     "title": "천백 제곱피트 집에 가장 좋은 메시 와이파이 시스템은? : r/HomeNetworking - Reddit"
+    },
+    {
+     "url": "https://www.youtube.com/watch?t=6&v=tzjbKhVfX8o",
+     "domain": "youtube.com",
+     "title": "넓은 공간도 WIFI 하나로 커버하는 공유기! 링크시스 벨롭 MX5300 이래서 좋구나~"
+    },
+    {
+     "url": "https://www.reddit.com/r/HomeNetworking/comments/18u1icz/is_a_mesh_basically_required_for_a_large_area/?tl=ko",
+     "domain": "reddit.com",
+     "title": "와이파이 6e / 7로 넓은 지역 커버하려면 메쉬가 필수인가요? : r/HomeNetworking - Reddit"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "status": "ok",
+   "response_text": "넓은 집에는 **MSI Roamii BE Lite 2팩**이 와이파이 7과 2.5Gbps 유선 속도를 갖춰 균형이 좋고, 고성능은 **ASUS ZenWiFi BQ16 Pro**, 가성비는 **티피링크 Deco XE75**, 저렴한 구성은 **ipTIME AX3000M**이나 **Deco M4**가 적합해요. 넷기어 오르비 RBK353과 티피링크 Deco 7 BE25도 선택지이며, 집의 실제 면적과 벽 구조에 맞춰 2팩 이상으로 구성하는 편이 좋습니다. [1, 2, 3, 4, 5, 6, 7]\n\n### 와이파이 세대별 추천 시스템 비교\n\n| 제품 | 규격 | 주요 유선·무선 사양 | 눈에 띄는 특징 |\n|---|---|---|---|\n| ASUS ZenWiFi BQ16 Pro | 와이파이 7 | 10Gbps 유선·멀티밴드 | 4포트·3년 무상 서비스 |\n| MSI Roamii BE Lite 2팩 | 와이파이 7 | 2.5Gbps 유선·듀얼밴드 | 4포트·다양한 보안·부가 기능 |\n| 티피링크 Deco 7 BE25 | 와이파이 7 | 2.5Gbps 유선·BE5000 | 2포트·2년 무상 서비스 |\n| 티피링크 Deco XE75 | 와이파이 6E | 트라이밴드 | 2.4GHz·5GHz 두 개의 5GHz 대역 |\n| 넷기어 오르비 RBK353 | 와이파이 6 | 1Gbps 유선·AX1800 | 6포트·쿼드코어·3년 무상 서비스 |\n| ipTIME AX3000M | 와이파이 6 | 1Gbps 유선·AX3000 | USB 3.0·간편 설정·앱 관리 |\n| 티피링크 Deco M4 | 와이파이 ac | 1Gbps 유선·AC1200 | 2포트·USB 2개·3년 무상 서비스 |\n\n [1, 2, 3, 4, 5, 6, 7]\n\n**유선 네트워크 장비를 많이 연결한다면 포트 수가 많은 제품**이 유리하고, 기존 공유기와 새 메시 장비를 함께 쓰는 집이라면 호환 방식을 먼저 확인하는 편이 좋아요. 특히 와이파이 7 제품은 빠른 유선망과 최신 무선 기능을 원하는 경우에 강점이 있지만, 비용 부담도 상대적으로 큽니다. [1, 2, 3, 4, 5, 6, 7]\n\n### 와이파이 7 기반 초고속 메시 시스템\n\n#### 최고 성능과 10Gbps 유선 연결이 필요한 경우\n- [ASUS ZenWiFi BQ16 Pro 쿼드밴드 WiFi 7 메시 라우터 최대 800](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13423058526&tr=aitab)\n\n**10Gbps 유선 속도와 4개의 포트**를 지원해 유선 연결 비중이 큰 집에서 활용도가 높습니다. 다만 검색 결과에는 패키지 구성 수량이 명시되지 않았으므로, 넓은 집에서 사용할 때는 몇 대로 구성해야 하는지 판매 페이지에서 확인하는 편이 좋아요. [6]\n\n#### 2.5Gbps 유선 속도와 가성비 균형\n- [MSI Roamii BE Lite 메시 시스템 (2Pack)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11867975124&tr=aitab)\n\n**2.5Gbps 유선 속도와 4개의 포트**를 갖춘 2팩 구성이라 초기 구축 범위를 확보하기 쉽습니다. 자녀 보호, 가상 사설망, 다중 접속 최적화와 암호화 표준 등 부가 기능도 다양하지만, 듀얼밴드이므로 5GHz 대역을 나누어 사용하는 트라이밴드 제품과는 구분해서 살펴봐야 해요. [1]\n\n#### 트라이밴드 구성으로 혼잡도 해결\n\n티피링크 Deco XE75는 **2.4GHz와 5GHz 두 개의 대역을 제공하는 트라이밴드** 제품입니다. 검색 결과에는 1팩이 30평대용이라고 표시돼 있지만, 실제 집의 평면과 벽 구조에 따라 음영 지역이 생길 수 있으므로 설치 전에 추가 구성품이 필요한지 살펴보는 것이 안전해요. [4]\n\n### 와이파이 6 및 6E 기반 실용적 메시 시스템\n\n#### 30평대 이상 넓은 공간 커버리지\n- [티피링크 Deco XE75 메시 트라이밴드 와이파이 6E 시스템 공유기 1팩 30+평](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7317061007&tr=aitab)\n\n**1.7GHz 중앙처리장치와 트라이밴드 구성**을 갖췄으며, 검색 결과상 30평대용으로 소개됩니다. 다만 1팩 제품이므로 거실과 침실, 공부방 등이 떨어져 있다면 신호 품질을 테스트한 뒤 추가 장비를 검토하는 편이 좋아요. [4]\n\n#### 고성능 쿼드코어와 3년 무상 AS\n\n넷기어 오르비 RBK353은 **1.8GHz 쿼드코어와 6개의 포트**를 갖춰 유선 장비 연결 여유가 있습니다. 와이파이 6 듀얼밴드 제품이지만 6포트 구성과 3년 무상 서비스를 중시한다면 비교 가치가 있으며, 앱과 간편 설정을 통한 관리도 지원해요. [3]\n\n#### USB 포트 지원과 다양한 확장 기능\n- [ipTIME AX3000M 와이파이6 이지메시 유무선공유기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9101728083&tr=aitab)\n\n**USB 3.0 포트와 파일 공유, 프린터 서버, 스마트폰 충전**을 지원해 주변기기 연결 목적이 있을 때 유용합니다. 앱을 통한 원격 관리와 펌웨어 업데이트도 제공하지만, 듀얼밴드 와이파이 6 제품이므로 트라이밴드 제품보다 대역 분리에 민감한 환경에서는 신호 위치를 신중하게 잡는 편이 좋아요. [2]\n\n#### 가성비 중심의 기본형 메시 구성\n\n티피링크 Deco M4는 **1Gbps 유선 속도와 듀얼밴드 구성**을 갖춘 기본형 제품입니다. USB 포트 2개와 3년 무상 서비스를 지원하지만 최대 무선 속도는 AC1200이므로, 고속 스트리밍이나 대용량 다운로드가 많은 집보다는 기본적인 무선 범위를 넓히려는 경우에 더 잘 맞아요. [7]\n\n집의 크기와 구조에 따라 필요한 장비의 개수와 구성 방식이 달라질 수 있어요.\n집의 면적은 어느 정도인가요?\n\n[1] [MSI Roamii BE Lite 메시 시스템 (2Pack)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11867975124&tr=aitab)\n[2] [ipTIME AX3000M 와이파이6 이지메시 유무선공유기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9101728083&tr=aitab)\n[3] [넷기어 오르비 RBK353 WiFi 6 듀얼밴드 기가비트 무선 메시 와이파이 시스템 증폭기 인터넷 공유기 AX1800](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13586016307&tr=aitab)\n[4] [티피링크 Deco XE75 메시 트라이밴드 와이파이 6E 시스템 공유기 1팩 30+평](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7317061007&tr=aitab)\n[5] [TPLink Deco 7 BE25 듀얼 밴드 BE5000 WiFi 메시 와이파이 시스템](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13598786891&tr=aitab)\n[6] [ASUS ZenWiFi BQ16 Pro 쿼드밴드 WiFi 7 메시 라우터 최대 800](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13423058526&tr=aitab)\n[7] [티피링크 DECO M4 홈 메쉬 와이파이 공유기 무선라우터(1pack)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4523649473&tr=aitab)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "1cb74de5-d4df-4041-8aaf-3bba4f0b3067",
+     "slug": "msi-roamii-be-lite-2팩",
+     "name": "MSI Roamii BE Lite 2팩",
+     "rank": 1
+    },
+    {
+     "id": "17093d33-6caa-483f-8621-fcc1f0a2c69b",
+     "slug": "asus-zenwifi-bq16-pro",
+     "name": "Asus ZenWiFi BQ16 Pro",
+     "rank": 2
+    },
+    {
+     "id": "e9f64aea-d7d8-4877-aece-a222c023f1ad",
+     "slug": "tp-link-deco-xe75-2",
+     "name": "TP-Link Deco XE75",
+     "rank": 3
+    },
+    {
+     "id": "d9194fea-32f5-4177-b503-4bacd97aec0b",
+     "slug": "iptime-ax3000m",
+     "name": "ipTIME AX3000M",
+     "rank": 4
+    },
+    {
+     "id": "19f51e2e-3999-44a8-9988-1439c62b4579",
+     "slug": "티피링크-deco-m4",
+     "name": "티피링크 Deco M4",
+     "rank": 5
+    },
+    {
+     "id": "aac819d1-73e5-46ad-bcf8-61bafbdb61b9",
+     "slug": "넷기어-오르비-rbk353",
+     "name": "넷기어 오르비 RBK353",
+     "rank": 6
+    },
+    {
+     "id": "ff9936e3-9cf9-4f4b-aeec-d6e58fb1c60b",
+     "slug": "티피링크-deco-7-be25",
+     "name": "티피링크 Deco 7 BE25",
+     "rank": 7
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11867975124&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "MSI Roamii BE Lite 메시 시스템 (2Pack)"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9101728083&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "ipTIME AX3000M 와이파이6 이지메시 유무선공유기"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13586016307&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "넷기어 오르비 RBK353 WiFi 6 듀얼밴드 기가비트 무선 메시 와이파이 시스템 증폭기 인터넷 공유기 AX1800"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7317061007&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "티피링크 Deco XE75 메시 트라이밴드 와이파이 6E 시스템 공유기 1팩 30+평"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13598786891&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "TPLink Deco 7 BE25 듀얼 밴드 BE5000 WiFi 메시 와이파이 시스템"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13423058526&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "ASUS ZenWiFi BQ16 Pro 쿼드밴드 WiFi 7 메시 라우터 최대 800"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4523649473&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "티피링크 DECO M4 홈 메쉬 와이파이 공유기 무선라우터(1pack)"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "status": "ok",
+   "response_text": "넓은 집에서 안정적인 와이파이 환경을 구축하기 위해서는 메시 와이파이 시스템을 고려하는 것이 유리하며, 이는 여러 장치를 하나의 네트워크로 묶어 집안 전체의 음영 지역을 해소하는 방식입니다.[7] [9]\n\n### 메시 와이파이 시스템의 장점 및 고려 사항\n*   메시 와이파이 시스템은 여러 장치를 하나의 네트워크로 구성하여 넓은 집이나 복층 구조에서 와이파이 음영 지역을 줄이는 데 도움을 줍니다.[7] [9]\n*   이 시스템은 로밍 기능을 지원하여 사용자가 공간을 이동할 때 연결이 다른 노드로 자연스럽게 전환되도록 돕습니다.[7] [9]\n*   메시 시스템은 기존 회선 속도를 직접 높이는 것이 아니라, 집 안 여러 공간에서 기존 회선을 더 고르게 사용할 수 있도록 돕는 역할을 합니다.[7]\n*   메시 노드는 와이파이가 완전히 끊기는 방 안쪽이 아닌, 메인 공유기 신호를 충분히 받을 수 있는 중간 지점에 배치하는 것이 중요합니다.[7]\n\n### 주요 메시 와이파이 제품 비교[1] [2]\n| 제품명 | 주요 특징 | 지원 기술 |\n| :--- | :--- | :--- |\n| 티피링크 Deco XE75 Pro | 집안 어디든 빵빵한 기가 와이파이, 쉬운 관리 | Wi-Fi 6E |\n| 구글 와이파이 AC1200 | 넓은 면적 커버, 간편한 설치 및 관리 | AC1200 |\n| 텐다 BE3600 | 초고속 인터넷, 2.5기가 포트 지원, 뛰어난 확장성 | WiFi 7 |\n\n### 메시 와이파이와 확장기의 차이점\n메시 와이파이는 여러 장치가 하나의 네트워크로 작동하는 반면, 일반 와이파이 확장기는 기존 신호를 받아 다시 전달하는 방식입니다.[6] [10] 확장기를 사용할 경우, 무선 중계 과정에서 데이터 전송 자원을 두 번 사용하게 되어 속도가 절반으로 줄어들 수 있다는 설명이 있습니다.[6]",
+   "entities": [
+    {
+     "id": "4de09a59-168e-4191-9275-e3475c3baaaa",
+     "slug": "티피링크-deco-xe75-pro",
+     "name": "티피링크 Deco XE75 Pro",
+     "rank": 1
+    },
+    {
+     "id": "9fdcea5b-c4d8-402c-9b2c-18ba821b88eb",
+     "slug": "구글-와이파이-ac1200",
+     "name": "구글 와이파이 AC1200",
+     "rank": 2
+    },
+    {
+     "id": "af5d73ce-c64d-400a-9206-74faf3641078",
+     "slug": "텐다-be3600-메시-시스템",
+     "name": "텐다 BE3600 메시 시스템",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://blog.naver.com/jts94322/224496271289",
+     "domain": "blog.naver.com",
+     "title": "우리집 와이파이 음영지역 퇴치템! 티피링크 Deco XE75 Pro 3개월 사용 솔직후기"
+    },
+    {
+     "url": "https://blog.naver.com/wgdteqcnn055/224495297848",
+     "domain": "blog.naver.com",
+     "title": "우리 집 와이파이 음영 지역 이제 안녕! 구글 와이파이 AC1200 2팩 솔직 후기"
+    },
+    {
+     "url": "https://blog.naver.com/bellom/224479181676",
+     "domain": "blog.naver.com",
+     "title": "와이파이 확장기 vs 메시 공유기, 방마다 인터넷이 끊길 때 무엇이 좋을까?"
+    },
+    {
+     "url": "https://blog.naver.com/bhjung8282/224458477229",
+     "domain": "blog.naver.com",
+     "title": "메시 와이파이 이거 뭐지? 공유기를 여러 대 연결하는 이유"
+    },
+    {
+     "url": "https://blog.naver.com/psd3399/224475699132",
+     "domain": "blog.naver.com",
+     "title": "와이파이 확장기와 메시 와이파이 차이점? 어떤 게 좋을까?"
+    },
+    {
+     "url": "https://onjipwifi.blogspot.com/2026/09/mesh-wifi-vs-extender-choice.html",
+     "domain": "onjipwifi.blogspot.com",
+     "title": "메시 와이파이, 증폭기와 차이와 우리 집 고르는 기준"
+    }
+   ]
+  }
+ ]
+}

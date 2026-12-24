@@ -31,7 +31,7 @@ await cp(join(ROOT, 'src/assets'), join(DIST, 'assets'), { recursive: true });
 const og = []; // [파일 이름, 제목, 아랫줄]
 await page('', home(model)); og.push(['home', '공유기를 사기 전에 그 방에서 먼저 재 보세요', '걸으며 재는 와이파이 탐지기']);
 await page('how/', how(model)); og.push(['how', '재는 법과 한계', '브라우저로 잰 값은 간이값입니다']);
-await page('found/', found(model)); og.push(['found', 'AI의 공유기 추천에 잘 나오지 않는 말', '답을 한 편씩 세었습니다']);
+await page('found/', found(model)); og.push(['found', model?.facts?.total ? `재 보라는 말은 ${model.facts.total}편 가운데 ${model.facts.counts.measure}편` : 'AI 답에서 찾은 것', 'AI의 공유기 추천을 한 편씩 세었습니다']);
 await page('404.html', notFound(model));
 if (model) {
   for (const key of Object.keys(model.categories)) {

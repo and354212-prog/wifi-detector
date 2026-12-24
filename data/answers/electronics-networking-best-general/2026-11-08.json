@@ -1,0 +1,643 @@
+{
+ "question": {
+  "slug": "electronics-networking-best-general",
+  "text": "와이파이 증폭기 추천해 줘",
+  "status": "active",
+  "intent": "best"
+ },
+ "week_start": "2026-11-08",
+ "methodology_version": "4.2",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "weight": 0.18,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "name": "Gemini 3.6 Flash",
+   "weight": 0.15,
+   "web_search": true
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "weight": 0.24,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "name": "Microsoft Copilot",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "name": "Google AI Mode",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "weight": 0.09,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "weight": 0.07,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "weight": 0.21,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "한국에서 많이 쓰는 제품 중심으로 정리했습니다. 가격은 시기와 판매처에 따라 달라지니 구매 전에 확인하세요.\n\n**가성비 (저가형)**\n- **TP-Link RE315**: 미국 기준 약 20달러이고, Wi-Fi 5 규격에 최대 1,200Mbps를 지원합니다. Best for budgets TP-Link RE315 - $19.97 - Standard: Wi-Fi 5 - Max throughput: 1,200Mbps\n- **TP-Link RE450**: 국내 다나와에 판매 중인 모델입니다. 티피링크 TL-RE450 와이파이 무선확장기 신호 증폭기 48,400원로 표시되어 있었습니다(검색 시점 기준).\n\n**중급 (듀얼밴드)**\n- **TP-Link RE200**: 듀얼밴드 AC750 확장기입니다. 최대 750Mbps 지원 가능, 최고 속도 와이파이 유지, LED 신호 표시 같은 특징이 소개되어 있습니다. 다만 해당 글은 약 6개월 전 자료입니다.\n- **ipTIME Extender-A8**: 국내 A/S를 중시하면 고려할 만합니다. 최대 1,733Mbps 지원, 어댑터 일치형, 스마트폰 앱으로 조종 가능이라고 소개되어 있습니다.\n\n**고성능**\n- **TP-Link RE715X**: Wi-Fi 6 규격에 최대 3,000Mbps를 지원하며, excellent 3,000Mbps speed and affordable $89.97 price라는 평가를 받고 있습니다(미국 기준 약 90달러).\n- **NETGEAR Nighthawk EAX80**: 속도 위주라면 고려할 수 있습니다. 미국 기준 약 198달러이며 최대 6,000Mbps를 표기하고 있습니다.\n\n**참고 사항**\n- 집이 넓거나 층이 여러 개라면 증폭기 한 대보다 메시(Mesh) 시스템이 나을 수 있습니다. 예를 들어 TechPick은 국내 A/S 중시면 ipTIME, 성능·앱 편의성 중시면 TP-Link·ASUS 선택이라고 정리했습니다. 이 자료는 공유기 중심이지만 브랜드 선택의 참고가 됩니다.\n- 설치 위치가 성능을 크게 좌우합니다. 공유기와 너무 멀거나 벽이 많은 곳에 두면 효과가 떨어지니, 신호가 약하지만 아직 쓸 만한 곳(공유기와 사용 공간의 중간 지점)에 설치하세요.\n\n원하시면 집 평수, 공유기 모델, 예산을 알려주세요. 그에 맞게 더 좁혀서 추천해 드리겠습니다.",
+   "entities": [
+    {
+     "id": "865dc969-d48d-4129-b0a8-4605e64e3627",
+     "slug": "tp-link-re315",
+     "name": "TP-Link RE315",
+     "rank": 1
+    },
+    {
+     "id": "310cdd0c-1469-44e2-b750-24ef53131685",
+     "slug": "tp-link-re450",
+     "name": "TP-Link RE450",
+     "rank": 2
+    },
+    {
+     "id": "b73e3876-4a58-4e5d-b8c9-f9b9be5d370c",
+     "slug": "티피링크-re200",
+     "name": "티피링크 RE200",
+     "rank": 3
+    },
+    {
+     "id": "abd1202b-d6a6-4ff4-af22-f6df92c8e48c",
+     "slug": "iptime-extender-a8",
+     "name": "ipTIME Extender-A8",
+     "rank": 4
+    },
+    {
+     "id": "e207e052-edd4-4707-990a-2b2c57727ac3",
+     "slug": "tp-link-re715x",
+     "name": "TP-Link RE715X",
+     "rank": 5
+    },
+    {
+     "id": "3b26989f-685b-4351-8e84-c90551e73665",
+     "slug": "netgear-nighthawk-eax80",
+     "name": "Netgear Nighthawk EAX80",
+     "rank": 6
+    },
+    {
+     "id": "37552667-c667-42de-adc3-f6d2527c56c5",
+     "slug": "iptime",
+     "name": "ipTIME",
+     "rank": 9
+    },
+    {
+     "id": "cf2e1379-63ea-4170-8c9e-3c1e42b0b826",
+     "slug": "tp-link-networking-equipment-company",
+     "name": "TP-Link",
+     "rank": 10
+    },
+    {
+     "id": "02fbca02-a586-47a7-a52b-d9ab6e40a151",
+     "slug": "asus",
+     "name": "ASUS",
+     "rank": 11
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.highspeedinternet.com/resources/best-wi-fi-extenders",
+     "domain": "highspeedinternet.com",
+     "title": "The Best Wi-Fi Extenders of 2026"
+    },
+    {
+     "url": "https://search.danawa.com/dsearch.php?query=%EB%AC%B4%EC%84%A0%EB%9E%9C+%EC%A6%9D%ED%8F%AD%EA%B8%B0",
+     "domain": "search.danawa.com",
+     "title": "무선랜 증폭기 통합검색 : 다나와 통합검색"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4_%EC%A6%9D%ED%8F%AD%EA%B8%B0,_%EC%9B%90%EB%A6%AC_%EB%AA%A8%EB%A5%B4%EB%A9%B4_%EC%95%84%EB%AC%B4%EB%9F%B0_%ED%9A%A8%EA%B3%BC_%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4.-41369",
+     "domain": "ajd.co.kr",
+     "title": "무선 와이파이 증폭기 뭐가 좋을까? 추천 제품부터 유리한 방법까지!"
+    },
+    {
+     "url": "https://techpick.org/wifi-router-recommendation-2026/",
+     "domain": "techpick.org",
+     "title": "2026 가정용 와이파이 공유기 추천 TOP7 가격대별 정리 - TechPick"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "status": "ok",
+   "response_text": "와이파이 증폭기(무선 확장기)는 기존 공유기의 신호가 미치지 못하는 **음영 지역(데드존)을 해결**할 때 효과적입니다. 사용 환경과 예산에 맞춰 추천하는 대표적인 모델들과 구매 시 참고할 팁을 정리해 드립니다.\n\n---\n\n### 1. 고성능 / 와이파이 6 (AX3000급) 추천\n> **추천 대상:** 기가비트 인터넷 사용자, 4K 스트리밍·온라인 게임·다중 기기 접속이 많은 집\n\n*   **TP-Link RE705X (또는 RE715X)**\n    *   **특징:** 최신 Wi-Fi 6(AX3000) 지원, 뛰어난 커버리지와 높은 속도 보장.\n    *   **장점:** 기가비트 랜포트 포함, 티피링크 OneMesh 기능 지원으로 접속 끊김 없는 로밍 가능.\n*   **ipTIME Extender-AX3000**\n    *   **특징:** 국내 환경에 가장 최적화된 ipTIME의 고성능 Wi-Fi 6 증폭기.\n    *   **장점:** 아이피타임 공유기와 조합 시 EasyMesh(이지메시) 구축이 매우 편함. 한글 설정 웹/앱 지원이 직관적.\n\n---\n\n### 2. 가성비 / 일반 가정용 (AX1500 ~ AC1200급) 추천\n> **추천 대상:** 100M~500M 인터넷 사용자, 방 하나 정도의 음영 지역을 해결하고 싶은 경우\n\n*   **TP-Link RE505X (AX1500)**\n    *   **특징:** 가격 부담을 줄인 Wi-Fi 6 증폭기.\n    *   **장점:** 5GHz 대역 신호가 안정적이며, 가성비 있게 Wi-Fi 6 속도를 체감할 수 있음.\n*   **ipTIME Extender-GIGA2 (AC1200)**\n    *   **특징:** 듀얼 밴드(5GHz/2.4GHz) 지원으로 기가비트 속도를 지원하는 일체형 확장기.\n    *   **장점:** 콘센트에 바로 꽂는 컴팩트한 디자인과 쉬운 WPS 버튼 설정.\n\n---\n\n### 3. 알뜰형 / 기본 웹서핑용 (N300 ~ AC750급) 추천\n> **추천 대상:** 간단한 카카오톡·웹서핑·스마트홈(IoT) 기기 연결용, 서브 방 보강용\n\n*   **ipTIME Extender-N300 / A6T**\n    *   **특징:** 1~2만 원대의 저렴한 가격대.\n    *   **장점:** 부담 없는 가격으로 와이파이 수신 칸수만 올려주기에 적합.\n*   **TP-Link TL-WA850RE / RE305**\n    *   **특징:** 스테디셀러 초가성비 증폭기.\n    *   **장점:** 신호 상태를 알려주는 LED 표시등이 있어 최적의 콘센트 위치를 찾기 쉬움.\n\n---\n\n### 💡 와이파이 증폭기 구매·설치 팁\n\n1. **설치 위치가 성능의 80%를 결정합니다**\n   * 증폭기는 신호가 **아예 잡히지 않는 방 안**이 아니라, **공유기와 음영 지역의 중간 지점(신호 세기가 2~3칸 정도 되는 곳)**에 설치해야 효과가 좋습니다.\n2. **메시 와이파이(Mesh) 지원 여부 확인**\n   * 사용 중인 메인 공유기가 ipTIME이나 TP-Link 제품이라면, 동일 브랜드의 **EasyMesh / OneMesh 지원 증폭기**를 사용하는 것이 좋습니다. 방을 이동할 때 와이파이가 끊겼다 다시 연결되는 현상 없이 매끄럽게 전환됩니다.\n3. **인터넷 속도 확인**\n   * 집에 들어오는 인터넷이 **500Mbps 이상(기가 인터넷)**이라면, 최소 **AX1500 이상(Wi-Fi 6)** 급의 증폭기를 선택해야 속도 저하 병목 현상을 줄일 수 있습니다.",
+   "entities": [
+    {
+     "id": "ab636ff5-78e9-474a-a945-17acbcb02b2d",
+     "slug": "tp-link-re705x",
+     "name": "TP-Link RE705X",
+     "rank": 1
+    },
+    {
+     "id": "e207e052-edd4-4707-990a-2b2c57727ac3",
+     "slug": "tp-link-re715x",
+     "name": "TP-Link RE715X",
+     "rank": 2
+    },
+    {
+     "id": "0f793263-9159-4213-87cf-ac40b981b0c3",
+     "slug": "iptime-extender-ax3000",
+     "name": "ipTIME Extender-AX3000",
+     "rank": 3
+    },
+    {
+     "id": "e912eb71-d925-4f44-98ae-4bce0c973664",
+     "slug": "티피링크-re505x",
+     "name": "티피링크 RE505X",
+     "rank": 4
+    },
+    {
+     "id": "d6510dd1-05e2-457e-8bde-08c0c0294de5",
+     "slug": "iptime-extender-giga2",
+     "name": "ipTIME Extender-GIGA2",
+     "rank": 5
+    },
+    {
+     "id": "f1bb3fee-b834-4be7-8e1e-33d60abf4bca",
+     "slug": "iptime-extender-n300",
+     "name": "ipTIME Extender N300",
+     "rank": 6
+    },
+    {
+     "id": "9721c42c-6776-4b7f-9ae9-00d129ad77cb",
+     "slug": "아이피타임-extender-a6t",
+     "name": "아이피타임 EXTENDER-A6T",
+     "rank": 7
+    },
+    {
+     "id": "320089a6-d4e2-4593-9071-9b9ac8671a50",
+     "slug": "티피링크-tl-wa850re",
+     "name": "티피링크 TL-WA850RE",
+     "rank": 8
+    },
+    {
+     "id": "9179231c-5e24-4915-9b5e-bd5740b0f6e7",
+     "slug": "티피링크-re305",
+     "name": "티피링크 RE305",
+     "rank": 9
+    },
+    {
+     "id": "cf2e1379-63ea-4170-8c9e-3c1e42b0b826",
+     "slug": "tp-link-networking-equipment-company",
+     "name": "TP-Link",
+     "rank": 10
+    },
+    {
+     "id": "37552667-c667-42de-adc3-f6d2527c56c5",
+     "slug": "iptime",
+     "name": "ipTIME",
+     "rank": 11
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://mybestsim.com/ko/wifi-jeungpokgi-chucheon-2026/",
+     "domain": "mybestsim.com",
+     "title": "mybestsim.com"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=EIVZ8C3uEg0",
+     "domain": "youtube.com",
+     "title": "youtube.com"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RKF7CkTFTL8",
+     "domain": "youtube.com",
+     "title": "youtube.com"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=eE9jfi1ZMdg",
+     "domain": "youtube.com",
+     "title": "youtube.com"
+    },
+    {
+     "url": "https://notes8367.tistory.com/entry/%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%ED%99%95%EC%9E%A5%EA%B8%B0-%EC%B6%94%EC%B2%9C-TP-Link-TL-WA850RE-vs-ipTIME-Extender-N300-%EB%B9%84%EA%B5%90%EB%B6%84%EC%84%9D-%EC%A7%91%EC%95%88-%EA%B5%AC%EC%84%9D%EA%B5%AC%EC%84%9D-%EB%B9%B5%EB%B9%B5%ED%95%9C-%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EC%A6%90%EA%B8%B0%EA%B8%B0",
+     "domain": "notes8367.tistory.com",
+     "title": "tistory.com"
+    },
+    {
+     "url": "https://www.reddit.com/r/wifi/comments/1tj11kp/good_wifi_extenders/?tl=ko",
+     "domain": "reddit.com",
+     "title": "reddit.com"
+    }
+   ]
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "**대부분의 집이라면 TP-Link RE705X**를 추천해요. Wi‑Fi 6와 기가비트 랜 포트를 지원하고, 현재 공식 판매처에서 약 **7만 7천 원대**로 확인됩니다. 다만 메시 기능은 공유기도 호환되는 EasyMesh 제품이어야 쓸 수 있어요. ([tp-link.com](https://www.tp-link.com/kr/home-networking/range-extender/re705x/?utm_source=openai))\n\n- **공유기가 Wi‑Fi 7이거나 오래 쓸 제품을 원하면:** TP-Link **RE235BE** — Wi‑Fi 7, 2.5Gbps 랜 포트 지원. 판매처 기준 약 **9만 9천 원**입니다. ([tp-link.com](https://www.tp-link.com/kr/home-networking/range-extender/re235be/?utm_source=openai))\n- **설치 팁:** 신호가 안 잡히는 방 안쪽보다, 공유기와 그 방의 **중간쯤**에 꽂아야 효과가 좋아요.\n- **집이 넓거나 여러 방에서 끊긴다면:** 증폭기 하나보다 메시 와이파이나 유선 AP가 더 나을 수 있습니다.\n\n공유기 모델명과 집 크기(예: 20평 아파트, 복층)를 알려주시면 호환성까지 보고 하나로 골라드릴게요.",
+   "entities": [
+    {
+     "id": "ab636ff5-78e9-474a-a945-17acbcb02b2d",
+     "slug": "tp-link-re705x",
+     "name": "TP-Link RE705X",
+     "rank": 1
+    },
+    {
+     "id": "97d73053-a0ee-4691-8ff9-714f4b674477",
+     "slug": "티피링크-re235be",
+     "name": "티피링크 RE235BE",
+     "rank": 2
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.tp-link.com/kr/home-networking/range-extender/re705x/",
+     "domain": "tp-link.com",
+     "title": "RE705X | AX3000 메시 Wi-Fi 6 와이파이 증폭기 | TP-Link 대한민국"
+    },
+    {
+     "url": "https://www.tp-link.com/kr/home-networking/range-extender/re235be/",
+     "domain": "tp-link.com",
+     "title": "RE235BE | BE3600 듀얼 밴드 Wi-Fi 7 와이파이 증폭기 | TP-Link 대한민국"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "status": "ok",
+   "response_text": "## ✅ 와이파이 증폭기란? (기능·사용 목적)\n\n와이파이 증폭기는 기존 공유기 신호를 확장해 데드존을 제거하는 장치입니다 +1 . 공유기를 추가 설치하는 것과 달리 하나의 SSID로 이어져 혼동 없이 사용할 수 있다는 점이 장점입니다 +1 .\n\n## ✅ 구매 전 필수 체크리스트\n\n웹 결과에서 공통으로 강조한 핵심 기준입니다.\n\n- 호환 여부: 공유기와 증폭기가 무선 연결 가능한지 확인해야 합니다 2 . 무선 연결이 안 되면 유선 연결이 필요해 번거롭습니다.\n\n- 최대 지원 속도: 증폭기가 지원하는 속도 이상으로는 절대 나오지 않습니다 2 . 예: 100Mbps 지원 제품 → 최대 100Mbps만 사용 가능.\n\n- 주파수(2.4GHz / 5GHz) 호환성\n\n  - 2.4GHz: 속도는 느리지만 멀리까지 도달, 장애물 통과 우수 2 .\n\n  - 5GHz: 속도 빠르지만 벽·거리 약함 2 . 공유기와 증폭기의 주파수가 다르면 연결 문제가 생길 수 있습니다 2 .\n\n## ✅ 추천 와이파이 증폭기 (웹 결과 기반)\n\n웹 결과에서 가장 많이 언급된 3가지 모델입니다.\n\n## 1) ipTIME Extender-A6\n\n- 무선랜 통신 거리 극대화 1\n\n- 여러 기기 동시 사용 가능 1\n\n- 콘센트에 꽂으면 바로 사용 가능 1\n\n## 2) TP-Link 듀얼밴드 RE200\n\n- 최대 750Mbps 지원 1\n\n- LED 신호 표시로 최적 위치 확인 가능 1\n\n- 무선 랜카드로도 사용 가능 1\n\n- 미국에서도 구매가 매우 쉬운 브랜드\n\n## 3) ipTIME Extender-A8\n\n- 5GHz 최대 1,733Mbps / 2.4GHz 최대 800Mbps 지원 1\n\n- 통신 거리 극대화 1\n\n- 스마트폰 앱으로 조작 가능 1\n\n## ✅ 미국(Walled Lake, Michigan)에서의 현실적 추천\n\nipTIME은 한국 브랜드라 미국에서 구매가 어렵습니다. 따라서 TP-Link RE200이 가장 실용적이며, 가격도 저렴하고 성능도 안정적입니다.\n\n## ✅ 어떤 제품을 선택해야 할까?\n\n- 집이 넓고 벽이 많다 → 2.4GHz 강한 Extender-A6\n\n- 속도가 중요하다(스트리밍·게임) → 5GHz 강한 Extender-A8\n\n- 미국에서 쉽게 구매하고 싶다 → TP-Link RE200\n\n원하시면 사용 환경(집 구조, 거리, 속도 요구)에 맞춰 더 정확한 추천도 해드릴게요.",
+   "entities": [
+    {
+     "id": "85bd9c7e-02a5-4a56-a12a-40a50f18c7b1",
+     "slug": "iptime-extender-a6",
+     "name": "ipTIME Extender-A6",
+     "rank": 1
+    },
+    {
+     "id": "b73e3876-4a58-4e5d-b8c9-f9b9be5d370c",
+     "slug": "티피링크-re200",
+     "name": "티피링크 RE200",
+     "rank": 2
+    },
+    {
+     "id": "abd1202b-d6a6-4ff4-af22-f6df92c8e48c",
+     "slug": "iptime-extender-a8",
+     "name": "ipTIME Extender-A8",
+     "rank": 3
+    },
+    {
+     "id": "37552667-c667-42de-adc3-f6d2527c56c5",
+     "slug": "iptime",
+     "name": "ipTIME",
+     "rank": 4
+    },
+    {
+     "id": "cf2e1379-63ea-4170-8c9e-3c1e42b0b826",
+     "slug": "tp-link-networking-equipment-company",
+     "name": "TP-Link",
+     "rank": 5
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://gumiland.net/%ec%99%80%ec%9d%b4%ed%8c%8c%ec%9d%b4-%ec%a6%9d%ed%8f%ad%ea%b8%b0-%ec%b6%94%ec%b2%9c-%eb%b2%a0%ec%8a%a4%ed%8a%b8-2025/#:~:text=%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4%20%EC%A6%9D%ED%8F%AD%EA%B8%B0%EB%8A%94%20%EB%B9%84%EA%B5%90%EC%A0%81%20%EC%A0%80%EB%A0%B4%ED%95%9C%20%EA%B0%80%EA%B2%A9%EC%97%90%20%EA%B5%AC%EB%A7%A4%ED%95%A0%20%EC%88%98%20%EC%9E%88%EB%8A%94%EB%8D%B0%2C,%EC%89%BD%EA%B2%8C%20%EA%B5%AC%ED%95%A0%20%EC%88%98%20%EC%9E%88%EA%B3%A0%2C%20%EA%B0%80%EC%84%B1%EB%B9%84%EB%B6%80%ED%84%B0%20%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%EA%B9%8C%EC%A7%80%20%EB%8B%A4%EC%96%91%ED%95%98%EA%B2%8C%20%EC%A4%80%EB%B9%84%ED%96%88%EC%96%B4%EC%9A%94.",
+     "domain": "gumiland.net",
+     "title": "와이파이 증폭기 추천 베스트 2025"
+    },
+    {
+     "url": "https://salereview.tistory.com/entry/%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EC%A6%9D%ED%8F%AD%EA%B8%B0-%EC%B6%94%EC%B2%9C-TOP-10-2026-WiFi7%C2%B7%EB%93%80%EC%96%BC%EB%B0%B4%EB%93%9C%C2%B7ipTIME%C2%B7%ED%8B%B0%ED%94%BC%EB%A7%81%ED%81%AC-%EC%9D%B8%EA%B8%B0%EC%88%9C%EC%9C%84-%EC%99%84%EB%B2%BD%EC%A0%95%EB%A6%AC",
+     "domain": "salereview.tistory.com",
+     "title": "와이파이 증폭기 추천 TOP 10 | 2026 WiFi7·듀얼밴드·ipTIME·티피링크 인기순위 완벽정리"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4_%EC%A6%9D%ED%8F%AD%EA%B8%B0_%EC%97%86%EC%9C%BC%EB%A9%B4_700%EB%A7%8C%EC%9B%90%EC%A7%9C%EB%A6%AC_%EC%BB%B4%ED%93%A8%ED%84%B0%EB%8F%84_%EB%AC%B4%EC%9A%A9%EC%A7%80%EB%AC%BC!-33645",
+     "domain": "ajd.co.kr",
+     "title": "와이파이 증폭기 추천, 신호 세기 2배 올리는 법 (설치 위치 필수 체크)"
+    },
+    {
+     "url": "https://cleverreview.co.kr/%EB%AC%B4%EC%84%A0%ED%99%95%EC%9E%A5%EA%B8%B0-%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EC%A6%9D%ED%8F%AD%EA%B8%B0-%EC%B6%94%EC%B2%9C/",
+     "domain": "cleverreview.co.kr",
+     "title": "무선확장기, 와이파이 증폭기 추천 TOP 5 : 2층 집도 Wi-Fi 걱정 끝 (2025 Ver.)"
+    },
+    {
+     "url": "https://lifeinfobox.com/%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EC%A6%9D%ED%8F%AD%EA%B8%B0-%EC%B6%94%EC%B2%9C-%EC%84%B1%EB%8A%A5%EA%B3%BC-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95%EA%B9%8C%EC%A7%80-%EC%99%84%EB%B2%BD-%EA%B0%80/",
+     "domain": "lifeinfobox.com",
+     "title": "와이파이 증폭기 추천! 성능과 설치 방법까지 완벽 가이드"
+    },
+    {
+     "url": "https://lefttable.com/best-wifi-extender-for-home/",
+     "domain": "lefttable.com",
+     "title": "TOP7 와이파이 증폭기 추천 원룸·아파트 데드존 해결용 비교 (2026)"
+    },
+    {
+     "url": "https://blog.naver.com/j1ewalk/223933698038",
+     "domain": "blog.naver.com",
+     "title": "와이파이 증폭기 추천, 구매 가이드 및 BEST 5 비교 : 네이버 블로그"
+    },
+    {
+     "url": "https://printer.jsheblog.com/%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4%EC%A6%9D%ED%8F%AD%EA%B8%B0-%EC%B6%94%EC%B2%9C-2026-%EA%B0%80%EC%84%B1%EB%B9%84%C2%B7%EC%9A%A9%EB%8F%84%EB%B3%84-%EB%AA%A8%EB%8D%B8-%EB%B9%84%EA%B5%90/",
+     "domain": "printer.jsheblog.com",
+     "title": "와이파이증폭기 추천 2026: 가성비·용도별 모델 비교 - 프린터 블로그"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "status": "ok",
+   "response_text": "와이파이 증폭기\\(확장기\\)는 사용하시는 인터넷 속도, 공유기 브랜드, 예산에 따라 선택하는 것이 좋습니다. [0] [1]\n\n인기 있는 대표 추천 제품들을 용도별로 정리해 드립니다.\n\n### 1. 가장 균형 잡힌 고성능 모델 \\(Wi\\-Fi 6 지원\\)\n\n- 티피링크\\(TP\\-Link\\) RE705X [0]\n  - 속도/규격: Wi\\-Fi 6 \\(AX3000급\\), 기가비트 이더넷 포트 지원\n  - 특징: 160MHz 채널과 EasyMesh 기능을 지원해 음영 지역 없이 빠른 속도를 넓게 커버합니다. 메인 공유기가 기가 인터넷\\(500M\\~1G\\)일 때 성능을 가장 잘 뽑아주는 모델입니다. [0]\n- 아이피타임\\(ipTIME\\) Extender\\-AX3000 [0] [1] [2]\n  - 속도/규격: Wi\\-Fi 6 \\(AX3000급\\), 기가비트 랜 포트\n  - 특징: 국내산 공유기\\(ipTIME\\)를 쓰고 계신다면 추천합니다. 설정 화면이 한국어에 최적화되어 있고, ipTIME 공유기와 이지메시\\(EasyMesh\\)로 묶어 쓰기 매우 편리합니다. [0] [1] [2]\n\n### 2. 가성비 & 방 하나 실속형 모델\n\n- 티피링크\\(TP\\-Link\\) RE505X [0]\n  - 속도/규격: Wi\\-Fi 6 \\(AX1500급\\), 기가비트 이더넷 포트\n  - 특징: RE705X보다 스펙은 살짝 낮지만 가격이 더 저렴합니다. 안방, 서재 등 특정 공간 한곳의 신호가 약할 때 가성비 좋게 보완하기 좋습니다. [0]\n- 티피링크\\(TP\\-Link\\) RE305 [1] [2]\n  - 속도/규격: Wi\\-Fi 5 \\(AC1200급\\)\n  - 특징: 웹서핑이나 유튜브 시청 등 라이트한 용도이면서, 저렴한 가격\\(2\\~3만 원대\\)에 콘센트형으로 깔끔하게 설치하고 싶을 때 적합합니다. [1] [2]\n\n### 3. 초저예산 가성비 모델\n\n- 넥스트유\\(NEXT\\) NEXT\\-1204AC\\-AP [2]\n  - 속도/규격: Wi\\-Fi 5 \\(AC1200급\\), 듀얼밴드 지원\n  - 특징: 2만 원대 전후의 초저가 제품입니다. 원룸이나 방 한두 칸 정도에서 간단히 스마트폰 와이파이 영역을 넓히고 싶을 때 부담 없이 쓰기 좋습니다. \\(유선 LAN 포트가 100Mbps 제한인 경우가 많으니 기가 인터넷 유선 연결용으로는 비추천합니다.\\) [2]\n\n### 💡 구매 전 체크리스트\n\n- 메인 공유기 확인하기: 집에 들어오는 인터넷이 '기가 인터넷\\(500M 이상\\)'인데 증폭기를 구형\\(Wi\\-Fi 5 이하, 100Mbps 제한\\)으로 사면 속도가 반토막 납니다. 기가 인터넷이라면 Wi\\-Fi 6 이상 및 기가비트 포트 지원 모델\\(TP\\-Link RE705X 또는 ipTIME Extender\\-AX3000\\)을 고르세요. [0]\n- 브랜드 깔맞춤: 기존에 쓰는 공유기가 ipTIME이라면 ipTIME 확장기를 쓰는 것이 이지메시 연동 등에서 훨씬 스트레스가 적습니다. [0] [1]\n\n\n### References\n\n[0] [와이파이 증폭기 추천 2026｜집 구조별 선택 가이드 \\- MyBestSim](https://www.google.com/goto?url=CAESdAHEIkXXgNkFvDkqPPT5Vmz73CbNVH0do9aaBTcrRTDGJTegoylMZWnuteJERBBqGjH7wi2ANqO0srDVskbeqW99JYsj2aLRhWWx8H34LSrOkLLxKw2yAXFNap4s-hDfbSjwLfWX2-x3Wmxt4G78vxvmZGqv) — 추천 제품별 특징. TP\\-Link RE705X: 가장 균형 잡힌 선택. RE705X는 Wi‑Fi 6 AX3000급과 기가비트 이더넷 포트를 원하는 사용자에게 잘 맞습니다. 160MHz 채널과 메시 확장 기능을 활용할 · 추천 제품별 특징. TP\\-Link RE705X: 가장 균형 잡힌 선택. ...\n\n[1] [인터넷 느릴 때 해결 방법\\! 와이파이 신호 증폭기 추천 TOP 3 \\- 시도하다](https://www.google.com/goto?url=CAESrgIBxCJF10gmTRLmyLKuogfPhBzIoLEgVJZYAZ78gMVlBgzBx71TiBELvf_qd8AOdfyMaN_Tj1Jnm2q32MqFQ5OEB5TX3aqwiJ-j324NPgc859bdJdd7ikDgRuLC819srNuG7leRofsNkq4MvI0Aiz1fZ3o4H99GpdLJXfB5xrbKjCq_9TWGOn3UKwUVTvXNbjp9R0xXHYoGNLVsM4QB4JB7CR-tsVjZlAjmOHTzYsXkzHGe_giZ9TYY_33BiTzhrnnC7Srg9LNzF-OArbrWZQwHTfr2z6YOaqU6Lx-Lb5NoTnf3ovULWdRnP5D1qv5Su3mxNyov1Gj8B28SzJeCuThmwVymyggUOsJ-tyJ6M9hNyBwUeDVo-6itWu0ciTnU8JQiC6QtkcJXdmAgtAZPxA) — 그럼 어떤 제품이 좋은가요? 1. 티피링크 RE305. 티피링크 RE305. 이건 제가 처음으로 사서 써본 제품이에요. 크기는 손바닥만 하고 하얀색이에요. 디자인이 엄청 예쁜 건 아니지만 콘센트에 꽂아 놓는 · 1. 티피링크 RE305. 티피링크 RE305. 이건 제가 처음으로 사서 써본 제...\n\n[2] [와이파이증폭기 추천 3종 비교, ipTIME부터 TP\\-Link까지 가격과 ...](https://www.google.com/goto?url=CAESiAEBxCJF11KtvGISHSECZItgjiHe9QeG4NTXiI5UvJ8l4ADTvKqORCvs_Ns2zdXquyUfd6QNwiny9-MVzRVYqinLLL3v2xMa7OzMHYKF8f082uaGxv7vyQzFDTsQ5OoHcT-RubhalAqWxNtMFRA4b1tZTz_9ZL2Z9Syo-maCqoKlloF-qgbiYa3t) — 무선 규격. Wi\\-Fi 5. Wi\\-Fi 6. Wi\\-Fi 4. 주파수. 2.4/5GHz. 2.4/5GHz. 2.4GHz. 최대 무선 링크 속도. AC1200급. AX3000급. 300Mbps. 안테나. 외장 4개. 외장 2개. 내장 2개 ; 주파수. 2.4/5GHz. 2.4/5GHz. 2.4G...",
+   "entities": [
+    {
+     "id": "ab636ff5-78e9-474a-a945-17acbcb02b2d",
+     "slug": "tp-link-re705x",
+     "name": "TP-Link RE705X",
+     "rank": 1
+    },
+    {
+     "id": "0f793263-9159-4213-87cf-ac40b981b0c3",
+     "slug": "iptime-extender-ax3000",
+     "name": "ipTIME Extender-AX3000",
+     "rank": 2
+    },
+    {
+     "id": "e912eb71-d925-4f44-98ae-4bce0c973664",
+     "slug": "티피링크-re505x",
+     "name": "티피링크 RE505X",
+     "rank": 3
+    },
+    {
+     "id": "9179231c-5e24-4915-9b5e-bd5740b0f6e7",
+     "slug": "티피링크-re305",
+     "name": "티피링크 RE305",
+     "rank": 4
+    },
+    {
+     "id": "802f7785-51f5-4eab-bcf5-cd54d0b1716c",
+     "slug": "넥스트유-next-1204ac-ap",
+     "name": "넥스트유 NEXT-1204AC-AP",
+     "rank": 5
+    },
+    {
+     "id": "cf2e1379-63ea-4170-8c9e-3c1e42b0b826",
+     "slug": "tp-link-networking-equipment-company",
+     "name": "TP-Link",
+     "rank": 6
+    },
+    {
+     "id": "37552667-c667-42de-adc3-f6d2527c56c5",
+     "slug": "iptime",
+     "name": "ipTIME",
+     "rank": 7
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://mybestsim.com/ko/wifi-jeungpokgi-chucheon-2026/",
+     "domain": "mybestsim.com",
+     "title": "와이파이 증폭기 추천 2026｜집 구조별 선택 가이드 - MyBestSim"
+    },
+    {
+     "url": "https://mpling-rec.tistory.com/entry/%EC%9D%B8%ED%84%B0%EB%84%B7-%EB%8A%90%EB%A6%B4-%EB%95%8C-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EC%8B%A0%ED%98%B8-%EC%A6%9D%ED%8F%AD%EA%B8%B0-%EC%B6%94%EC%B2%9C-TOP-3",
+     "domain": "mpling-rec.tistory.com",
+     "title": "인터넷 느릴 때 해결 방법! 와이파이 신호 증폭기 추천 TOP 3 - 시도하다"
+    },
+    {
+     "url": "https://m.blog.naver.com/PostView.naver?blogId=dduksaboo&logNo=224440407271",
+     "domain": "m.blog.naver.com",
+     "title": "와이파이증폭기 추천 3종 비교, ipTIME부터 TP-Link까지 가격과 ..."
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "status": "ok",
+   "response_text": "가장 추천하는 와이파이 증폭기(무선확장기)는 사용 환경과 공유기 사양에 따라 다음과 같이 고르는 것이 좋습니다.\n\n## 1. 가성비 & 방 한 칸 신호 보완: ipTIME Extender-AX1500T\n\n- 스펙: Wi-Fi 6 지원, AX1500급 듀얼밴드, 기가비트 유선 포트 탑재, 이지메쉬(Easy Mesh) 에이전트 지원.\n\n- 특징: 안방이나 작은방처럼 거실 공유기 신호가 약해지는 특정 공간을 경제적으로 보완하기에 가장 무난하고 인기 있는 모델입니다.\n\n## 2. 고성능 & 넓은 집 · 다중기기 사용: ipTIME Extender-AX3000Q\n\n- 스펙: Wi-Fi 6 지원, AX3000급 고속 무선 링크, 기가비트 랜 포트, 듀얼코어 프로세서.\n\n- 특징 : 스마트폰, 노트북, 스마트홈 기기 등 여러 기기를 동시에 쓰거나 고화질 스트리밍, 대용량 파일 다운로드를 자주 하는 집에 적합합니다.\n\n## 3. 글로벌 브랜드의 안정성: TP-Link RE705X\n\n- 스펙: Wi-Fi 6 AX3000급, 기가비트 이더넷 포트, 메시 확장 기능 지원.\n\n- 특징 : 티피링크 공유기를 쓰거나 해외 브랜드의 안정적인 설정 및 펌웨어를 선호할 때 좋은 선택지입니다.\n\n## 구매 전 체크 포인트\n\n- 메인 공유기 호환성: 이미 ipTIME 공유기를 쓰고 있다면 동일하게 ipTIME 익스텐더 를 골라야 이지메쉬(Easy Mesh) 기능을 연동해 끊김 없는 로밍을 쓰기 편합니다.\n\n- 설치 위치: 공유기 신호가 아예 안 잡히는 곳이 아니라, 신호가 반쯤 깎여서 들어오는 중간 지점(복도나 거실 모서리) 콘센트에 꽂아야 증폭 효율이 가장 좋습니다.\n\n더 정확한 추천을 위해 아래 내용을 알려주시면 맞춰서 골라드릴 수 있습니다:\n\n- 현재 사용 중인 공유기 모델명 (예: ipTIME AX3004, KT/SK/LGU+ 기본 공유기 등)\n\n- 집 평수나 와이파이가 잘 안 터지는 곳의 위치 (예: 30평대 아파트 안방 등)",
+   "entities": [
+    {
+     "id": "5f6357da-d518-42c0-ae8e-2e80b4517a0b",
+     "slug": "iptime-extender-ax1500t",
+     "name": "ipTIME Extender-AX1500T",
+     "rank": 1
+    },
+    {
+     "id": "549a3757-a1b9-4ee4-b1d0-596dfbf838ef",
+     "slug": "ax3000q",
+     "name": "AX3000Q",
+     "rank": 2
+    },
+    {
+     "id": "ab636ff5-78e9-474a-a945-17acbcb02b2d",
+     "slug": "tp-link-re705x",
+     "name": "TP-Link RE705X",
+     "rank": 3
+    },
+    {
+     "id": "37552667-c667-42de-adc3-f6d2527c56c5",
+     "slug": "iptime",
+     "name": "ipTIME",
+     "rank": 4
+    },
+    {
+     "id": "cf2e1379-63ea-4170-8c9e-3c1e42b0b826",
+     "slug": "tp-link-networking-equipment-company",
+     "name": "TP-Link",
+     "rank": 5
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://mybestsim.com/ko/wifi-jeungpokgi-chucheon-2026/",
+     "domain": "mybestsim.com",
+     "title": "와이파이 증폭기 추천 2026｜집 구조별 선택 가이드 - MyBestSim"
+    },
+    {
+     "url": "https://search.danawa.com/?query=iptime%20extender",
+     "domain": "search.danawa.com",
+     "title": "iptime extender : 다나와 통합검색"
+    },
+    {
+     "url": "https://m.blog.naver.com/PostView.naver?blogId=dduksaboo&logNo=224440407271",
+     "domain": "m.blog.naver.com",
+     "title": "와이파이증폭기 추천 3종 비교, ipTIME부터 TP-Link까지 가격과 차이점은? - 네이버 블로그"
+    },
+    {
+     "url": "https://m.blog.naver.com/dbsgns2011/224419852464",
+     "domain": "m.blog.naver.com",
+     "title": "와이파이 증폭기 추천 ipTIME Extender-AX1500T 직접 써보니 - 네이버 블로그"
+    },
+    {
+     "url": "https://iptime.com/products/901",
+     "domain": "iptime.com",
+     "title": "ipTIME Extender-N300T | AP/Extender(무선확장)"
+    },
+    {
+     "url": "https://m.blog.naver.com/PostView.naver?blogId=khses90&logNo=221185056848",
+     "domain": "m.blog.naver.com",
+     "title": "와이파이 증폭기 추천 iptime Extender-A1 사용기! - 네이버 블로그 - NAVER"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "status": "ok",
+   "response_text": "가성비는 **티피링크 RE305 29,900원**, 저렴한 싱글밴드는 **TL-WA850RE 14,900원**, 아이피타임 제품은 **A6T 29,340원**이 적합해요. 와이파이6 공유기라면 **Extender-AX3000Q 69,900원**, 최신 와이파이7 환경이라면 **Extender-BE3600Q 89,900원**을 추천합니다. [1, 2, 3, 4, 5]\n\n### 무선 표준별 추천 제품 비교\n\n| 제품 | 무선 표준 | 주파수 | 최고 무선 속도 | 주요 기능 | 사후 서비스 |\n|---|---|---|---:|---|---|\n| 아이피타임 BE3600Q | 와이파이 7 | 2.4GHz·5GHz | 2,880Mbps | 기가비트 유선 포트·WPA3·이지메시 | 2년 무상 |\n| 아이피타임 AX3000Q | 와이파이 6 | 2.4GHz·5GHz | 2,402Mbps | 오프디에프마·이지메시 | 2년 무상 |\n| 티피링크 RE305 | 와이파이 5 | 2.4GHz·5GHz | 1,200Mbps | 듀얼밴드·외부 안테나 | 3년 무상 |\n| 아이피타임 A6T | 와이파이 5 | 2.4GHz·5GHz | 867Mbps | 유선 포트·이지메시 | 2년 무상 |\n| 티피링크 TL-WA850RE | 와이파이 n | 2.4GHz | 300Mbps | 리피터 모드·간편 설정 | 3년 무상 |\n\n [1, 2, 3, 4, 5]\n\n현재 사용하는 공유기의 무선 표준과 맞춰야 성능 손실을 줄일 수 있어요. 특히 **와이파이 6 이상 공유기라면 AX3000Q나 BE3600Q**가 유리하지만, 기존 공유기와 호환되는 메시 기능을 갖췄는지 구매 전에 확인하는 편이 좋습니다. [4, 5]\n\n### 제품별 상세 특징과 선택 가이드\n\n#### 최신 와이파이 7 지원 고성능 모델\n- [아이피타임(ipTIME) Extender-BE3600Q 와이파이 증폭기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12812982492&tr=aitab)\n\n**기가비트 유선 포트와 512MB 메모리**를 갖춰 향후 네트워크 확장을 염두에 둘 때 살펴볼 만해요. 다만 실제 속도는 연결된 기기와 기존 공유기의 규격에도 영향을 받으므로, 와이파이 7을 지원하지 않는 환경에서는 기대 성능이 달라질 수 있습니다. [5]\n\n#### 와이파이 6 지원 가성비 모델\n- [아이피타임(ipTIME) Extender-AX3000Q 와이파이 증폭기 AX3000급](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10067553909&tr=aitab)\n\n오프디에프마와 이지메시를 지원하며 **256MB 메모리와 외부 안테나**를 탑재했습니다. 와이파이 6 공유기를 쓰는 공간에서 신호를 넓히려는 목적에 알맞지만, 기존 공유기가 와이파이 5 이하 규격이라면 증폭기만의 와이파이 6 효과는 제한될 수 있어요. [4]\n\n#### 듀얼밴드 중급형 추천\n- [티피링크 RE305 1200Mbps 듀얼밴드 무선 AP 이지메시 와이파이 증폭기 확장기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=670357347&tr=aitab)\n\n2.4GHz와 5GHz를 모두 지원하고 **이지메시와 외부 안테나**를 갖춘 제품입니다. 설치가 간단하다는 이용 후기도 있으며, 다양한 제조사의 메시망 구축 가능 여부는 제품 페이지에서 확인하는 편이 안전해요. [2, 6]\n\n#### 기본적인 와이파이 5 확장 모델\n- [[아이피타임 쇼핑몰] Extender-A6T 와이파이 증폭기 확장기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12205499372&tr=aitab)\n\n**유선 포트와 이지메시를 지원**해 단순 신호 확장뿐 아니라 유선 연결이 필요한 기기에 활용할 수도 있어요. 일부 이용자는 신호 수신 품질에 만족했지만, 설치 환경에 따라 실제 커버리지는 달라질 수 있습니다. [1, 7]\n\n#### 저가형 싱글밴드 모델\n- [티피링크 TL-WA850RE 300Mbps 무선 와이파이 증폭기 확장기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=346316674&tr=aitab)\n\n2.4GHz만 지원하고 **리피터 모드와 간편 설정**을 제공해 방 안의 작은 음영 지역을 보완하는 용도로 적합해요. 5GHz를 지원하지 않으므로 빠른 인터넷이나 고화질 영상 재생보다는 낮은 비용으로 기본적인 연결 범위를 넓히려는 경우에 더 잘 맞습니다. [3, 8]\n\n### 구매 전 확인 사항과 설치 팁\n\n- **기존 공유기의 무선 표준**을 먼저 확인하세요. 와이파이 6 이상의 증폭기는 와이파이 6 공유기와 결합했을 때 관련 기술을 제대로 활용할 수 있습니다. [4, 5]\n- **메시 호환성**은 꼭 살펴보는 편이 좋아요. 아이피타임 제품들은 이지메시를 지원한다고 표시돼 있지만, 서로 다른 제조사끼리 작동하는지는 공개된 자료만으로 확인하기 어렵습니다. [1, 4, 5]\n- **설치 위치는 공유기와 신호가 끊기는 지점보다 가까운 중간 지점**이 적절해요. 증폭기가 충분히 강한 신호를 받아야 확장 구간에서도 안정적인 연결을 기대할 수 있습니다. [1, 2, 4, 5]\n- **유선 연결이 필요하면 포트 유무**를 확인하세요. BE3600Q와 A6T는 기가비트 유선 포트를 제공하고, RE305와 TL-WA850RE는 유선 포트가 확인됩니다. [1, 2, 3, 5]\n- **5GHz가 필요하면 싱글밴드 제품은 피하는 편이 좋아요.** TL-WA850RE는 2.4GHz만 지원하므로, 5GHz 기반의 빠른 연결이 중요하다면 나머지 네 제품 중에서 고르는 것이 적합합니다. [1, 2, 3, 4, 5]\n\n현재 사용 중인 공유기의 무선 표준을 알려주시면 성능 손실을 최소화할 수 있는 최적의 제품을 다시 골라 드릴 수 있어요.\n혹시 지금 사용하고 계신 공유기가 와이파이 6(AX) 이상의 최신 규격을 지원하나요?\n\n[1] [[아이피타임 쇼핑몰] Extender-A6T 와이파이 증폭기 확장기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12205499372&tr=aitab)\n[2] [티피링크 RE305 1200Mbps 듀얼밴드 무선 AP 이지메시 와이파이 증폭기 확장기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=670357347&tr=aitab)\n[3] [티피링크 TL-WA850RE 300Mbps 무선 와이파이 증폭기 확장기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=346316674&tr=aitab)\n[4] [아이피타임(ipTIME) Extender-AX3000Q 와이파이 증폭기 AX3000급](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10067553909&tr=aitab)\n[5] [아이피타임(ipTIME) Extender-BE3600Q 와이파이 증폭기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12812982492&tr=aitab)\n[6] [티피링크 RE305 1200Mbps 듀얼밴드 무선 AP 이지메시 와이파이 증폭기 확장기](https://content.shopping.naver.com/reviews/5101398415)\n[7] [[아이피타임 쇼핑몰] Extender-A6T 와이파이 증폭기 확장기](https://content.shopping.naver.com/reviews/5101319450)\n[8] [티피링크 TL-WA850RE 300Mbps 무선 와이파이 증폭기 확장기](https://content.shopping.naver.com/reviews/5101475911)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "9179231c-5e24-4915-9b5e-bd5740b0f6e7",
+     "slug": "티피링크-re305",
+     "name": "티피링크 RE305",
+     "rank": 1
+    },
+    {
+     "id": "320089a6-d4e2-4593-9071-9b9ac8671a50",
+     "slug": "티피링크-tl-wa850re",
+     "name": "티피링크 TL-WA850RE",
+     "rank": 2
+    },
+    {
+     "id": "9721c42c-6776-4b7f-9ae9-00d129ad77cb",
+     "slug": "아이피타임-extender-a6t",
+     "name": "아이피타임 EXTENDER-A6T",
+     "rank": 3
+    },
+    {
+     "id": "549a3757-a1b9-4ee4-b1d0-596dfbf838ef",
+     "slug": "ax3000q",
+     "name": "AX3000Q",
+     "rank": 4
+    },
+    {
+     "id": "3ca6ef8a-119f-4dcb-8042-d58a80e41859",
+     "slug": "아이피타임-extender-be3600q",
+     "name": "아이피타임 Extender-BE3600Q",
+     "rank": 5
+    },
+    {
+     "id": "37552667-c667-42de-adc3-f6d2527c56c5",
+     "slug": "iptime",
+     "name": "ipTIME",
+     "rank": 6
+    },
+    {
+     "id": "cf2e1379-63ea-4170-8c9e-3c1e42b0b826",
+     "slug": "tp-link-networking-equipment-company",
+     "name": "TP-Link",
+     "rank": 7
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12205499372&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "[아이피타임 쇼핑몰] Extender-A6T 와이파이 증폭기 확장기"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=670357347&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "티피링크 RE305 1200Mbps 듀얼밴드 무선 AP 이지메시 와이파이 증폭기 확장기"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=346316674&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "티피링크 TL-WA850RE 300Mbps 무선 와이파이 증폭기 확장기"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10067553909&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "아이피타임(ipTIME) Extender-AX3000Q 와이파이 증폭기 AX3000급"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12812982492&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "아이피타임(ipTIME) Extender-BE3600Q 와이파이 증폭기"
+    },
+    {
+     "url": "https://content.shopping.naver.com/reviews/5101398415",
+     "domain": "content.shopping.naver.com",
+     "title": "티피링크 RE305 1200Mbps 듀얼밴드 무선 AP 이지메시 와이파이 증폭기 확장기"
+    },
+    {
+     "url": "https://content.shopping.naver.com/reviews/5101319450",
+     "domain": "content.shopping.naver.com",
+     "title": "[아이피타임 쇼핑몰] Extender-A6T 와이파이 증폭기 확장기"
+    },
+    {
+     "url": "https://content.shopping.naver.com/reviews/5101475911",
+     "domain": "content.shopping.naver.com",
+     "title": "티피링크 TL-WA850RE 300Mbps 무선 와이파이 증폭기 확장기"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "status": "ok",
+   "response_text": "와이파이 증폭기는 기존 신호를 받아 더 멀리 보내주는 장치로, 공유기를 교체하지 않고도 와이파이 음영 지역을 해소하고 신호를 확장하는 데 유용합니다.\n\n### 와이파이 증폭기 선택 시 고려 사항\n*   증폭기 선택 시, 사용하려는 와이파이가 5GHz 대역을 지원한다면 듀얼밴드 지원 여부를 반드시 확인해야 합니다.[1]\n*   증폭기는 기존 신호를 재전송하는 장비이므로, 신호가 이미 약한 상태라면 속도나 품질 개선에 한계가 있을 수 있습니다.[4]\n*   최적의 성능을 위해서는 증폭기를 공유기와 사용하려는 기기의 중간 지점에 설치하는 것이 가장 효과적입니다.[1] [9]\n\n### 추천 제품 및 특징 비교[3] [6]\n| 제품명 | 주요 특징 | 가격대 (참고) |\n| :--- | :--- | :--- |\n| 티피링크 TL-WA850RE | 300Mbps 속도, 설치 간편, 가성비 우수 | 14,900원 |\n| 티피링크 RE305 | 1200Mbps 듀얼밴드 지원, 컴팩트한 디자인 | 2만 원대 |\n| ipTIME 무선확장기 | 저렴한 가격과 효율성, 가성비 좋은 선택 | 18,440원 |\n| 티피링크 AX3000 | WiFi 6 지원, 빠른 속도와 안정성 제공 | 91,670원 |\n\n### 설치 및 활용 팁\n*   와이파이 증폭기는 공유기의 신호가 2 \\~ 3칸 정도 잡히는 음영 지역과 공유기 사이의 중간 지점에 설치하는 것이 이상적입니다.[9]\n*   대부분의 증폭기는 WPS(Wi-Fi Protected Setup) 버튼을 이용해 복잡한 설정 없이 간편하게 연결할 수 있습니다.[2] [9]\n*   넓은 공간이나 벽이 두꺼운 구조에서는 와이파이 증폭기보다 메시 와이파이가 더 적합할 수 있습니다.[4]",
+   "entities": [
+    {
+     "id": "320089a6-d4e2-4593-9071-9b9ac8671a50",
+     "slug": "티피링크-tl-wa850re",
+     "name": "티피링크 TL-WA850RE",
+     "rank": 1
+    },
+    {
+     "id": "9179231c-5e24-4915-9b5e-bd5740b0f6e7",
+     "slug": "티피링크-re305",
+     "name": "티피링크 RE305",
+     "rank": 2
+    },
+    {
+     "id": "05589284-3761-4814-b6d4-6df146d55d98",
+     "slug": "티피링크-ax3000",
+     "name": "티피링크 AX3000",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://saju4.picjjang.com/wpblog/1098259/",
+     "domain": "saju4.picjjang.com",
+     "title": "가성비 좋은 와이파이 증폭기 추천, 설치 방법과 구매 팁 · 사주팔자 오행 분석"
+    },
+    {
+     "url": "https://blog.naver.com/hfhh2hheq/224413177953",
+     "domain": "blog.naver.com",
+     "title": "우리집 와이파이 음영지역 완전 정복! 티피링크 TL-WA850RE 300Mbps 와이파이 확장기 덕분에 삶의 질 수직상승했어요!"
+    },
+    {
+     "url": "https://blog.naver.com/ycj04ea3u/224413540573",
+     "domain": "blog.naver.com",
+     "title": "집에서도 빠른 와이파이 증폭으로 스트레스 해소하기"
+    },
+    {
+     "url": "https://blog.naver.com/ssen_info/224377342705",
+     "domain": "blog.naver.com",
+     "title": "집와이파이 자꾸 끊긴다면? 메시 와이파이 vs WIFI 증폭기 비용 및 추천"
+    },
+    {
+     "url": "https://blog.naver.com/twzyyaj6/224408508845",
+     "domain": "blog.naver.com",
+     "title": "집 와이파이 확장으로 인터넷 걱정 끝내기"
+    },
+    {
+     "url": "https://rentre.kr/story/%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EC%A6%9D%ED%8F%AD%EA%B8%B0-%EC%B6%94%EC%B2%9C-%EC%84%A4%EC%B9%98%EC%9C%84%EC%B9%98-%EC%8B%A0%ED%98%B8%EC%84%B8%EA%B8%B0-%EA%B0%9C%EC%84%A0/wifi-extender-recommendation-placement-signal-boost",
+     "domain": "rentre.kr",
+     "title": "와이파이 증폭기 추천 사용법, 설치 위치 확인하고 신호 2배 올리기! | 렌트리 스토리"
+    }
+   ]
+  }
+ ]
+}

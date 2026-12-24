@@ -1,0 +1,1122 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-24T08:16:10.966Z"
+ },
+ "category": {
+  "key": "services-telecom-internet",
+  "name_ko": "인터넷 및 IPTV",
+  "name_en": "Home Internet & IPTV",
+  "name_ja": "光回線・ホームインターネット",
+  "level": 3,
+  "geo_mode": null
+ },
+ "week_start": "2026-12-20",
+ "weeks": [
+  "2026-12-20",
+  "2026-12-13",
+  "2026-12-06",
+  "2026-11-29",
+  "2026-11-22",
+  "2026-11-15",
+  "2026-11-08",
+  "2026-11-01",
+  "2026-10-25"
+ ],
+ "answers": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "asked": 4,
+   "answers": 4,
+   "cited_answers": 4
+  }
+ ],
+ "types": [
+  {
+   "type": "portal",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "social",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "community",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "directory",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "shopping",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "reference",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "public",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "type": "other",
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    }
+   ]
+  }
+ ],
+ "domains": [
+  {
+   "domain": "ajd.co.kr",
+   "type": "other",
+   "responses": 10,
+   "questions": 3,
+   "models": 5,
+   "urls": [
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%22%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%96%B4%EB%94%94%EA%B0%80_%EC%A2%8B%EC%A7%80%22_%EC%A7%81%EC%A0%91_%EB%B9%84%EA%B5%90%ED%95%98%EA%B3%A0_%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94SK_KT_LG_%EC%B6%94%EC%B2%9C,_%EC%86%8D%EB%8F%84-33805",
+     "title": "통신사 인터넷 어디가 좋을까? 최신 정보로 순위 비교해드릴게요.",
+     "responses": 2
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EB%94%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C_%EC%9D%B8%ED%84%B0%EB%84%B7_%ED%9B%84%EA%B8%B0%EB%A7%8C_%EB%B3%B4%EA%B3%A0_%ED%8C%90%EB%8B%A8%ED%95%98%EB%A9%B4_%EC%A0%88%EB%8C%80_%EC%95%88%EB%90%98%EB%8A%94_%EC%9D%B4%EC%9C%A0-46600",
+     "title": "딜라이브 인터넷, 후기만 보고 판단하면 절대 안되는 이유",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "blog.naver.com",
+   "type": "portal",
+   "responses": 9,
+   "questions": 4,
+   "models": 3,
+   "urls": [
+    {
+     "url": "https://blog.naver.com/banggle23/224515728730",
+     "title": "인터넷 속도 느릴 때, 기가 요금 내고 100Mbps 쓰고 있었다면? 해결법·공유기 추천",
+     "responses": 1
+    },
+    {
+     "url": "https://blog.naver.com/comsajk/224514140078",
+     "title": "인터넷 가입 비교 2026년 12월｜3사 요금·설치비, 현금 지원·사은품 조건과 설치 기간",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "netpick.co.kr",
+   "type": "other",
+   "responses": 8,
+   "questions": 4,
+   "models": 3,
+   "urls": [
+    {
+     "url": "https://netpick.co.kr/internet-guide/carrier/carrier-565",
+     "title": "SK 기가인터넷 가능 지역과 우리 집 속도 확인법 정리 | 인터넷 가이드",
+     "responses": 2
+    },
+    {
+     "url": "https://netpick.co.kr/internet-compare",
+     "title": "인터넷 가입 비교 2026",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 4,
+     "questions": 4,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "rentre.kr",
+   "type": "other",
+   "responses": 5,
+   "questions": 3,
+   "models": 3,
+   "urls": [
+    {
+     "url": "https://rentre.kr/story/%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%88%9C%EC%9C%84-%EB%B9%84%EA%B5%90-%EC%B6%94%EC%B2%9C/telecom-internet-ranking-comparison-recommendation",
+     "title": "통신사 인터넷 어디가 좋을지 모르겠다면 클릭! 2026년 최신 순위 비교 가이드",
+     "responses": 3
+    },
+    {
+     "url": "https://rentre.kr/story/%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%9D%B8%ED%84%B0%EB%84%B7-2025%EB%85%84-%EB%B9%84%EA%B5%90-%EC%88%9C%EC%9C%84-%ED%98%84%EB%AA%85%ED%95%9C-%EC%84%A0%ED%83%9D/telecom-internet-2025-comparison-ranking-smart-choice",
+     "title": null,
+     "responses": 3
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 3,
+     "questions": 3,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "phonesawa.co.kr",
+   "type": "other",
+   "responses": 5,
+   "questions": 2,
+   "models": 4,
+   "urls": [
+    {
+     "url": "https://www.phonesawa.co.kr/board/internet/%EC%9D%B8%ED%84%B0%EB%84%B7-%EB%8C%80%EC%B9%AD%ED%98%95-%EB%B9%84%EB%8C%80%EC%B9%AD%ED%98%95-%EC%B0%A8%EC%9D%B4-%EB%AC%B4%EC%97%87%EC%9D%B4-%EB%8B%A4%EB%A5%B4%EA%B3%A0-%EC%99%9C-%EC%A4%91%EC%9A%94%ED%95%9C%EA%B0%80-41315",
+     "title": null,
+     "responses": 1
+    },
+    {
+     "url": "https://www.phonesawa.co.kr/board/internet/%EC%9D%B8%ED%84%B0%EB%84%B7-TV-%EC%B1%84%EB%84%90-%EC%B6%94%EC%B2%9C-%EC%96%B4%EB%96%A4-%EA%B5%AC%EC%84%B1%EC%9D%B4-%EA%B0%80%EC%9E%A5-%ED%95%A9%EB%A6%AC%EC%A0%81%EC%9D%B8%EA%B0%80-49407?srsltid=AY6E962wlt4cQg2va7zEVpVBGVPOsjt1ijNIcAcX66Unq__znXmh2XkX",
+     "title": "인터넷 TV 채널 추천, 어떤 구성이 가장 합리적인가 - 폰사와",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "gogoido.com",
+   "type": "other",
+   "responses": 5,
+   "questions": 1,
+   "models": 5,
+   "urls": [
+    {
+     "url": "https://gogoido.com/budget",
+     "title": "2026 알뜰인터넷 5사 요금 비교",
+     "responses": 3
+    },
+    {
+     "url": "https://gogoido.com/community/tips/500%EB%A9%94%EA%B0%80-%EC%9D%B8%ED%84%B0%EB%84%B7%EB%A7%8C-%EA%B0%80%EC%9E%85%ED%95%A0%EB%95%8C-%EC%96%B4%EB%94%94%EA%B0%80-%EA%B0%80%EC%9E%A5-%EC%A0%80%EB%A0%B4%ED%95%9C%EA%B0%80-%ED%86%B5%EC%8B%A0-3",
+     "title": "500메가 인터넷만 가입할 때 가장 저렴한 통신사는? 6개 통신사 요금·사은품 비교",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "youtube.com",
+   "type": "social",
+   "responses": 4,
+   "questions": 3,
+   "models": 2,
+   "urls": [
+    {
+     "url": "https://www.youtube.com/watch?t=7&v=-9TbSPYPDkE",
+     "title": "인터넷가입 6개 통신사 전부 비교! 업체에선 절대 안 알려주는 현금사은품 많이 주는 이유까지! (속도, tv요금제, 결합할인, 설치, KT SK LG 저렴한 스카이라이프 헬로비전)",
+     "responses": 1
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CH7VO9H2FUA",
+     "title": "업체에선 안알려주는 인터넷가입 통신사 비교(속도, tv요금제, 결합할인, ...",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "dajooda.com",
+   "type": "other",
+   "responses": 3,
+   "questions": 3,
+   "models": 3,
+   "urls": [
+    {
+     "url": "https://dajooda.com/blog/130/%EC%9D%B8%ED%84%B0%EB%84%B7-%EB%8C%80%EC%B9%AD%ED%98%95vs%EB%B9%84%EB%8C%80%EC%B9%AD-%EB%B9%84%EA%B5%90",
+     "title": null,
+     "responses": 1
+    },
+    {
+     "url": "https://dajooda.com/blog/694/%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%9A%94%EA%B8%88%EC%9D%80-%EC%96%B4%EB%8A%90-%ED%86%B5%EC%8B%A0%EC%82%AC%EA%B0%80-%EC%A0%9C%EC%9D%BC-%EC%8B%BC%EA%B0%80%EC%9A%94",
+     "title": "인터넷 속도별 가격 5사 비교, 100메가부터 1기가 인터넷 가격까지",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "gigapang.com",
+   "type": "other",
+   "responses": 3,
+   "questions": 3,
+   "models": 3,
+   "urls": [
+    {
+     "url": "https://gigapang.com/tips/view/%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%84%A4%EC%B9%98-%EA%B0%80%EB%8A%A5-%EC%A7%80%EC%97%AD-%EC%A1%B0%ED%9A%8C-%EB%B0%A9%EB%B2%95-%EC%9A%B0%EB%A6%AC-%EC%A7%91-kt-sk-lg-%EC%84%A4%EC%B9%98-%EA%B0%80%EB%8A%A5-%EC%97%AC%EB%B6%80-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0",
+     "title": "인터넷 설치 가능 지역 조회 방법｜우리 집 KT·SK·LG 설치 가능 여부 확인하기",
+     "responses": 1
+    },
+    {
+     "url": "https://gigapang.com/tips/view/tips-10",
+     "title": null,
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 1,
+     "questions": 1,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "100mb.kr",
+   "type": "other",
+   "responses": 2,
+   "questions": 2,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://www.100mb.kr/bbs/board.php?bo_table=customer&page=6&wr_id=614790",
+     "title": "케이블 인터넷과 SK 인터넷 중 어떤 통신사를 고를지 확인할 점",
+     "responses": 1
+    },
+    {
+     "url": "https://www.100mb.kr/board/customer/485495",
+     "title": "아파트 인터넷 대칭형과 비대칭형 차이, KT LG SK 망 비교 | 백메가",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "blog.bworld.co.kr",
+   "type": "other",
+   "responses": 2,
+   "questions": 2,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://blog.bworld.co.kr/2025/12/23/internet-speed-guide/",
+     "title": "우리집 인터넷 속도 측정부터 개선까지 한 번에 해결하기",
+     "responses": 1
+    },
+    {
+     "url": "https://blog.bworld.co.kr/2026/11/20/internet-provider-recommendation-checklist/",
+     "title": "인터넷 통신사 추천, 요금 말고 꼭 봐야 할 4가지 기준 (2026)",
+     "responses": 1
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "domain": "digi-royal.com",
+   "type": "other",
+   "responses": 2,
+   "questions": 2,
+   "models": 1,
+   "urls": [
+    {
+     "url": "https://digi-royal.com/wi-fi-2/",
+     "title": "2026 통신사 와이파이 속도 비교｜KT·SK·LG 인터넷 뭐가 빠를까? - 디지로얄 블로그",
+     "responses": 2
+    }
+   ],
+   "by_model": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "responses": 2,
+     "questions": 2,
+     "answers": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "responses": 0,
+     "questions": 0,
+     "answers": 4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2214 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-24T08:15:59.163Z"
+ },
+ "category": {
+  "key": "products-electronics-networking",
+  "name_ko": "공유기 및 네트워크 기기",
+  "name_en": "Wi-Fi Routers & Networking",
+  "name_ja": "Wi-Fiルーター・ネットワーク機器",
+  "level": 3,
+  "geo_mode": null
+ },
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "surfaces": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "role": "scored",
+   "weight": 25
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "role": "scored",
+   "weight": 23
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "role": "scored",
+   "weight": 19
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "role": "scored",
+   "weight": 16
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "role": "scored",
+   "weight": 9
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "role": "scored",
+   "weight": 8
+  }
+ ],
+ "rows": [
+  {
+   "id": "703514da-d716-4996-b80c-4fb42c71ce3e",
+   "slug": "tp-link-deco-be63",
+   "name": "TP-Link Deco BE63",
+   "rank": 1,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 8
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 15
+   }
+  },
+  {
+   "id": "22a083ba-6a6a-4f66-83bc-73361b998b25",
+   "slug": "deco-x50",
+   "name": "Deco X50",
+   "rank": 2,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 8
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 3
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 17
+   }
+  },
+  {
+   "id": "f41bfe92-bd3e-432d-8a55-436e0d339b96",
+   "slug": "iptime-be3600plus",
+   "name": "ipTIME BE3600plus",
+   "rank": 3,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 10
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 2
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 20
+   }
+  },
+  {
+   "id": "9179231c-5e24-4915-9b5e-bd5740b0f6e7",
+   "slug": "티피링크-re305",
+   "name": "티피링크 RE305",
+   "rank": 4,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 4
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 14
+   }
+  },
+  {
+   "id": "ab636ff5-78e9-474a-a945-17acbcb02b2d",
+   "slug": "tp-link-re705x",
+   "name": "TP-Link RE705X",
+   "rank": 5,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 11
+   }
+  },
+  {
+   "id": "664b51a3-27fa-4e84-b35f-374564d42b82",
+   "slug": "tp-link-deco-be65",
+   "name": "TP-Link Deco BE65",
+   "rank": 6,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 5
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 2
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 8
+   }
+  },
+  {
+   "id": "ab2d4fed-d32c-438a-babf-f716e53bcd75",
+   "slug": "iptime-ax3000plus",
+   "name": "ipTIME AX3000PLUS",
+   "rank": 7,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 9
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 1
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 14
+   }
+  },
+  {
+   "id": "42884e00-d40a-47dc-9b0f-c42c27d3fd58",
+   "slug": "iptime-ax3000se",
+   "name": "ipTIME AX3000SE",
+   "rank": 8,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 4
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 11
+   }
+  },
+  {
+   "id": "290bf810-d364-4b9f-8574-4911a5767236",
+   "slug": "tp-link-archer-ax73",
+   "name": "TP-Link Archer AX73",
+   "rank": 9,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 5
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 10
+   }
+  },
+  {
+   "id": "03ffa528-d880-47ac-a4d7-8daa1acc82d1",
+   "slug": "tp-link-be550",
+   "name": "TP-Link BE550",
+   "rank": 10,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 9
+   }
+  },
+  {
+   "id": "f0a2f841-cf9a-4869-82f3-11eb41bbbc9e",
+   "slug": "아이피타임-ax3004r",
+   "name": "아이피타임 AX3004R",
+   "rank": 11,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 3
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 11
+   }
+  },
+  {
+   "id": "d9194fea-32f5-4177-b503-4bacd97aec0b",
+   "slug": "iptime-ax3000m",
+   "name": "ipTIME AX3000M",
+   "rank": 12,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 3
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 9
+   }
+  },
+  {
+   "id": "549a3757-a1b9-4ee4-b1d0-596dfbf838ef",
+   "slug": "ax3000q",
+   "name": "AX3000Q",
+   "rank": 13,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 5
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 9
+   }
+  },
+  {
+   "id": "9721c42c-6776-4b7f-9ae9-00d129ad77cb",
+   "slug": "아이피타임-extender-a6t",
+   "name": "아이피타임 EXTENDER-A6T",
+   "rank": 14,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 2
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 8
+   }
+  },
+  {
+   "id": "be899d1b-bee9-453e-8b9b-ebfc227cec94",
+   "slug": "amazon-eero-pro-7",
+   "name": "Amazon eero Pro 7",
+   "rank": 15,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 7
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 9
+   }
+  },
+  {
+   "id": "d6510dd1-05e2-457e-8bde-08c0c0294de5",
+   "slug": "iptime-extender-giga2",
+   "name": "ipTIME Extender-GIGA2",
+   "rank": 16,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 1
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 7
+   }
+  },
+  {
+   "id": "016cf579-2e95-4c79-9e60-9e811ff16df0",
+   "slug": "iptime-be9400qca",
+   "name": "ipTIME BE9400QCA",
+   "rank": 17,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 3
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 7
+   }
+  },
+  {
+   "id": "5abd0d42-8b35-4585-8c6d-e92ef7ba1ac4",
+   "slug": "be5100m",
+   "name": "BE5100M",
+   "rank": 18,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 4
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 10
+   }
+  },
+  {
+   "id": "50b5413d-064a-429b-8b9d-a77f87484c07",
+   "slug": "tp-link-archer-ax12",
+   "name": "TP-Link Archer AX12",
+   "rank": 19,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 7
+   }
+  },
+  {
+   "id": "9d38f4eb-e2f0-4194-a8db-fbe5208bb655",
+   "slug": "tp-link-archer-be230",
+   "name": "TP-Link Archer BE230",
+   "rank": 20,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 7
+   }
+  },
+  {
+   "id": "6ac61667-64da-4c3e-ab6b-cc9f73a72c43",
+   "slug": "netgear-orbi-770-2",
+   "name": "Netgear Orbi 770",
+   "rank": 21,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 6
+   }
+  },
+  {
+   "id": "56f3befc-0d95-468f-8106-d59b08c27a4a",
+   "slug": "아이피타임-extender-ax1500t",
+   "name": "아이피타임 Extender-AX1500T",
+   "rank": 22,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 2
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 5
+   }
+  },
+  {
+   "id": "16c1419f-5aa4-4f6d-885c-804d3bd626e8",
+   "slug": "be5100plus",
+   "name": "BE5100plus",
+   "rank": 23,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 3
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 8
+   }
+  },
+  {
+   "id": "698645fa-b270-454b-a49f-13fc6b1719ea",
+   "slug": "be7200m",
+   "name": "BE7200M",
+   "rank": 24,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 8
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 2
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 11
+   }
+  },
+  {
+   "id": "e9f64aea-d7d8-4877-aece-a222c023f1ad",
+   "slug": "tp-link-deco-xe75-2",
+   "name": "TP-Link Deco XE75",
+   "rank": 25,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 2
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 7
+   }
+  },
+  {
+   "id": "2c9fa0b0-c8e9-4d95-9918-df36e8abede0",
+   "slug": "티피링크-archer-be3600",
+   "name": "티피링크 Archer BE3600",
+   "rank": 26,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 6
+   }
+  },
+  {
+   "id": "81c509ee-8a6d-42a1-b3df-8f66d7710e55",
+   "slug": "티피링크-tp-link-archer-ax53",
+   "name": "티피링크 (TP-Link) Archer AX53",
+   "rank": 27,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 6
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 9
+   }
+  },
+  {
+   "id": "a4947370-517b-42af-ba1b-089b0ab6efc5",
+   "slug": "iptime-ax8004m",
+   "name": "ipTIME AX8004M",
+   "rank": 28,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 5
+   }
+  },
+  {
+   "id": "404609bb-b524-4af7-aea7-0dccfa48502a",
+   "slug": "iptime-ax2004t",
+   "name": "ipTIME AX2004T",
+   "rank": 29,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 2
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 5
+   }
+  },
+  {
+   "id": "2c7d5084-70cc-4f34-b60c-241517eb77ae",
+   "slug": "tp-link-archer-be900",
+   "name": "TP-Link Archer BE900",
+   "rank": 30,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 3
+   }
+  },
+  {
+   "id": "7c70d438-3732-4cd1-acb2-7b03a6cd63d3",
+   "slug": "asus-rt-ax86u-pro",
+   "name": "ASUS RT-AX86U Pro",
+   "rank": 31,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 6
+   }
+  },
+  {
+   "id": "85bd9c7e-02a5-4a56-a12a-40a50f18c7b1",
+   "slug": "iptime-extender-a6",
+   "name": "ipTIME Extender-A6",
+   "rank": 32,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 1
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 6
+   }
+  },
+  {
+   "id": "83f1eae8-b580-4d7a-abb2-1cee85c306a1",
+   "slug": "tp-link-deco-x55",
+   "name": "TP-Link Deco X55",
+   "rank": 33,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 5
+   }
+  },
+  {
+   "id": "e912eb71-d925-4f44-98ae-4bce0c973664",
+   "slug": "티피링크-re505x",
+   "name": "티피링크 RE505X",
+   "rank": 34,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 2
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 6
+   }
+  },
+  {
+   "id": "3ca6ef8a-119f-4dcb-8042-d58a80e41859",
+   "slug": "아이피타임-extender-be3600q",
+   "name": "아이피타임 Extender-BE3600Q",
+   "rank": 35,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 4
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 6
+   }
+  },
+  {
+   "id": "5f6357da-d518-42c0-ae8e-2e80b4517a0b",
+   "slug": "iptime-extender-ax1500t",
+   "name": "ipTIME Extender-AX1500T",
+   "rank": 36,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 1
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 3
+   }
+  },
+  {
+   "id": "816f94e3-cc1f-4be1-a365-ac00874b4d61",
+   "slug": "iptime-ax3000q",
+   "name": "ipTIME AX3000Q",
+   "rank": 37,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 1
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 4
+   }
+  },
+  {
+   "id": "37552667-c667-42de-adc3-f6d2527c56c5",
+   "slug": "iptime",
+   "name": "ipTIME",
+   "rank": 38,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 5
+   }
+  },
+  {
+   "id": "a19a2807-82b6-4707-a883-7ea04526247a",
+   "slug": "deco-be85",
+   "name": "Deco BE85",
+   "rank": 39,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 3
+   }
+  },
+  {
+   "id": "0f793263-9159-4213-87cf-ac40b981b0c3",
+   "slug": "iptime-extender-ax3000",
+   "name": "ipTIME Extender-AX3000",
+   "rank": 40,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 4
+   }
+  },
+  {
+   "id": "865dc969-d48d-4129-b0a8-4605e64e3627",
+   "slug": "tp-link-re315",
+   "name": "TP-Link RE315",
+   "rank": 41,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 3
+   }
+  },
+  {
+   "id": "5e779459-bdc5-4094-8425-17bfc5b78b0b",
+   "slug": "iptime-be3600m",
+   "name": "ipTIME BE3600M",
+   "rank": 42,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 4
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 4
+   }
+  },
+  {
+   "id": "37788954-95a0-4852-a350-a42debccbde8",
+   "slug": "티피링크-archer-c50",
+   "name": "티피링크 Archer C50",
+   "rank": 43,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 2
+   }
+  },
+  {
+   "id": "320089a6-d4e2-4593-9071-9b9ac8671a50",
+   "slug": "티피링크-tl-wa850re",
+   "name": "티피링크 TL-WA850RE",
+   "rank": 44,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 2
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 4
+   }
+  },
+  {
+   "id": "c63bcf7b-fc2c-4884-b909-355af04a7f42",
+   "slug": "tp-link-deco-be25",
+   "name": "TP-Link Deco BE25",
+   "rank": 45,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 1
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 5
+   }
+  },
+  {
+   "id": "3584124f-c258-4fc0-93d0-7c8fea130833",
+   "slug": "tp-link-ax1500",
+   "name": "TP-Link AX1500",
+   "rank": 46,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 1
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 3
+   }
+  },
+  {
+   "id": "4de09a59-168e-4191-9275-e3475c3baaaa",
+   "slug": "티피링크-deco-xe75-pro",
+   "name": "티피링크 Deco XE75 Pro",
+   "rank": 47,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 2
+   }
+  },
+  {
+   "id": "a5dbc0f3-8d2a-46b4-8823-2b750d7dbc81",
+   "slug": "네티스-mex601-mesh",
+   "name": "네티스 MEX601 MESH",
+   "rank": 48,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 2
+   }
+  },
+  {
+   "id": "b21ab086-17b4-4223-83e9-4fd70e4398a9",
+   "slug": "asus-rt-be96u",
+   "name": "ASUS RT-BE96U",
+   "rank": 49,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 3
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 3
+   }
+  },
+  {
+   "id": "8a223a8a-37bc-4ba6-9014-b00afbe01a30",
+   "slug": "tp-link-archer-be3600",
+   "name": "TP-Link Archer BE3600",
+   "rank": 50,
+   "pinned": false,
+   "cells": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "trials": 16,
+     "mentions": 2
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "trials": 16,
+     "mentions": 1
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "trials": 16,
+     "mentions": 0
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "trials": 16,
+     "mentions": 0
+    }
+   ],
+   "total": {
+    "trials": 96,
+    "mentions": 3
+   }
+  }
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "question": {
+  "slug": "telecom-internet-best-general",
+  "text": "IPTV 채널이랑 콘텐츠 제일 좋은 곳 어디야?",
+  "status": "active",
+  "intent": "best"
+ },
+ "week_start": "2026-10-25",
+ "methodology_version": "4.0",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "weight": 0.18,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "name": "Gemini 3.6 Flash",
+   "weight": 0.15,
+   "web_search": true
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "weight": 0.24,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "name": "Microsoft Copilot",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "name": "Google AI Mode",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "weight": 0.09,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "weight": 0.07,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "weight": 0.21,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "한국에서 말하는 IPTV라면 SK Btv, KT Genie TV(구 올레tv), LG U+tv 세 곳이 대표적입니다. 셋 중 하나를 \"가장 좋다\"고 단정하기는 어렵고, 보고 싶은 채널에 따라 달라집니다.\n\n**1. 채널 수 기준 (자료마다 수치가 조금씩 다름)**\n- KT는 가장 많은 채널 구성을 내세웁니다. 한 자료에서는 KT 상품이 최대 266채널을 제공한다고 소개합니다.\n- LG U+tv는 상위 요금제에서 채널이 많은 편입니다. 한 블로그는 최대 259채널을 안내합니다.\n- SK Btv는 상위 구성 기준으로 최대 253채널로 소개됩니다.\n- 다만 기본 요금제 기준으로는 세 곳의 차이가 크지 않습니다. 한 비교 글은 표준 패키지는 통신 3사 간 차이가 거의 없으며, 스포츠·키즈·다큐 같은 특정 채널이 필요할 때만 통신사 차이를 따져볼 가치가 있다고 정리합니다.\n\n**2. 요금 기준**\n- 기본 요금대는 비슷합니다. 한 자료는 일반 요금제는 9,000~10,000원대, 중간 요금제는 15,000원 안팎, 고가 요금제는 20,000원 이상이며 사업자마다 조금씩 다르다고 설명합니다.\n- 실제로는 인터넷과 묶는 결합 상품이 보통 더 저렴합니다. 다만 결합 할인 조건과 사은품은 자주 바뀌므로 가입 전에 최신 조건을 확인하세요.\n- 케이블 방송 권역이라면 SK 케이블 상품이 유리할 수 있다는 자료도 있습니다. 다만 이 자료는 SK 측 안내 페이지라서 참고만 하시는 게 좋습니다.\n\n**3. 콘텐츠(VOD·OTT) 기준**\n- KT는 Genie TV 브랜드로 VOD를 강화하고 있습니다. 한 자료는 이 서비스가 TV 프로그램, 영화, 어린이 프로그램, 스포츠, 다큐멘터리, 애니메이션 등의 VOD를 제공한다고 소개합니다.\n- 상위 요금제에는 넷플릭스 등 OTT 연동 상품도 있으니, 이미 쓰는 OTT가 있다면 그 조합이 있는지 확인해 보세요.\n\n**정리하면**\n- 채널 수와 VOD 풍부함을 중시하면 KT Genie TV, 결합 할인 폭을 중시하면 가입 조건을 비교해 SK나 LG를 고르는 식이 무난합니다.\n- 스포츠, 키즈, 다큐 등 특정 채널이 필요하다면 각 사의 채널 편성표를 직접 비교하는 것이 가장 확실합니다.\n\n참고로 검색 결과에 나온 해외 \"IPTV 구독 서비스\"들은 상업적 광고 성격이 강하고, 저작권이 없는 불법 스트리밍 서비스일 가능성도 있어서 추천하지 않습니다. 합법적인 국내 통신사 IPTV나 정식 OTT를 이용하시길 권합니다.",
+   "entities": [
+    {
+     "id": "44f904b1-9b91-4c9c-ac78-2297d98e4758",
+     "slug": "sk브로드밴드-케이블tv",
+     "name": "SK브로드밴드 케이블TV",
+     "rank": 1
+    },
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 1
+    },
+    {
+     "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "rank": 1
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 2
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/KT_IPTV_%EC%9A%94%EA%B8%88%EC%A0%9C_%EB%B0%8F_%EC%84%A4%EC%B9%98_%EC%A0%84_%EC%85%8B%ED%86%B1%EB%B0%95%EC%8A%A4%EC%99%80_%EC%82%AC%EC%9D%80%ED%92%88_%EC%99%84%EB%B2%BD_%EC%A0%95%EB%A6%AC_2025-58558",
+     "domain": "ajd.co.kr",
+     "title": "KT IPTV 요금제 및 설치 전 셋톱박스와 사은품 완벽 정리"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/LG_IPTV_%EC%9A%94%EA%B8%88%EC%A0%9C%C2%B7%EC%85%8B%ED%86%B1%EB%B0%95%EC%8A%A4%C2%B7%EC%82%AC%EC%9D%80%ED%92%88_%EB%B9%84%EA%B5%90_%EC%A0%95%EB%A6%AC_2025%EB%85%84_%EC%B5%9C%EC%8B%A0-58483",
+     "domain": "ajd.co.kr",
+     "title": "LG IPTV 요금제·셋톱박스·사은품 비교 정리"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/SK_IPTV_%EC%9A%94%EA%B8%88%EC%A0%9C_%EB%B0%8F_%EC%B1%84%EB%84%90_%EB%B9%84%EA%B5%90_%EC%82%AC%EC%9D%80%ED%92%88_%ED%98%9C%ED%83%9D_%EC%99%84%EB%B2%BD_%EB%B6%84%EC%84%9D!_2025_%EC%8B%A4%EC%86%8D_%EC%A0%95%EB%A6%AC-58565",
+     "domain": "ajd.co.kr",
+     "title": "SK IPTV 요금제 및 채널 비교 사은품 혜택 완벽 분석! (실속 정리)"
+    },
+    {
+     "url": "https://thessadang.com/tips/detail/IPTV-%EC%B6%94%EC%B2%9C-%EC%B1%84%EB%84%90-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%B9%84%EA%B5%90-%ED%86%B5%EC%8B%A0%EC%82%AC%EB%B3%84-%EC%B0%A8%EC%9D%B4-2999",
+     "domain": "thessadang.com",
+     "title": "IPTV 추천 채널 패키지 비교, 통신사별 차이"
+    },
+    {
+     "url": "https://namu.wiki/w/IPTV",
+     "domain": "namu.wiki",
+     "title": "IPTV - 나무위키"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Genie_TV",
+     "domain": "en.wikipedia.org",
+     "title": "Genie TV"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "status": "ok",
+   "response_text": "국내 IPTV 3사(**KT, LG U+, SK브로드밴드**)는 각자의 강점이 명확히 달라서 **본인의 시청 스타일(실시간 채널, OTT, 자녀 유무, 통신사 결합 등)**에 따라 최고의 선택지가 달라집니다.\n\n가장 대표적인 특징과 추천 대상을 정리해 드립니다.\n\n---\n\n### 1. KT 지니 TV (구 올레 TV) – **\"실시간 채널 수 & VOD 양 최다\"**\n* **장점:**\n  * **압도적인 채널 수:** 국내 IPTV 중 실시간 채널(약 260개 이상) 및 화질/음질 안정성이 가장 뛰어납니다. (마이너 스포츠, 다큐, 종교 등 다양한 채널 보유)\n  * **최대 규모의 VOD:** 영화, 드라마 등 자체 VOD 보유량이 가장 많습니다.\n  * 지니 TV 셋톱박스 성능과 반응 속도도 안정적입니다.\n* **추천:**\n  * 스포츠/케이블/실시간 TV 방송을 자주 보시는 분\n  * 최신 영화나 지난 드라마 VOD를 많이 찾아보시는 분\n  * 부모님 모시는 가구나 전통적인 TV 시청 패턴을 가진 가구\n\n---\n\n### 2. LG U+ tv – **\"OTT 연동성 & 키즈 콘텐츠 최강\"**\n* **장점:**\n  * **편리한 OTT 연동:** 넷플릭스, 디즈니+, 유튜브, Apple TV+ 등 OTT 서비스와의 인앱 결합 및 UI/UX 연동이 3사 중 가장 직관적이고 편리합니다.\n  * **키즈 콘텐츠 1위 (아이들나라):** 유아/어린이 전용 콘텐츠인 '아이들나라'는 캐릭터, 동화, 영어 교육 콘텐츠 등에서 경쟁사를 압도합니다.\n  * 리모컨 반응 속도와 스마트 IPTV 기능이 우수합니다.\n* **추천:**\n  * 넷플릭스, 디즈니+ 등 OTT 위주로 시청하시는 분\n  * 어린 자녀(영유아~초등학생)가 있는 가구\n\n---\n\n### 3. SK B tv – **\"SKT 결합 할인 & 애플 TV 연동\"**\n* **장점:**\n  * **강력한 결합 할인:** SKT 휴대폰 회선이 많을수록 요금 할인 폭(요금제 결합)이 3사 중 가장 큽니다.\n  * **Apple TV 4K 셋톱박스 지원:** 셋톱박스 대신 애플 TV 4K 기기를 선택할 수 있어 깔끔한 UI와 고성능 기기 활용이 가능합니다.\n  * 자체 영화/드라마 월정액 서비스(OCEAN) 제공.\n* **추천:**\n  * SKT 휴대폰을 사용하는 가구 (통신비 절감이 최우선인 경우)\n  * 애플 기기 생태계나 Apple TV 4K 사용을 선호하시는 분\n\n---\n\n### 💡 최종 요약 추천\n\n1. **실시간 방송, 스포츠, 다양한 채널과 엄청난 VOD 양이 제일 중요하다** ➔ **KT 지니 TV**\n2. **넷플릭스/디즈니+를 TV로 편하게 보고 싶거나 아이들 교육/키즈 콘텐츠가 필요하다** ➔ **LG U+ tv**\n3. **SKT 휴대폰 결합 할인을 받아 월 요금을 제일 아끼고 싶다** ➔ **SK B tv**\n\n> **Tip:** 보통 가족이 사용 중인 **모바일 통신사(SKT/KT/LGU+)와 맞춰 결합할인**을 받는 것이 월 요금을 1~3만 원 이상 절약할 수 있어, 본인이 사용하는 스마트폰 통신사를 1순위로 고려해 보시는 것을 권장합니다.",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "77de7f04-b21a-4100-ba97-08eb11e33fc2",
+     "slug": "sk텔레콤",
+     "name": "SK텔레콤",
+     "rank": 1
+    },
+    {
+     "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "rank": 1
+    },
+    {
+     "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+     "slug": "디즈니",
+     "name": "디즈니+",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 2
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 3
+    },
+    {
+     "id": "cc42e485-0bec-40b0-94d4-271b6a631c2a",
+     "slug": "youtube-2",
+     "name": "YouTube",
+     "rank": 3
+    },
+    {
+     "id": "38d0021f-c395-4f9b-a0d1-fc2382982a93",
+     "slug": "apple-tv",
+     "name": "Apple TV+",
+     "rank": 4
+    }
+   ],
+   "citations": []
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "**하나만 고르라면 KT 지니 TV**를 먼저 추천할게요. 채널도 250여 개고, 공식 안내상 VOD 40만여 편 중 25만여 편을 무결제·무광고로 볼 수 있어 **채널과 무료 콘텐츠를 두루 원하는 경우** 괜찮아 보여요. ([product.kt.com](https://product.kt.com/wDic/index.do?CateCode=6008&FilterCode=133&utm_source=openai))\n\n다만 취향에 따라 더 잘 맞는 곳은 달라요.\n\n- **볼거리 많은 구독형 콘텐츠를 한 번에 원하면 — SK B tv+**: 영화·방송·애니·키즈·다큐 등을 묶은 상품이고, 약 20만 편 콘텐츠를 제공한다고 안내해요. ([cyber.skbroadband.com](https://cyber.skbroadband.com/myb/btv/link/pages/btvPlusMain.do?utm_source=openai))\n- **지상파·JTBC 다시보기가 중요하면 — LG U+tv 방송패스**: KBS·MBC·SBS·JTBC의 유료 VOD를 한곳에서 볼 수 있어요. ([news.lguplus.com](https://news.lguplus.com/22115?utm_source=openai))\n- **실시간 채널 수만 보면** 상품별로 다르지만, SK B tv All과 LG U+tv 상위 요금제는 각각 257개 채널로 안내돼요. KT의 모든G는 250여 개예요. 다만 채널 수가 많다고 실제로 보는 콘텐츠가 더 많은 건 아니니, 자주 보는 채널이 포함됐는지가 중요해요. ([biz.skbroadband.com](https://biz.skbroadband.com/page.do?menu_id=P04010100&utm_source=openai))\n\n**요약:** 무료 VOD·영화 위주면 KT, 여러 장르를 구독형으로 즐기면 SK, 지상파·JTBC 다시보기가 우선이면 LG를 보세요. 이미 쓰는 인터넷·휴대폰 통신사가 있으면 결합 할인 때문에 최종 선택이 바뀔 수 있어요. 더 딱 맞게 골라드리려면 **주로 보는 장르와 현재 통신사**를 알려주세요.",
+   "entities": [
+    {
+     "id": "3abe8e71-a805-4bac-96a7-ef61ba0dbdf1",
+     "slug": "kbs",
+     "name": "KBS",
+     "rank": 1
+    },
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "5262ebf4-86d1-48c7-9e77-5bf35d521516",
+     "slug": "mbc",
+     "name": "MBC",
+     "rank": 2
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "73790c22-021f-48ea-b2dd-546189ade419",
+     "slug": "sbs",
+     "name": "SBS",
+     "rank": 3
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    },
+    {
+     "id": "4e41ca8a-8e81-4e92-bd3e-fd7d0b163baf",
+     "slug": "jtbc",
+     "name": "JTBC",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://product.kt.com/wDic/index.do?CateCode=6008&FilterCode=133",
+     "domain": "product.kt.com",
+     "title": "전체 | TV 요금제 | KT닷컴"
+    },
+    {
+     "url": "https://cyber.skbroadband.com/myb/btv/link/pages/btvPlusMain.do",
+     "domain": "cyber.skbroadband.com",
+     "title": "B tv+ < B tv 주요서비스 < B tv < 상품 서비스 | B world (PC)"
+    },
+    {
+     "url": "https://news.lguplus.com/22115",
+     "domain": "news.lguplus.com",
+     "title": "LG U+, 방송사 VOD 한 번에 보는‘U+tv 방송패스’출시 – LG유플러스 뉴스룸"
+    },
+    {
+     "url": "https://biz.skbroadband.com/page.do?menu_id=P04010100",
+     "domain": "biz.skbroadband.com",
+     "title": "기업 B tv < 기업 B tv On-Air/On-Ad < 미디어 < 상품찾기 | SK브로드밴드 기업"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "status": "ok",
+   "response_text": "## 📺 핵심 요약 — 통신 3사 IPTV 강점 비교\n\n- KT: 채널 수·안정성 1위 — 235개 채널로 가장 많고 서비스 품질이 안정적임 1 .\n\n- SK브로드밴드: 요금·사은품 최고 — 가장 저렴한 요금과 최대 48만 원 사은품 제공 1 .\n\n- LG U+: OTT 연동 최강 — 넷플릭스·디즈니+ 3개월 무료, OTT 중심 사용자에게 최적 1 .\n\n## 📡 채널 구성 비교 (2026년 기준)\n\n채널 수는 실제 만족도에 큰 영향을 주는 요소입니다 .\n\nKT | 235개 | 전체 최다 채널, 안정적 화질·UHD 품질 강점\n\nSK | 181~235개 | 요금제 따라 변동, 가성비 중심 사용자에게 유리\n\nLG U+ | 219개 | OTT 연동 강점, 영화·드라마 중심 사용자에게 적합\n\n웹 결과에서도 “채널이 많다고 무조건 좋은 건 아니고, 내가 보는 채널이 있는지가 중요하다”는 점을 강조합니다 네이버+1 .\n\n## 🎬 콘텐츠·OTT 연동 비교\n\n- LG U+: 넷플릭스·디즈니+ 연동이 가장 자연스럽고 무료 혜택 제공 1 .\n\n- KT: 안정적 화질·UHD 품질로 드라마·예능 시청 만족도 높음 1 .\n\n- SK: 기본 제공 셋톱박스·공유기 포함, 실속형 구성 1 .\n\n## 💰 요금·사은품 비교\n\n100Mbps | 30,800원 / 430,000원 1 | 31,900원 / 370,000원 1 | 33,000원 / 400,000~470,000원 1\n\n500Mbps | 35,200원 / 480,000원 1 | 37,400원 / 450,000원 1 | 36,300원 / 450,000원 1\n\n1Gbps | 38,500원 / 480,000원 1 | 42,900원 / 450,000원 1 | 36,300원 / 450,000원 1\n\nSK가 모든 구간에서 가장 저렴하고 사은품도 가장 높습니다 .\n\n## ✅ 목적별 추천\n\n- 채널 다양성·화질 중시 → KT 드라마·예능·스포츠 등 다양한 채널을 많이 보는 경우 최적 1 .\n\n- 가성비·사은품 중시 → SK브로드밴드 요금·사은품 혜택이 가장 큼 1 .\n\n- OTT 중심(넷플릭스·디즈니+) → LG U+ OTT 연동·무료 혜택이 강력 1 .\n\n## 📌 선택할 때 꼭 확인해야 할 것\n\n웹 결과에서 강조한 핵심 체크포인트 네이버+1 :\n\n- 내가 자주 보는 채널이 포함되어 있는지\n\n- UHD 화질 품질\n\n- UI/UX 편의성\n\n- 설치비·셋톱박스 제공 여부\n\n- 약정 기간\n\n- 가족 구성원 취향 반영\n\n## 다음 질문\n\n어떤 콘텐츠를 가장 많이 보세요? (예능·드라마·스포츠·영화·OTT 등) 취향에 맞춰 더 정확히 추천해드릴게요.",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "rank": 1
+    },
+    {
+     "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+     "slug": "디즈니",
+     "name": "디즈니+",
+     "rank": 2
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://blog.naver.com/mosyeowangkr/224376343465",
+     "domain": "blog.naver.com",
+     "title": "IPTV 채널 비교 무조건 채널수가 많은 곳이 정말 좋은걸까 모셔왕에서 : 네이버 블로그"
+    },
+    {
+     "url": "https://tetsulee.tistory.com/49",
+     "domain": "tetsulee.tistory.com",
+     "title": "IPTV 3사 중 어디가 제일 나은편인가요? 기초부터 다지기"
+    },
+    {
+     "url": "https://digi-royal.com/iptv/",
+     "domain": "digi-royal.com",
+     "title": "2026 인터넷 IPTV 결합상품 추천 순위: KT·SK·LG 요금·사은품·채널 완전 비교"
+    },
+    {
+     "url": "https://seekward.com/ko/tools/best-iptv-providers/",
+     "domain": "seekward.com",
+     "title": "SeekWard가 선정한 2026년 최고의 IPTV 제공업체 7곳"
+    },
+    {
+     "url": "https://laparmang.com/blog/1059229/",
+     "domain": "laparmang.com",
+     "title": "이사할 때 IPTV 추천, 가성비 좋은 곳 비교하는 기준 - 라파르망"
+    },
+    {
+     "url": "https://netpick.co.kr/internet-faq/bundle/q1yhtug",
+     "domain": "netpick.co.kr",
+     "title": "인터넷 IPTV 콘텐츠는 지니 TV, B tv, U+tv 중 어디가 제일 좋아요? | 인터넷 가입 FAQ"
+    },
+    {
+     "url": "https://www.guru99.com/ko/best-iptv-subscription-services.html",
+     "domain": "guru99.com",
+     "title": "18 최고의 IPTV 2026년 서비스 제공업체 (테스트 및 순위)"
+    },
+    {
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=help&no=1375257",
+     "domain": "ppomppu.co.kr",
+     "title": "요즘 iptv 화질 제일 좋은데가 어디인가요?? - 뽐뿌:질문/요청"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "status": "ok",
+   "response_text": "국내 IPTV 시장은 KT\\(지니 TV\\), SK브로드밴드\\(B tv\\), LG유플러스\\(U\\+tv\\) 통신 3사가 장악하고 있습니다. 채널 수나 기본 요금은 대동소이하지만, 콘텐츠 특화 기능과 UI\\(사용자 경험\\)에서 각각 차별점을 보입니다. [0]\n\n사용자 성향에 따라 '제일 좋은 곳'이 달라지므로 특징을 요약해 드릴게요.\n\n### 1. KT \\(지니 TV\\) — \"최다 가입자 & 안정적인 VOD/키즈\"\n\n- 특징: 국내 가입자 점유율 1위. 전체적인 콘텐츠 업데이트가 빠르고 안정적입니다. [1]\n- 강점:\n  - 키즈랜드: 영유아·키즈 콘텐츠\\(오은영 박사 육아 프로그램 등\\)가 독보적으로 잘 되어 있어 아이가 있는 집에 평이 좋습니다.\n  - 미디어 포털: OTT\\(넷플릭스, 디즈니\\+, 쿠팡플레이 등\\) 연동과 UI 통합이 깔끔한 편입니다.\n- 추천 대상: 온 가족이 무난하게 쓰기 좋고, 특히 어린이 교육 콘텐츠가 중요한 경우 [1]\n\n### 2. LG유플러스 \\(U\\+tv\\) — \"가성비 & OTT / 아이돌·덕질 콘텐츠\"\n\n- 특징: 트렌디한 기능 도입과 가성비가 장점입니다. [1]\n- 강점:\n  - 환상적인 OTT 연동: 넷플릭스, 디즈니\\+ 등과의 제휴 및 리모컨 단축키 지원이 가장 직관적이고 편하다는 평이 많습니다.\n  - 아이들나라: 독창적인 키즈 전용 플랫폼 및 맞춤형 콘텐츠 제공.\n- 추천 대상: 평소 넷플릭스/디즈니\\+ 등 OTT 시청 비중이 매우 높고, 편리한 조작을 선호하는 경우 [1]\n\n### 3. SK브로드밴드 \\(B tv\\) — \"영화/해외드라마 & AI 맞춤 추천\"\n\n- 특징: B tv는 영화 및 미드·영드 등 VOD 마니아층을 위한 큐레이션이 강합니다.\n- 강점:\n  - ZEM\\(잼\\) 키즈: 키즈 서비스도 충실하지만, 특히 영화/해외 시리즈 관의 편성이 세분화되어 있습니다.\n  - AI 큐레이션: B tv의 AI\\(A. tv 등\\)가 시청 패턴을 분석해 볼만한 채널이나 클립을 잘 집어줍니다.\n- 추천 대상: 영화, VOD, 해외 시리즈를 자주 찾아보는 경우 [2]\n\n### 💡 요약 및 선택 팁\n\n- 채널 수\\(약 230 \\~ 250여 개\\)나 실시간 방송 화질은 3사가 상향 평준화되어 큰 차이가 없습니다.\n- 따라서 집에서 이미 쓰고 계신 인터넷 통신사\\(결합 할인\\)와 주력으로 보는 추가 콘텐츠\\(키즈 vs OTT vs VOD\\)에 맞춰 선택하시는 것이 가장 이득입니다. [2] [3] [4]\n\n혹시 지금 사용 중인 인터넷 통신사가 있으신가요? 아니면 아이 교육, OTT 시청, 영화 감상 중 어떤 콘텐츠를 가장 중요하게 보시는지 알려주시면 더 딱 맞는 상품을 골라드릴 수 있어요\\!\n\n\n### References\n\n[0] [2026년 7월 통신사별 셋톱박스 비교｜SK·KT·LG U\\+ 기본 \\- 기가팡](https://www.google.com/goto?url=CAESXgHrOzAVatEAWfZTcYJsJTlUN_yKIT8ZrESvcGT3O5cMZ6ye5Aj3N5E2jGbT8zHzoBA3XXJHWqFIASr_2e0aSIWjbB7K7lXRbC_-AUNhIQv4TCjMdbfdpvPSA3UEUQw) — 2026년 7월 기준 SK B tv, KT 지니 TV, LG U\\+ 셋톱박스의 모델별 임대료와 성능 차이 비교입니다. 최신 최신판에서 확인하세요.\n\n[1] [IPTV 요금 비교 2026, KT·LG·SK 월 요금표와 추가요금 총정리](https://www.google.com/goto?url=CAESWwHrOzAVY-zR1NWG2k_1atJAmtgXrCGBQc9vzt_oQLQYnX6OOamxK1gvzh2Hn12lB9PaKExtQhP5skEPSrs13rVL0U-6nR1gZqLFeZ20Iaa7l2v3yXh0-QJ4o9s) — KT 올레 TV, LG U\\+ IPTV, SK 브로드밴드 Btv. 기본형, 약 15,400원, 약 14,300원, 약 14,300원. 프리미엄, 약 30,800원, 약 29,700원, 약 28,600원. 최대 할인 시 월 요금, 약 11,000원\\~, 약 9,900원\\~, 약 9,900원\\~\n\n[2] [2026 통신사 TV 채널 비교 가이드](https://www.google.com/goto?url=CAESaQHrOzAVRXCw31cvIZF1G6shTFyJspu_Lw1k2B1-mQXLxX1L-j1VYotsvSY1tznQAp0SsbNGI1StN7vZdmIpVP3X59fbwjZc-RZySlILlzIdCNGT_Xkadjd4zch3RSUMZFmw-64zeTU4OQ) — 3개 IPTV 요금제가. ALL은 영화·해외·UHD. 성격의 채널을 더합니다. 235 TV. ALL. 255 TV. 최상위 채널 구성. 스탠다드의 모든 채널 포함 \\+ 20개.\n\n[3] [IPTV, 제일 싼 요금제 안 하면 호갱입니다.\\(SK, KT, LG, 인터넷 ...](https://www.google.com/goto?url=CAESqAMB6zswFfkbSyiOCvVdZvbOq-FA0K2Si6ohlI_pdKySvfiL-T4cSJ_V7JiYqnW7by44JEEpzNusEXfh3eF7WZWNKycO6FLffn99TICl0mNJ7Oe9ctMCjAKb_cz40eoq2T44GgHlOwOJtfmZlFE4cwfPzngwObcpolNebAPQQfekTlGjW3irfrhP-FcR6352y4K5kNTgU16YI6hk170gAMPSMCQ6NoZKq94caWwYvE92Icu7Tbriv5nrukTOkoQEl0TtXNxRQEhoSey1ICqgp150a6cM-USgSZajjmd1gwlRQBNKFCcr15fem7bDDyJZ3Poer-LpZmBiKPJcdvmkNR_job9ayGooYbUz_KCZOFWJxjD9w0NCzd5mx1kIpiNUO_FWcLQPZJzQjplh2NxFTA187c1-mrY9BmLLwUL9XvFIDI_UoAVsU6SgB1DuhbHJ2hsbzmoxXDYW_pmclVhoFFv3zgCzYb0bQ__TipXH7_sbfV1OVeXA_pFIYFz8eUdU5PFvJ3NUzcsC1PkqqeyHAFODUfK9Pmzsv8amab7CeMyJwPQmUXnM6oXO) — IPTV, 케이블티비보다 3배 저렴하다? SK KT LG IPTV 요금제 비교. 1 SK 이코노미 = 14,300원. 2 KT 베이직 = 19,140원. 3 LG 베이직 = 18,700원. 인터넷TV 결합 시 최소 2,200원,. 비싼 요금제로\n\n[4] [셋톱박스 \\- SK·KT·LG 통신사별 TV 요금제와 비교 분석 \\- 통신나라](https://www.google.com/goto?url=CAES5gEB6zswFeLUoaEtk4fxJyINuI1sDYYqeUzuggQzO9x-WWY105qGDndkH1CjCXMqawx8FTAfoWZQtKm1nPQ22gXul6As7N2z2eWsVzACHE4t3Vrn03GBvznwNbAIiVHx6SAkmX05zOo4kUpNO58RswijYivdo-sChVTlH_qlkIyhT8lnrPQQ2tFylD5NueisNrujn74LjlHgP_qoq-xNvRqNndWRLlz5LJtvWM-BaeK7MDWUvsnzPPgvPfa6GnwRX_IolmGobJWYi7VaEY0Doif4Rjab4V9-l0ekaQEKXyZmbI0FZECH7Q) — SK, BTV \\(비티비\\), 스탠다드, 236채널, 13,200원. LG, U\\+tv 실속형, 219채널, 13,200원 ; 통신사, 인터넷, TV 요금제, 채널 수, 합산 월 요금.",
+   "entities": [
+    {
+     "id": "14492546-8469-4be9-8ebb-baf650cfe466",
+     "slug": "a-tv",
+     "name": "A. tv",
+     "rank": 1
+    },
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "rank": 1
+    },
+    {
+     "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+     "slug": "디즈니",
+     "name": "디즈니+",
+     "rank": 2
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    },
+    {
+     "id": "d94ac39e-b1c1-47ed-8f6c-61e274665ae0",
+     "slug": "쿠팡플레이",
+     "name": "쿠팡플레이",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://gigapang.com/tips/view/8726",
+     "domain": "gigapang.com",
+     "title": "2026년 7월 통신사별 셋톱박스 비교｜SK·KT·LG U+ 기본 - 기가팡"
+    },
+    {
+     "url": "https://acstory.tistory.com/1005",
+     "domain": "acstory.tistory.com",
+     "title": "IPTV 요금 비교 2026, KT·LG·SK 월 요금표와 추가요금 총정리"
+    },
+    {
+     "url": "https://gogoido.com/downloads/tv-channel-guide",
+     "domain": "gogoido.com",
+     "title": "2026 통신사 TV 채널 비교 가이드"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/IPTV%2C_%ED%95%9C_%EB%8B%AC%EC%97%90_3%EC%96%B5_%EB%B2%84%EB%8A%94_%EB%B6%80%EC%9E%90%EB%8F%84_%EA%B0%80%EC%9E%A5_%EC%8B%BC_%EC%9A%94%EA%B8%88%EC%A0%9C%EB%A1%9C_%EA%B0%80%EC%9E%85%ED%95%98%EB%8A%94_%EC%9D%B4%EC%9C%A0SK%2C_KT%2C_LG%2C_%EC%9D%B8%ED%84%B0%EB%84%B7%2C_%EC%BC%80%EC%9D%B4%EB%B8%94%ED%8B%B0%EB%B9%84-32462",
+     "domain": "ajd.co.kr",
+     "title": "IPTV, 제일 싼 요금제 안 하면 호갱입니다.(SK, KT, LG, 인터넷 ..."
+    },
+    {
+     "url": "https://telenation.co.kr/product/sk%C2%B7kt%C2%B7lg-%ED%86%B5%EC%8B%A0%EC%82%AC%EB%B3%84tv-%EC%9A%94%EA%B8%88%EC%A0%9C%EC%99%80-%EB%B9%84%EA%B5%90-%EB%B6%84%EC%84%9D/197/",
+     "domain": "telenation.co.kr",
+     "title": "셋톱박스 - SK·KT·LG 통신사별 TV 요금제와 비교 분석 - 통신나라"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "status": "ok",
+   "response_text": "실시간 채널 수와 자체 VOD 콘텐츠 양을 기준으로 가장 우수한 곳은 KT 지니 TV이며, 글로벌 OTT 연동과 편의성을 기준으로는 LG U+tv가 가장 좋은 평가를 받습니다.\n\n국내 IPTV 3사는 이용자의 시청 성향에 따라 추천하는 통신사가 다릅니다.\n\n## IPTV 3사 핵심 특징 비교\n\n통신사 | 주요 장점 | 채널 및 콘텐츠 특징 | 추천 대상\n\nKT 지니 TV | 가장 많은 실시간 채널 및 VOD | 최고 요금제(에센스) 기준 267개 채널 제공 | 실시간 방송, 스포츠, 장년층 위주 시청\n\nLG U+tv | OTT 연동 및 셋톱박스 성능 | 넷플릭스, 디즈니+ 등 해외 OTT 홈화면 완벽 통합 | 미드·영화 매니아, 아이들나라(키즈 콘텐츠) 이용자\n\nSK B tv | 가성비 요금 및 결합 할인 | 기본 요금제 가성비가 좋으며, 애플 TV 4K 셋톱 지원 | SKT 스마트폰 결합 할인 희망자, 가성비 중시\n\n## 나에게 맞는 IPTV 고르는 법\n\n- 실시간 방송이 무조건 많아야 한다면: KT를 선택하세요. 국내 최대 규모의 채널을 보유하고 있어 끊김 없는 실시간 시청에 유리합니다.\n\n- 넷플릭스, 유튜브 등 OTT 위주로 본다면: LG U+가 답입니다. 전용 리모컨 핫키와 UI가 가장 직관적이고 셋톱박스 반응 속도가 빠릅니다.\n\n- 통신비 절약이 최우선이라면: SK를 고르세요. 스마트폰 결합 할인 폭이 크고 기본형 요금제(이코노미 등) 구성이 저렴하게 잘 되어 있습니다.\n\n원하는 선택을 좁히기 위해 현재 사용 중인 스마트폰 통신사나 특별히 자주 보시는 OTT 플랫폼(넷플릭스, 디즈니+ 등)이 있는지 말씀해 주시면 가장 유리한 결합 상품을 추천해 드릴게요.",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "77de7f04-b21a-4100-ba97-08eb11e33fc2",
+     "slug": "sk텔레콤",
+     "name": "SK텔레콤",
+     "rank": 1
+    },
+    {
+     "id": "cc42e485-0bec-40b0-94d4-271b6a631c2a",
+     "slug": "youtube-2",
+     "name": "YouTube",
+     "rank": 1
+    },
+    {
+     "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "rank": 1
+    },
+    {
+     "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+     "slug": "디즈니",
+     "name": "디즈니+",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 2
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.phonesawa.co.kr/board/internet/IPTV-%EC%B1%84%EB%84%90-%EB%B9%84%EA%B5%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%C2%B7VOD-%EC%B1%84%EB%84%90-%EC%88%98-%ED%99%95%EC%9D%B8-%EA%B8%B0%EC%A4%80%EC%9D%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80-37226?srsltid=AYCX9vKyOenaScpK-PfSaNn3oJcSkQmyicByYD7p-WBNN8fKLhnbbfAD",
+     "domain": "phonesawa.co.kr",
+     "title": "IPTV 채널 비교, 실시간·VOD 채널 수 확인 기준은 무엇인가"
+    },
+    {
+     "url": "https://gogoido.com/compare/tv",
+     "domain": "gogoido.com",
+     "title": "TV 채널 비교 - SK·KT·LG U+·헬로비전·스카이라이프·딜라이브"
+    },
+    {
+     "url": "https://networktechs.org/articles/internet-tv-bundle-price-comparison-skb-kt-lgu-0220",
+     "domain": "networktechs.org",
+     "title": "인터넷 TV 결합 요금 비교, SK브로드밴드 KT LG유플러스 3사 ..."
+    },
+    {
+     "url": "https://telenation.co.kr/product/sk%C2%B7kt%C2%B7lg-%ED%86%B5%EC%8B%A0%EC%82%AC%EB%B3%84tv-%EC%9A%94%EA%B8%88%EC%A0%9C%EC%99%80-%EB%B9%84%EA%B5%90-%EB%B6%84%EC%84%9D/197/",
+     "domain": "telenation.co.kr",
+     "title": "셋톱박스 - SK·KT·LG 통신사별 TV 요금제와 비교 분석 - 통신나라"
+    },
+    {
+     "url": "https://www.gogoido.com/downloads/tv-channel-guide",
+     "domain": "gogoido.com",
+     "title": "2026 통신사 TV 채널 비교 가이드 - 이득온"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "status": "ok",
+   "response_text": "채널 수와 콘텐츠 선택 폭을 우선하면 **KT 지니 TV 에센스**가 가장 무난합니다. 상위 요금제 기준 채널은 267개이며, SK B tv는 255개, LG U+tv는 251개이므로 원하는 채널과 결합 할인까지 확인해 고르는 편이 좋아요. [1, 2]\n\n### 통신사별 채널 수 및 요금제 비교\n\n| 통신사 | 요금제 | 채널 수 | 성격 |\n|---|---|---:|---|\n| KT | 지니 TV 베이직 | 237개 | 기본형 |\n| KT | 지니 TV 라이트 | 241개 | 기본형 확장 |\n| KT | 지니 TV 에센스 | 267개 | 중간형 |\n| SK | B tv 이코노미 | 182개 | 비용 부담 경감형 |\n| SK | B tv 스탠다드 | 235개 | 드라마·스포츠 중심 |\n| SK | B tv All | 255개 | 폭넓은 채널 구성 |\n| LG U+ | U+tv 실속형 | 216개 | 기본형 |\n| LG U+ | U+tv 고급형 | 235개 | 중간형 |\n| LG U+ | U+tv 프리미엄 | 251개 | 상위형 |\n\n [1, 2]\n\n같은 통신사에서도 요금제에 따라 채널 구성이 달라져요. 단순히 총수를 비교하기보다 **자주 보는 채널이 포함된 요금제인지**, 그 요금제의 월 납부액이 얼마인지 확인하는 과정이 중요합니다. [1, 3]\n\n### 콘텐츠 특화 혜택 및 부가 서비스\n\n#### OTT 연동 및 VOD 라이브러리\n\n- **KT**는 ‘모든G’ 상품에서 약 25만 편의 주문형 비디오를 광고 없이 제공한다고 안내하며, ‘모든G 디즈니’에는 디즈니 플러스 스탠다드 멤버십이 포함돼요. [2]\n- **LG U+**는 실속형부터 프리미엄까지 디즈니 플러스·넷플릭스·유튜브 앱을 이용할 수 있지만, 유료 구독은 별도 가입이 필요합니다. 프리미엄 상품에는 프리미엄 클럽 패키지와 매월 주문형 비디오 쿠폰이 안내돼 있어요. [2]\n- **SK**는 넷플릭스가 포함된 결합형 상품처럼 실시간 방송 외 콘텐츠를 함께 이용할 수 있는 구성이 소개돼 있습니다. 다만 구체적인 포함 범위와 추가 비용은 상품별로 확인해야 해요. [3]\n\n#### 셋톱박스 성능 및 기기 지원\n\n- **KT**는 지니 티브이 셋톱박스 3와 사운드바 형태의 고급형 기기를 운영하며, 기종에 따라 월 임대료가 달라질 수 있다고 안내합니다. [4]\n- **SK**는 애플 티브이 셋톱박스를 기본 제공한다는 후기가 확인되지만, 이는 특정 가입 사례이므로 현재 제공 여부와 임대 조건을 공식 판매처에서 다시 확인하는 편이 좋아요. [5]\n- **LG U+**는 주문형 비디오와 온라인 동영상 서비스를 이용하기 편리한 것으로 평가되지만, 셋톱박스 선택지는 상대적으로 단순하다는 후기가 있습니다. [5]\n\n### 가입 조건별 추천 가이드\n\n#### 가족 결합 및 할인 혜택\n\n- **여러 명이 서로 다른 프로그램을 본다면** 채널 선택 폭이 넓은 중간형 이상을 검토할 만해요. 특히 좋아하는 채널이 상위 요금제에 들어가는지 먼저 확인하는 것이 효율적입니다. [1, 3, 4]\n- **휴대폰과 인터넷을 함께 묶는다면** 결합 할인 적용 후 최종 월 납부액을 비교해야 합니다. 검색 자료에서는 SK가 가족·휴대폰 결합 조건에서 유리하다는 후기와, KT가 지역과 시기에 따라 프로모션 조건이 달라질 수 있다는 의견이 함께 확인됩니다. [5]\n\n#### 단독 거주 및 기본 시청자\n\n- **뉴스·교양 위주로 간단히 시청한다면** 낮은 단계의 요금제만으로도 충분할 수 있어요. 채널 수가 적어도 자주 보는 방송이 포함되면 상위 요금제보다 만족도가 높을 수 있습니다. [3, 4]\n- **온라인 동영상 서비스를 주로 이용한다면** 주문형 비디오 규모와 오티오티 앱 지원을 함께 봐야 해요. KT는 방대한 주문형 비디오와 디즈니 플러스 결합 상품이 확인되고, LG U+는 여러 오티오티 앱 이용이 안내돼 있습니다. [2]\n\n통신사별로 결합 할인 혜택이 다르기 때문에, 현재 사용 중인 휴대폰 통신사에 맞춰 비교해 보는 것이 가장 경제적이에요.\n사용 중이신 휴대폰 통신사에 따른 결합 할인 혜택을 찾아드릴까요?\n\n[1] [IPTV 채널 수 비교｜KT·SK·LG 요금제별 정리](https://blog.naver.com/bekyoone/224407163559)\n[2] [TV 채널 비교 - SK·KT·LG U+·헬로비전·스카이라이프·딜라이브·B tv pop 28개 상품 채널 수와 차이 | 홈랜](https://homelan.kr/compare/tv)\n[3] [IPTV 채널 비교 통신사 요금제 선택 기준 가이드 모셔왕에서](https://blog.naver.com/mosyeowangkr/224433935688)\n[4] [KT 올레tv 최신 요금제 선택 가이드와 가입 혜택 비교](https://dapsaem.plentyer.com/tech/kt-a13f2183-142460)\n[5] [lg sk kt 인터넷TV가입 직접 비교해본 솔직한 후기](https://cafe.naver.com/happyeverycvs/247785?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoiaGFwcHlldmVyeWN2cyIsImFydGljbGVJZCI6MjQ3Nzg1LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTI4OTE1Nzc2Njh9.krE0KcC-U98OPgQ_SUx6jB5IqFmVU6MbwjTtTRVXS_4)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+     "slug": "디즈니",
+     "name": "디즈니+",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 1
+    },
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 2
+    },
+    {
+     "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "rank": 2
+    },
+    {
+     "id": "cc42e485-0bec-40b0-94d4-271b6a631c2a",
+     "slug": "youtube-2",
+     "name": "YouTube",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://blog.naver.com/bekyoone/224407163559",
+     "domain": "blog.naver.com",
+     "title": "IPTV 채널 수 비교｜KT·SK·LG 요금제별 정리"
+    },
+    {
+     "url": "https://homelan.kr/compare/tv",
+     "domain": "homelan.kr",
+     "title": "TV 채널 비교 - SK·KT·LG U+·헬로비전·스카이라이프·딜라이브·B tv pop 28개 상품 채널 수와 차이 | 홈랜"
+    },
+    {
+     "url": "https://blog.naver.com/mosyeowangkr/224433935688",
+     "domain": "blog.naver.com",
+     "title": "IPTV 채널 비교 통신사 요금제 선택 기준 가이드 모셔왕에서"
+    },
+    {
+     "url": "https://dapsaem.plentyer.com/tech/kt-a13f2183-142460",
+     "domain": "dapsaem.plentyer.com",
+     "title": "KT 올레tv 최신 요금제 선택 가이드와 가입 혜택 비교"
+    },
+    {
+     "url": "https://cafe.naver.com/happyeverycvs/247785?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoiaGFwcHlldmVyeWN2cyIsImFydGljbGVJZCI6MjQ3Nzg1LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTI4OTE1Nzc2Njh9.krE0KcC-U98OPgQ_SUx6jB5IqFmVU6MbwjTtTRVXS_4",
+     "domain": "cafe.naver.com",
+     "title": "lg sk kt 인터넷TV가입 직접 비교해본 솔직한 후기"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "status": "ok",
+   "response_text": "IPTV 채널과 콘텐츠가 가장 좋은 곳을 선택하기보다는, 본인의 시청 패턴과 필요에 맞는 통신사와 요금제를 선택하는 것이 중요합니다.\n\n### 통신사별 특징 및 추천 기준\n*   KT는 채널 수가 많고 VOD가 풍부하여 채널 수와 콘텐츠 양을 중요하게 생각하는 1인 가구에게 적합합니다.[8]\n*   LG U+는 OTT 이용 편의성이나 키즈 콘텐츠가 필요한 가정에 장점을 보이며, 채널 구성이 가족 취향에 맞는지 확인하는 것이 중요합니다.[2]\n*   SK브로드밴드는 월 요금이 가장 저렴한 패키지를 운영하는 경향이 있습니다.[8]\n*   대부분의 통신사는 기본 제공 채널이 겹치므로, 전체 채널 수보다는 원하는 특정 채널(스포츠, 키즈 등)이 어떤 요금제에 포함되어 있는지 비교하는 것이 도움이 됩니다.[1]\n\n### 요금제 및 콘텐츠 고려 사항\n*   IPTV 요금제는 실속형, 기본형, 프리미엄 등으로 나뉘며, 상위 요금제로 올리더라도 모든 유료 채널이나 VOD가 무료가 되는 것은 아니므로 확인이 필요합니다.[4]\n*   실제 최종 월 요금을 비교할 때는 인터넷 월요금, IPTV 요금제, 셋톱박스 임대료, 결합 할인 등을 모두 포함하여 확인해야 합니다.[1] [4]\n*   콘텐츠 소비 패턴에 따라 OTT(넷플릭스, 유튜브 등)를 주로 이용한다면, IPTV 결합보다는 인터넷 속도와 OTT 구독 환경을 우선 고려하는 것이 합리적일 수 있습니다.[4]",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "rank": 1
+    },
+    {
+     "id": "cc42e485-0bec-40b0-94d4-271b6a631c2a",
+     "slug": "youtube-2",
+     "name": "YouTube",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 2
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://blog.naver.com/mosyeowangkr/224376343465",
+     "domain": "blog.naver.com",
+     "title": "IPTV 채널 비교 무조건 채널수가 많은 곳이 정말 좋은걸까 모셔왕에서"
+    },
+    {
+     "url": "https://cafe.naver.com/pajumom/4642511?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haS1icmllZmluZw.eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiYXJ0aWNsZUlkIjo0NjQyNTExLCJjYWZlVXJsIjoicGFqdW1vbSIsImlzc3VlZEF0IjoxNzkyODkxNTgzNzEwfQ.8GgcFV3WiKWQeLsphWQyE4gYUk4ikft4JVrnbzrF97U&tc=naver_search_aib",
+     "domain": "cafe.naver.com",
+     "title": "LG IPTV 6개월 사용 솔직후기 남깁니다"
+    },
+    {
+     "url": "https://gogoido.com/community/tips/info_158",
+     "domain": "gogoido.com",
+     "title": "LG유플러스 IPTV 실속형·기본형·프리미엄 차이와 선택 기준 | 통신정보"
+    },
+    {
+     "url": "https://www.phonesawa.co.kr/questions/2162/1%EC%9D%B8-%EA%B0%80%EA%B5%AC%EA%B0%80-IPTV-%EC%B1%84%EB%84%90%EC%9D%84-%EA%B0%80%EC%9E%A5-%EB%A7%8E%EC%9D%B4-%EC%A6%90%EA%B8%B8-%EC%88%98-%EC%9E%88%EB%8A%94-%ED%86%B5%EC%8B%A0%EC%82%AC%EB%8A%94-%EC%96%B4%EB%94%94%EC%9D%B8%EA%B0%80%EC%9A%94",
+     "domain": "phonesawa.co.kr",
+     "title": "1인 가구가 IPTV 채널을 가장 많이 즐길 수 있는 통신사는 어디인가요?"
+    }
+   ]
+  }
+ ]
+}

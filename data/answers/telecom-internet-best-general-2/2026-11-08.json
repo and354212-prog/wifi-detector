@@ -1,0 +1,494 @@
+{
+ "question": {
+  "slug": "telecom-internet-best-general-2",
+  "text": "기가 인터넷 속도 안정적인 곳 어디가 좋아?",
+  "status": "active",
+  "intent": "best"
+ },
+ "week_start": "2026-11-08",
+ "methodology_version": "4.2",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "weight": 0.18,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "name": "Gemini 3.6 Flash",
+   "weight": 0.15,
+   "web_search": true
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "weight": 0.24,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "name": "Microsoft Copilot",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "name": "Google AI Mode",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "weight": 0.09,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "weight": 0.07,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "weight": 0.21,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "한국에서 통신사 기준으로 보면 **KT**가 안정성 면에서 가장 많이 추천되고 있습니다. 다만 블로그 비교글이 대부분이라 수치는 출처마다 조금씩 다릅니다.\n\n- **KT:** 대칭형 회선 비율이 100%라는 점이 근거로 자주 언급됩니다. KT 100%, LG 96.2%, SK 88.5%로 집계한 자료가 있습니다. 다른 자료도 지방 중소도시에서도 품질 저하가 적다는 평가를 전합니다.\n- **LG U+:** 대칭형 비율이 KT 다음으로 높은 편이고, 가격 대비 만족도가 괜찮다는 평가가 있습니다.\n- **SK브로드밴드:** IPTV 결합 시 만족도가 높다는 평가가 있고, 최신 아파트나 오피스텔에서 품질이 좋아지는 추세라고 합니다.\n\n**참고할 점**\n- 실측 속도 차이는 크지 않습니다. 한 블로그는 1기가 기준 실제 평균 속도를 KT 약 979Mbps, SK 약 965Mbps, LG 약 945Mbps로 제시했습니다. 출처마다 수치가 다릅니다.\n- 체감 안정성은 속도보다 회선 방식이 더 중요할 수 있습니다. 대칭형인지 확인하세요. 업로드 속도가 중요한 게임이나 화상회의에 특히 중요합니다.\n- 공유기 위치와 성능도 체감에 큰 영향을 줍니다.\n- 실제 아파트나 건물에서 어떤 회선이 들어오는지는 통신사 사이트나 고객센터에서 주소로 조회해보는 게 가장 정확합니다.\n\n더 정확히 추천하려면 **지역(아파트/단독/오피스텔 등)과 주로 쓰는 용도(게임, 재택근무, 영상 시청 등)**를 알려주세요. 특정 지역이라면 그 지역 회선 상황에 맞춰 다시 찾아볼 수도 있습니다.",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 2
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://rentre.kr/story/%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%9D%B8%ED%84%B0%EB%84%B7-2025%EB%85%84-%EB%B9%84%EA%B5%90-%EC%88%9C%EC%9C%84-%ED%98%84%EB%AA%85%ED%95%9C-%EC%84%A0%ED%83%9D/telecom-internet-2025-comparison-ranking-smart-choice",
+     "domain": "rentre.kr",
+     "title": "KT SK LG 통신사 인터넷 순위 비교, 2026년에는 어디가 최고일까?"
+    },
+    {
+     "url": "https://dait.soomum.com/%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%86%8D%EB%8F%84-%EC%88%9C%EC%9C%84-2026-ftth-%ED%95%B4%EC%99%B8%EB%A7%9D/",
+     "domain": "dait.soomum.com",
+     "title": "통신사 인터넷 속도 순위 2026 FTTH 해외망"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "status": "ok",
+   "response_text": "속도가 일정하고 끊김 없는 **안정적인 기가 인터넷**을 가장 최우선으로 고려하신다면 **KT(케이티)**가 가장 유리합니다. \n\n주거 형태(아파트, 빌라, 단독주택)와 통신사별 특성에 맞춰 선택하는 기준을 정리해 드립니다.\n\n---\n\n### 1. 통신사별 인터넷 품질 비교\n\n#### **① KT (품질 및 안정성 1위)**\n* **장점**: \n  * 전국 **대칭형 인터넷(FTTH 광케이블) 보급률이 99% 이상**으로 독보적입니다. (빌라, 시골, 구형 주택에서도 안정적)\n  * 해외 서버 접속 품질(해외망)과 핑(Latency/지연시간) 관리 능력이 가장 뛰어납니다.\n* **추천**: **온라인/해외 게임(스팀, 스위치, 로스트아크 등) 사용자**, 고용량 업/다운로드 파일 전송이 많은 분, 빌라나 주택 거주자.\n\n#### **② LG U+ (콘텐츠 및 2위급 품질)**\n* **장점**: \n  * 대칭형 광케이블 보급률이 KT 수준으로 대폭 개선되었습니다 (약 95~96% 이상).\n  * IPTV 콘텐츠(넷플릭스, 디즈니+, 아이들나라 등) 연결성이 우수하며 와이파이 공유기 성능/지원 혜택이 좋습니다.\n* **추천**: LG 모바일(또는 알뜰폰) 이용자, IPTV 및 OTT 시청 위주 가구.\n\n#### **③ SK 브로드밴드 (결합 할인 및 가성비 1위)**\n* **장점**: \n  * SKT 휴대폰 모바일 결합 할인 폭이 통신사 중 가장 큽니다.\n* **단점**: \n  * 신축 아파트가 아닌 일반 빌라나 구형 주택의 경우 **비대칭형 인터넷(HFC/동축케이블)** 비율이 타사 대비 살짝 높은 편입니다.\n  * 해외망 서버 품질이 KT에 비해 다소 아쉽다는 평가가 많습니다.\n* **추천**: SKT 휴대폰을 온가족이 사용 중이라 요금 절감이 최우선인 가구 (단, 신축 아파트나 대칭형 선로 설치 지역 권장).\n\n---\n\n### 2. 기가 인터넷 가입 전 필수 체크리스트\n\n1. **'대칭형(FTTH)' 회선 여부 확인 (가장 중요)**\n   * 다운로드 속도와 업로드 속도가 동일하게 나오는 것을 **대칭형**이라 부릅니다.\n   * 비대칭형은 업로드 속도가 현저히 떨어지거나 핑 폭주(끊김 현상)가 발생할 수 있습니다.\n   * **아파트**는 SK, KT, LG 3사 모두 광케이블(대칭형)인 경우가 많으나, **빌라/단독주택**은 반드시 해당 통신사에 사전 조회 후 \"우리 집이 대칭형 광케이블로 들어오는지\" 확인 후 가입하세요.\n\n2. **속도 선택: 500Mbps vs 1Gbps**\n   * 일반 가정용으로는 **500Mbps (반기가)** 제품이 가장 가성비가 뛰어납니다. \n   * 대용량 파일(100GB 이상)을 매일 다운로드하는 헤비 유저가 아니라면, 500Mbps와 1Gbps의 실제 체감 차이는 크지 않으면서 요금은 절약할 수 있습니다.\n\n3. **휴대폰 결합 할인 확인**\n   * 본인 및 가족이 사용하는 **휴대폰 통신사**와 인터넷 통신사를 맞추면 매월 상당한 금액(월 몇 천 원~몇 만 원)의 결합 할인을 받을 수 있습니다.\n   * 아파트 거주 등으로 3사 품질이 동일하게 대칭형으로 지원된다면, **가족 모바일 결합 할인이 가장 큰 통신사**로 가는 것도 좋은 선택입니다.\n\n---\n\n### 💡 요약 및 추천\n\n* **인터넷 속도·품질·지연시간 안정성이 최우선이다** ➡️ **KT 500M or 1G**\n* **IPTV/OTT 시청이 많고 무난한 속도를 원한다** ➡️ **LG U+** (모바일 결합 시)\n* **가족들 휴대폰이 SKT라서 결합 할인을 최대로 받고 싶다** ➡️ **SKB** (단, 가입 시 대칭형 가능 여부 필수 조회)",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 2
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://joininternet.co.kr/2025%EB%85%84-sk-kt-lg-%EC%9D%B8%ED%84%B0%EB%84%B7-%EB%B9%84%EA%B5%90-%EC%96%B4%EB%96%A4-%ED%86%B5%EC%8B%A0%EC%82%AC%EA%B0%80-%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EC%9D%84%EA%B9%8C/",
+     "domain": "joininternet.co.kr",
+     "title": "joininternet.co.kr"
+    },
+    {
+     "url": "https://miso.kr/blog/%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%B6%94%EC%B2%9C",
+     "domain": "miso.kr",
+     "title": "miso.kr"
+    },
+    {
+     "url": "https://kjy1324.tistory.com/36",
+     "domain": "kjy1324.tistory.com",
+     "title": "tistory.com"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EB%8C%80%EC%B9%AD%ED%98%95_%EC%9D%B8%ED%84%B0%EB%84%B7,_%EC%A1%B0%ED%9A%8C%EB%8A%94_%ED%95%84%EC%88%98%EC%9D%BC%EA%B9%8C-41916",
+     "domain": "ajd.co.kr",
+     "title": "ajd.co.kr"
+    },
+    {
+     "url": "https://www.phoneb.co.kr/blog/%EB%8C%80%EC%B9%AD%ED%98%95-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%99%9C-%EC%A4%91%EC%9A%94%ED%95%A0%EA%B9%8C-%EB%B9%84%EB%8C%80%EC%B9%AD%ED%98%95%EA%B3%BC-%EC%B0%A8%EC%9D%B4-%ED%99%95%EC%9D%B8-%EB%B0%A9/",
+     "domain": "phoneb.co.kr",
+     "title": "phoneb.co.kr"
+    },
+    {
+     "url": "https://www.bohumpixel.com/post/lg%EB%8C%80%EC%B9%AD%ED%98%95%EC%9D%B8%ED%84%B0%EB%84%B7%EC%A1%B0%ED%9A%8C",
+     "domain": "bohumpixel.com",
+     "title": "bohumpixel.com"
+    },
+    {
+     "url": "https://tel25.co.kr/column/view.html?id=27",
+     "domain": "tel25.co.kr",
+     "title": "tel25.co.kr"
+    },
+    {
+     "url": "https://www.100mb.kr/bbs/board.php?bo_table=customer&wr_id=586178",
+     "domain": "100mb.kr",
+     "title": "100mb.kr"
+    },
+    {
+     "url": "https://helloox.tistory.com/entry/%EB%8C%80%EC%B9%AD%ED%98%95-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0",
+     "domain": "helloox.tistory.com",
+     "title": "tistory.com"
+    },
+    {
+     "url": "https://www.moyoplan.com/tips/%EC%9D%B8%ED%84%B0%EB%84%B7-%EA%B0%80%EC%9E%85/internet-ftth",
+     "domain": "moyoplan.com",
+     "title": "moyoplan.com"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/SK_KT_LG_%EA%B8%B0%EA%B0%80_%EC%9D%B8%ED%84%B0%EB%84%B7,_%EB%8F%88%EC%9D%B4_%EC%8D%A9%EC%96%B4_%EB%84%98%EC%B9%98%EB%8A%94_%EB%B6%84%EB%93%A4%EB%A7%8C_%EA%B0%80%EC%9E%85%ED%95%98%EC%84%B8%EC%9A%94.%EC%86%8D%EB%8F%84,_%EC%84%A4%EC%B9%98%EA%B0%80%EB%8A%A5%EC%A7%80%EC%97%AD,_QoS_100%EB%A9%94%EA%B0%80_%EC%A0%9C%ED%95%9C-30490",
+     "domain": "ajd.co.kr",
+     "title": "ajd.co.kr"
+    }
+   ]
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "**통신사 기준이면 주소지마다 달라서 한 곳을 무조건 추천하긴 어려워요.** 같은 동네에서도 건물에 들어오는 망이 다를 수 있거든요.\n\n우선 **KT·SK브로드밴드·LG유플러스 중 그 건물에 ‘대칭형 광랜(FTTH)’으로 기가 설치가 되는 곳**을 고르는 게 중요해요. 일반적인 평판만 보고 고르기보다는 설치 가능 여부와 건물 이웃들의 실제 후기를 확인하는 편이 낫습니다. 2025년 고객만족도 조사에선 SK브로드밴드가 79점, KT와 LG유플러스가 78점이었지만, 이건 만족도 조사라 **속도 안정성의 직접 비교 결과는 아니에요.** ([ncsi.or.kr](https://www.ncsi.or.kr/_upload/news/941157264610230.pdf?utm_source=openai))\n\n지역이나 아파트명(동·호수 말고) 알려주시면, 어느 통신사를 먼저 알아볼지 같이 좁혀드릴게요.",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.ncsi.or.kr/_upload/news/941157264610230.pdf",
+     "domain": "ncsi.or.kr",
+     "title": "2025D 04Ô 29| ¤l©"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "status": "ok",
+   "response_text": "## 📌 핵심 결론\n\n- **KT가 가장 빠른 실제 속도(978.92Mbps)**를 기록하며 2 ,\n\n- **대칭형 회선 비율 100%**로 업·다운로드 안정성이 가장 높습니다 2 .\n\n- SK·LG도 기가 상품을 제공하지만 대칭형 비율과 실제 속도에서 KT보다 낮습니다.\n\n## ⚡ 통신사별 실제 속도 비교 (1기가 기준)\n\n모든 출처에서 KT가 가장 빠른 평균 속도를 기록합니다.\n\nKT | 978.92Mbps | 2\n\nSK | 965.46Mbps | 2\n\nLG | 944.72Mbps | 2\n\nKT가 가장 높은 수치를 기록하며, 체감 속도·다운로드 안정성에서 우위입니다.\n\n## 🔒 안정성 핵심: 대칭형 회선 비율\n\n대칭형은 업·다운로드 속도가 일정하고 끊김이 적어 안정성의 핵심입니다.\n\nKT | 100% | 업·다운로드 모두 안정적 2\n\nLG | 95% | 대부분 안정적이나 일부 지역 비대칭 존재 2\n\nSK | 84.8% | 지역에 따라 비대칭 가능성 높음 2\n\n안정성 최우선이라면 KT가 가장 안전한 선택입니다.\n\n## 💰 요금은 3사 모두 동일\n\n인터넷 단독 기준 요금은 동일합니다 +1 .\n\n100M | 22,000원 | 22,000원 | 22,000원\n\n500M | 33,000원 | 33,000원 | 33,000원\n\n1G | 38,500원 | 38,500원 | 38,500원\n\n따라서 요금이 아닌 품질·안정성 기준으로 선택하는 것이 합리적입니다.\n\n## 🏠 설치 가능 여부는 주소별로 다름\n\n같은 동네라도 건물 배선에 따라 기가 설치 가능 여부가 달라집니다 .\n\n- KT·SK·LG 공식 사이트에서 주소 입력 후 기가 가능 여부 확인\n\n- 고객센터에서도 주소로 조회 가능\n\n- 전산상 가능이라도 실제 설치 시 불가가 나올 수 있어 최종 확인은 기사 방문 시 결정됨 1\n\n## ✅ 목적별 추천\n\n- 최고 안정성·게임·대용량 작업 → KT\n\n  - 가장 빠른 속도\n\n  - 100% 대칭형\n\n- 현금 사은품·결합 혜택 중시 → SK 1\n\n- 인터넷 단독 가입 + 공유기 무료 임대 → LG 1\n\n## ❓ 다음에 확인하면 좋은 질문\n\n기가 인터넷을 어디에 설치할 계획인가요? 주소 기반으로 KT·SK·LG 중 실제로 기가가 가능한 곳을 바로 확인해 드릴 수 있어요.",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://homelan.tistory.com/entry/KT-SKB-LGU-%EA%B8%B0%EA%B0%80%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%99%84%EC%A0%84-%EB%B9%84%EA%B5%90-%EC%86%8D%EB%8F%84%C2%B7%ED%92%88%EC%A7%88%C2%B7%ED%98%9C%ED%83%9D-%EC%B0%A8%EC%9D%B4%EB%8A%94#:~:text=KT%EB%8A%94%20%EC%95%88%EC%A0%95%EC%A0%81%EC%9D%B8%20%ED%92%88%EC%A7%88%EB%A1%9C%20%EC%9C%A0%EB%AA%85%ED%95%B4%2C%20%EA%B8%B0%EC%97%85%EC%9D%B4%EB%82%98%20%EC%98%A4%ED%94%BC%EC%8A%A4%ED%85%94%2C%20%EC%83%81%EA%B0%80%EC%97%90%EC%84%9C%EB%8F%84%20%EC%84%A0%ED%98%B8%EB%8F%84%EA%B0%80,%EA%B8%B0%EC%A4%80%EC%9C%BC%EB%A1%9C%204%EB%A7%8C%20%EC%9B%90%EB%8C%80%EB%B6%80%ED%84%B0%20%EC%8B%9C%EC%9E%91%ED%95%98%EC%A7%80%EB%A7%8C%2C%20%EA%B2%B0%ED%95%A9%ED%95%A0%EC%9D%B8%20%EC%97%AC%EB%B6%80%EC%97%90%20%EB%94%B0%EB%9D%BC%20%EB%8B%AC%EB%9D%BC%EC%A7%91%EB%8B%88%EB%8B%A4.",
+     "domain": "homelan.tistory.com",
+     "title": "KT SKB LGU+ 기가인터넷 완전 비교, 속도·품질·혜택 차이는?"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%96%B4%EB%94%94%EA%B0%80_%EC%A2%8B%EC%A7%80_2025%EB%85%84_%EC%B5%9C%EC%8B%A0_%EC%A0%95%EB%B3%B4%EB%A1%9C_%EC%88%9C%EC%9C%84_%EB%B9%84%EA%B5%90%ED%95%B4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94.-33805",
+     "domain": "ajd.co.kr",
+     "title": "통신사 인터넷 어디가 좋을까? 최신 정보로 순위 비교해드릴게요."
+    },
+    {
+     "url": "https://internet.dallago.me/Article/Knowledge/giga-internet-speed-price-guide",
+     "domain": "internet.dallago.me",
+     "title": "기가인터넷 속도 및 요금 완벽 가이드 — 통신사별 비교"
+    },
+    {
+     "url": "https://rentre.kr/story/%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%88%9C%EC%9C%84-%EB%B9%84%EA%B5%90-%EC%B6%94%EC%B2%9C/telecom-internet-ranking-comparison-recommendation",
+     "domain": "rentre.kr",
+     "title": "통신사 인터넷 어디가 좋을지 모르겠다면 클릭! 2026년 최신 순위 비교 가이드 | 렌트리 스토리"
+    },
+    {
+     "url": "https://mangi.kr/guide/giga-coverage",
+     "domain": "mangi.kr",
+     "title": "우리 집에 기가 인터넷 되는지 확인하는 법 (2026) | 인터넷만기"
+    },
+    {
+     "url": "https://examo.co.kr/%EA%B8%B0%EA%B0%80%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%86%8D%EB%8F%84-%EB%B9%84%EA%B5%90-%EC%8B%A4%EC%A0%9C-%EC%B2%B4%EA%B0%90%EC%9D%80/",
+     "domain": "examo.co.kr",
+     "title": "기가인터넷 속도 비교, 실제 체감은? - SpeedLink"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "status": "ok",
+   "response_text": "기가 인터넷 속도와 안정성 면에서는 KT가 단연 압도적인 원탑입니다. [0]\n\n통신 3사의 기가\\(1G\\) 인터넷 핵심 지표를 비교해 드리면 다음과 같습니다.\n\n### 통신사별 1G 인터넷 비교 \\(2026년 최신 기준\\)\n\n| 구분 | KT | SK텔레콤 | LG유플러스 |\n| --- | --- | --- | --- |\n| 1G 평균 속도 | 978.92 Mbps | 965.46 Mbps | 944.72 Mbps |\n| 대칭형 회선 비율 | 100% \\(비대칭 0%\\) | 약 84.8% | 약 95% |\n| 핵심 장점 | 가장 안정적인 핑\\(Ping\\)과 속도 | 사은품 혜택 및 결합 할인 | 가입 혜택 및 와이파이 기본 제공 |\n\n### 선택 가이드 요약\n\n- 속도 · 안정성이 최우선이다 \\(온라인 게임, 스트리밍, 재택근무 등\\) [0] [1] [2]\n  - KT 추천: 전국 어디서든 100% 대칭형 인터넷을 보장하며, 업/다운로드 속도 편차가 가장 적고 핑\\(지연 시간\\)이 낮습니다. [0] [1] [2]\n- 사은품이나 휴대폰 결합 혜택을 챙기고 싶다 [1] [2] [3]\n  - SKT 또는 LGU\\+ 고려: 속도 면에서 KT보다 미세하게 낮거나 비대칭 비율이 일부 존재할 수 있으나, 현재 사용 중인 휴대폰 통신사 결합 여부에 따라 요금 절감 폭이나 현금 사은품 조건이 유리해질 수 있습니다.\n  - 팁: 가입 전 반드시 우리 집 주소에 대칭형 인터넷이 들어오는지 기사님 방문 전회 또는 조회로 확인하셔야 합니다. \\([렌트리 스토리 비교 가이드](https://rentre.kr/story/%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%88%9C%EC%9C%84-%EB%B9%84%EA%B5%90-%EC%B6%94%EC%B2%9C/telecom-internet-ranking-comparison-recommendation) 참고\\) [1] [2] [3]\n\n현재 사용 중이신 휴대폰 통신사가 어디인지 알려주시면, 결합 했을 때 가장 요금이 저렴해지는 통신사를 짚어드릴 수 있습니다.\n\n\n### References\n\n[0] [통신사 인터넷 어디가 좋을까? 최신 정보로 순위 비교해드릴게요.](https://www.google.com/goto?url=CAES_gIBxCJF1-NWeKQybtMwAh4095lcn5MpledLtnWiWyDg0xeXAwWJadOhqWAWY8X9T_NnnVrMUaf2zFutkN57Djn5RFAlX5RkNUrxmglRFjdvDE_lx3iXD0fFE8hY3QyqSRBqr6X94dGu6rtap8n9-vj5IRkuOUM0gl7k8m9xiCVSn3-ReFy8ssdo2YMKuZv74XhxIiHk7c2h89vm4MilHx0OxIzXQvr_cQJ6BCDkHK9t1tg3jiiRMHApSbEle3tUCmaqCLBKMZkp4SWRSG7owpzCQCV0QPSj5IUEd_y8YjRBYGdu0CgoV3CfbuuVVCrq5-PkZ9er37uEYIvqByCpUL10BCvjceJOz47jq8KYcRMdozTd2BJ6OEJhZbfv0J5AFs4vrMFVP_tGlMjbAFtGz1fUTJ45aK-u5ztHJwHCttmyYQkNUZMpQ8SRlHXmR__fyNiqI1JQX1ILNEDG4c08odTCId2qjbhMXxoCOf5p9kA1SSv_IpKS5676Hdx87zfQ) — KT가 통신3사 중 인터넷 속도가 가장 대칭형 인터넷 비율 100%로 안정적입니다\\! 2. 통신사 인터넷 요금 비교. 통신사별 요금제 비교.\n\n[1] [통신사 인터넷 어디가 좋을지 모르겠다면 클릭\\! 2026년 최신 순위 비교 가이드 \\| 렌트리 스토리](https://www.google.com/goto?url=CAES-QEBxCJF108FIA5lBAg95rPOiC3rRG2kEphDRXzrIH82s6RXQ5ZbF9LNVj9di5DO9wYAbmCks_pSMDDSQPyZMBqq-wPDduvMhHrPurxognk5DBwN99pNUimChGPE_srrG73xKh_9wwGW-ha9zKJSa1JaAlnpbH5V13RfkhGH4XyhNc4RoprCRrpCBuP4LTkP7pimDIzBUY1siCqgQdtskRH9hbqErM5F_8C3Zhm-uepONllod9jOKiaGmlAhH0I807Nw9760b4I7Xpa_rWnIXI7DnLDmKWJCGNcXNoyvxNyOPM7sfvjtmbkxIpTYjDaxUmAl6Ar9YPK7sSk) — SK·KT·LG 인터넷 비교 속도\\(1G 평균\\): KT 978.92Mbps, SK 965.46Mbps, LG 944.72Mbps 대칭형 비율: KT 100%, LG 95%, SK 84.8% 월요금\\(단독\\): 100M 22,000원\n\n[2] [SK KT LG 인터넷 차이, 요금 같은데 뭐가 다를까? \\(2026년 기준\\)](https://www.google.com/goto?url=CAESigEBxCJF1x56JRgpuZZX6L60gUzp6ZqokQDtwCMBVNkVAjUSkgvkjlnU50xicGurD6auNPnInbT5Pj8QoztiyA59ORNMmD-xZkncEa5p1cj8jc6rtEYObfR9GoHVkEN10SNYxL6sYwfh0lYlFb8Q9wKXWM2t1_Qf4PNmHur_jmYHDotRY3i85aSoB5o) — KT — 대칭형 100% 대칭형 6,124,434회선 / 비대칭형 0회선. SK — 대칭형 84.8% 품질은 어디가 좋을까? KT — 61.6점\n\n[3] [인터넷 통신사 추천 2026, SK·KT·LG U\\+ 어떤 기준으로 고르나 \\- 폰사와](https://www.google.com/goto?url=CAES6AIBxCJF15h43yDWaoZB6QCa7hJqj_F7G8qdvts22TQYUFDrXzEV18qCCwMfP3jqxObl-YZhlJxcOPmT4TbC07uGqz0PcViOdd686cC2k9XnmoMeTHFen_tJCIcQNdonAPAdOMM73zH0k_7sQK8atAH5mczDvYXPWaTFfaH40SjV6_eRmGxR2aPrvTXp87A7vjyiE-Sb-jgw8pYJjzrjDEkUisLSX4w93YHU3EcmACsnyIaFaJfsC3w9uT74Orw9xcQXnrvGt2fKGf7wj8hPAYIlkrn4jW9QtGdQbySqO87mys4sEcKQ6XyHdbynQvnhLLdZmjY7Sk257HJwjWeJzz6QA4ZGkM-tgaB7pdzLQh7C9miP96HxQPXjmjRJMdhihkgmSqYSLHBAwGU1_fbc0USs_m4ko9u4wtCdm-uKuAY3-r4cADuG95LCPNy8loRLWtadaIHq1Jv63Q_1dG5DuEkqkteloL2ONJQ) — 인터넷 통신사 추천 2026은 SK·KT·LG U\\+ 3사 중 속도\\(100M·500M·1G\\)와 약정 조건, 결합할인, 현금 사은품을 같은 기준으로 비교해 고르는 것이 핵심입니다.\n\n[4] [인터넷 통신사 추천 2026, SK·KT·LG U\\+ 무엇으로 정하나 \\- 폰사와](https://www.google.com/goto?url=CAES1QIBxCJF1yTEKLU4RpP2xiqJaTHVswwPyHEFX6OxhllGRJSw6PDUS4l7gULQ1UHW6A6qhMFzlMWEytOBNA2FbgKzpRnjhxICue-7AWRp2N3xBpNlQl2ZmWX4ZyonYDkxzI86E1EocdziILt5fFaVM-kKB-6ic5y72zHA2KX0SX0Ktzhky6o2YtMwSSMRKSFnRxguthCi6lZncW4yXr3xIzWabXUHf5P5v9N3uEc2k6TVGgyqSceUpNn6fWf5NwYZecNBaSiK1uxMji_yK8VIGn45dnMd_j7nLyVE6gLHcfu2UKzExEdiWtDSO3RE-6TzjgUg06lCCmxFXPlSKosNKe5h253JMMiZak3gMxCUYXiApxBIoppEryaKNH1uSyG-doeBL-7gw700QV2UuN3bk4GyHMKkvIQmaItmIMpWG-0tRYQIAdtfNU6_ADG_2e089gWXKS_8HA) — 인터넷 통신사 추천 2026, SK·KT·LG U\\+ 무엇으로 정하나. 인터넷 정보게시판 담당자 · 폰사와 인터넷 가격 부서작성 2026년 11월 4일. 2026년 인터넷 통신사 추천은 단독 요금과 현금 사은품, 약정 조건을 함께 비교해 정합니다. 폰사와 비교 페이지에서 SK텔레콤·KT·LG유...",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "77de7f04-b21a-4100-ba97-08eb11e33fc2",
+     "slug": "sk텔레콤",
+     "name": "SK텔레콤",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%22%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%96%B4%EB%94%94%EA%B0%80_%EC%A2%8B%EC%A7%80%22_%EC%A7%81%EC%A0%91_%EB%B9%84%EA%B5%90%ED%95%98%EA%B3%A0_%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94SK_KT_LG_%EC%B6%94%EC%B2%9C,_%EC%86%8D%EB%8F%84-33805",
+     "domain": "ajd.co.kr",
+     "title": "통신사 인터넷 어디가 좋을까? 최신 정보로 순위 비교해드릴게요."
+    },
+    {
+     "url": "https://rentre.kr/story/%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%88%9C%EC%9C%84-%EB%B9%84%EA%B5%90-%EC%B6%94%EC%B2%9C/telecom-internet-ranking-comparison-recommendation",
+     "domain": "rentre.kr",
+     "title": "통신사 인터넷 어디가 좋을지 모르겠다면 클릭! 2026년 최신 순위 비교 가이드 | 렌트리 스토리"
+    },
+    {
+     "url": "https://telenation.co.kr/article/%EC%A0%95%EB%B3%B4%EB%A7%88%EB%8B%B9/2/3294/",
+     "domain": "telenation.co.kr",
+     "title": "SK KT LG 인터넷 차이, 요금 같은데 뭐가 다를까? (2026년 기준)"
+    },
+    {
+     "url": "https://www.phonesawa.co.kr/board/internet/%EC%9D%B8%ED%84%B0%EB%84%B7-%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%B6%94%EC%B2%9C-2026-SK%C2%B7KT%C2%B7LG-U-%EC%96%B4%EB%96%A4-%EA%B8%B0%EC%A4%80%EC%9C%BC%EB%A1%9C-%EA%B3%A0%EB%A5%B4%EB%82%98-41113?srsltid=AYCX9vLa6HIz5HIpAjBO50pBVdClJcOMGLUjAw0IWJ863DAf4980N1ea",
+     "domain": "phonesawa.co.kr",
+     "title": "인터넷 통신사 추천 2026, SK·KT·LG U+ 어떤 기준으로 고르나 - 폰사와"
+    },
+    {
+     "url": "https://www.phonesawa.co.kr/board/internet/%EC%9D%B8%ED%84%B0%EB%84%B7-%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%B6%94%EC%B2%9C-2026-SK%C2%B7KT%C2%B7LG-U-%EB%AC%B4%EC%97%87%EC%9C%BC%EB%A1%9C-%EC%A0%95%ED%95%98%EB%82%98-42425?srsltid=AYCX9vIjfCGnLARS4mB2AUaXLzwJjWFLJqk6wk4ZsJBThcFwDqlO6SuA",
+     "domain": "phonesawa.co.kr",
+     "title": "인터넷 통신사 추천 2026, SK·KT·LG U+ 무엇으로 정하나 - 폰사와"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "status": "ok",
+   "response_text": "기가 인터넷의 속도와 안정성을 최우선으로 고려하신다면 가장 추천해 드리는 통신사는 KT입니다.\n\n인터넷 속도의 안정성은 다운로드와 업로드 속도가 동일하게 유지되는 ‘대칭형 망(FTTH)’의 비율이 결정하는데, 통신 3사 중 전국 어디서나 이 대칭형 망을 100% 제공하는 곳은 KT가 유일하기 때문입니다.\n\n통신사별 실제 속도와 안정성의 특징을 비교해 드리니 선택에 참고해 보세요.\n\n## 📊 통신 3사 기가(1Gbps) 인터넷 핵심 비교\n\n구분 | KT 🌐 | SK브로드밴드 🔴 | LG유플러스 🟣\n\n실제 평균 속도 | 약 978.92 Mbps (가장 빠름) | 약 965.46 Mbps | 약 944.72 Mbps\n\n대칭형 망 비율 | 100% (전국 안정) | 약 84.8% (지방/빌라 취약) | 약 95% (일부 주택 취약)\n\n해외 서버 지연 | 매우 낮음 (해외망 직결) | 보통 | 보통\n\n인터넷 단독 요금 | 월 38,500원 | 월 38,500원 | 월 38,500원\n\n주요 추천 대상 | 고사양 게임, 재택근무, 주택 거주 | SK 폰 결합 할인 희망자 | 와이파이 기본 제공 희망자\n\n## 1. 왜 안정성은 KT가 좋을까?\n\n- 100% 대칭형 광케이블: 비대칭형 망은 전기 신호를 사용하여 외부 자극이나 날씨에 취약하고, 업로드 속도가 다운로드의 10분의 1 수준으로 떨어져 끊김 현상이 발생합니다. KT 인터넷 상품은 주택, 빌라, 시골 등 전국 대부분 지역에 100% 대칭형 광케이블을 지원하여 고도의 안정성을 보여줍니다.\n\n- 해외 서버 안정성: 해외 자체 해저광케이블을 가장 많이 보유하고 있어 유튜브, 넷플릭스 등 해외 스트리밍이나 해외 게임 서버(스팀, 플레이스테이션 등)를 이용할 때 지연 시간(Ping)이 가장 낮고 안정적입니다.\n\n## 2. SK와 LG는 어떤가요?\n\n- SK브로드밴드: 대칭형 망 비율이 가장 낮아 아파트가 아닌 일반 주택이나 구형 빌라에서는 속도 저하나 끊김이 발생할 확률이 비교적 높습니다. 하지만 가족 중에 SK 스마트폰 사용자가 많다면 결합 할인 폭이 가장 크기 때문에, 가성비를 추구하는 아파트 거주자에게 유리합니다.\n\n- LG유플러스: 대칭형 비율은 약 95%로 준수한 편입니다. 기가 인터넷 가입 시 고성능 와이파이 공유기를 무상으로 대여해 주며, 넷플릭스나 디즈니+ 같은 OTT 연동 서비스가 직관적이고 편리하다는 장점이 있습니다.\n\n## 💡 실패 없는 가입 팁 (QoS 확인)\n\n기가 인터넷(1Gbps) 상품은 통신사 불문하고 하루 데이터 사용량이 150GB~300GB를 초과하면 당일 속도가 100Mbps로 제한되는 QoS(속도 제한) 조항이 있습니다. 만약 대용량 다운로드를 매일 하는 헤비 유저가 아니라, 일반적인 고화질 영상 시청 및 게임 목적이라면 굳이 비싼 1기가 상품보다는 가성비 좋은 500메가(반기가) 상품으로도 충분히 끊김 없는 속도를 누릴 수 있습니다.\n\n정확하게 비교해 드리기 위해 다음 정보를 알려주시면 최적의 선택을 도와드릴게요!\n\n- 인터넷을 설치할 곳이 아파트인가요, 아니면 빌라/단독주택인가요?\n\n- 현재 본인과 가족분들이 어느 통신사의 스마트폰을 쓰고 계시나요?\n\n- 주로 인터넷으로 어떤 작업(온라인 게임, 주식, 단순 영상 시청 등) 을 하시나요?",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%22%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%96%B4%EB%94%94%EA%B0%80_%EC%A2%8B%EC%A7%80%22_%EC%A7%81%EC%A0%91_%EB%B9%84%EA%B5%90%ED%95%98%EA%B3%A0_%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94SK_KT_LG_%EC%B6%94%EC%B2%9C,_%EC%86%8D%EB%8F%84-33805",
+     "domain": "ajd.co.kr",
+     "title": "통신사 인터넷 어디가 좋을까? 최신 정보로 순위 비교해드릴게요. - 아정당"
+    },
+    {
+     "url": "https://blog.3o3.co.kr/kt-vs-sk-vs-lg-inteones-tongsinsa-teugjinggwa-yogeum-bigyo/",
+     "domain": "blog.3o3.co.kr",
+     "title": "KT vs SKT vs LG 인터넷 통신사 비교 — 요금·사은품·특징 완벽 정리 - 삼쩜삼 블로그"
+    },
+    {
+     "url": "https://rentre.kr/story/%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%88%9C%EC%9C%84-%EB%B9%84%EA%B5%90-%EC%B6%94%EC%B2%9C/telecom-internet-ranking-comparison-recommendation",
+     "domain": "rentre.kr",
+     "title": "통신사 인터넷 어디가 좋을지 모르겠다면 클릭! 2026년 최신 순위 비교 가이드 | 렌트리 스토리"
+    },
+    {
+     "url": "https://www.clien.net/service/board/park/18438878",
+     "domain": "clien.net",
+     "title": "kt -> lg 기가인터넷간 갈아탄 소감 : 클리앙"
+    },
+    {
+     "url": "https://blog.naver.com/yzhyukk/224292232134?fromRss=true&trackingCode=rss",
+     "domain": "blog.naver.com",
+     "title": "2026 인터넷 요금제 비교 총정리 : 네이버 블로그"
+    },
+    {
+     "url": "https://www.megapass-skbroadband-powercomm.com/m/board.html?code=inter01_board1&board_cate=4&num1=999837&num2=00000&type=v&&s_id=&stext=&ssubject=&shname=&scontent=&sbrand=&sgid=&datekey=&branduid=&lock=N",
+     "domain": "megapass-skbroadband-powercomm.com",
+     "title": "비교원-KT·LG·SK 인터넷 차이, 통신사별 장단점 한 번에 정리"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/SK_KT_LG_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%86%8D%EB%8F%84_%EC%A0%9C%ED%95%9C,_%EB%8C%80%EB%A6%AC%EC%A0%90_%EC%A7%81%EC%9B%90%EB%93%A4%EC%9D%B4_%EC%A0%88%EB%8C%80_1%EA%B8%B0%EA%B0%80_%EA%B0%80%EC%9E%85_%EC%95%88%ED%95%98%EB%8A%94_%EC%9D%B4%EC%9C%A0%ED%95%B4%EA%B2%B0%EB%B0%A9%EB%B2%95,_%ED%92%80%EA%B8%B0-32979",
+     "domain": "ajd.co.kr",
+     "title": "SK KT LG 인터넷 속도 제한 이유, '이것' 때문입니다. 푸는 방법 알려드릴게요.(확인, 해제)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ig5w8cd6T20&t=19",
+     "domain": "youtube.com",
+     "title": "🫢 서울 살아도 잘 모르는 가볼만한 곳 10! 휴일에 혼자 걷기 정말 좋아요! | 대중교통 트레킹 여행"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "status": "ok",
+   "response_text": "여러 네이버 컴퓨터·통신 카페 이용자들의 경험을 종합하면, **안정성을 우선하면 KT**, 가족 휴대폰 결합 할인이 크면 **SK**, 단독 가입 혜택이나 영상 서비스 연계를 중시하면 **LG**가 적합해요. 지역별 품질 차이가 크므로 통신사보다 **대칭형 회선 설치 여부**를 먼저 확인하는 편이 좋습니다. [1, 2, 3, 4, 5]\n\n### 통신사별 속도 안정성 및 특징 비교\n\n| 통신사 | 이용자 평가에서 나타난 특징 | 선택할 때 살펴볼 점 |\n|---|---|---|\n| KT | 대칭형 회선 사례와 안정성에 관한 긍정 평가 | 상대적으로 높은 요금과 결합 조건 |\n| SK | 대칭형 사용 사례와 가족 휴대폰 결합의 가격 강점 | 일부 지역의 품질 편차 가능성 |\n| LG | 장애가 적었다는 사용 사례와 단독 가입 혜택 | 비대칭형 지원 여부와 설치 환경 |\n\n [1, 2, 3, 4, 6]\n\n특징은 같은 통신사라도 건물과 지역에 따라 달라질 수 있어요. 온라인 게시물의 업체별 전국 평균 자료는 검증된 공식 통계가 아니므로, 계약 전에는 해당 주소에서 받을 회선의 종류와 예상 속도를 직접 확인하는 것이 안전합니다. [1, 2, 7]\n\n### 대칭형 회선 비율과 설치 환경 확인\n\n- **대칭형 회선**은 다운로드와 업로드 속도가 비슷한 방식으로 소개되며, 비대칭형은 업로드 속도가 현저히 느릴 수 있다고 설명됩니다. [5]\n- 설치 전에는 **광섬유 기반 대칭형인지, 케이블テレビ방송용 선로인지, 전화선 기반인지**를 구분해 확인하는 편이 좋아요. 같은 통신사라도 지역에 따라 선로가 다를 수 있습니다. [7]\n- 상담 단계에서는 “우리 집 주소에 대칭형 광랜이 설치되는지”, “업로드 최고 속도는 얼마인지”를 구체적으로 물어보세요. 기존 사용자가 있다면 같은 건물에서 발생한 끊김이나 속도 저하 사례도 함께 확인하는 것이 도움이 됩니다. [1, 2, 5]\n\n### 결합 할인과 요금제 선택 가이드\n\n- **500메가급**은 영상 시청과 업무를 함께 사용하는 가정에서 균형 있는 선택으로 평가됐으며, 여러 기기의 동시 접속과 파일 전송에서도 체감 효과가 있었다는 사례가 있습니다. [3, 4, 8]\n- **1기가급**은 대용량 업로드와 다운로드, 여러 기기의 동시 사용이 많은 환경에 적합하지만, 일반적인 영상 시청과 업무 중심이라면 비용 대비 체감 차이가 작을 수 있어요. [3, 5]\n- 총비용은 인터넷 단독 요금만 보지 말고 **휴대폰 결합, 티비 상품, 공유기와 셋톱박스 임대료, 약정 조건**을 합쳐 비교해야 합니다. 사은품은 지급 조건과 약정 부담까지 함께 살피는 편이 좋아요. [9, 5]\n\n통신사를 결정하기 전에 현재 거주하시는 곳의 설치 환경을 먼저 파악하면 불필요한 요금 낭비를 막을 수 있어요.\n거주하시는 지역이나 건물 유형에 따른 대칭형 회선 설치 가능 여부를 확인하는 방법을 찾아드릴까요?\n\n[1] [요즘도 인터넷은 KT가 제일인가요?](https://cafe.naver.com/embestc/914680?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoiZW1iZXN0YyIsImFydGljbGVJZCI6OTE0NjgwLCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc1NzB9.knyVbtGLLsf6pkZcH9yYZArEZ51SLPRG8ILTVGlZRwo)\n[2] [요즘 LG U+인터넷 어떤가요](https://cafe.naver.com/embestc/934524?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoiZW1iZXN0YyIsImFydGljbGVJZCI6OTM0NTI0LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc1NzB9.1_xPlzWety1xBbXQWeII2qbD7-wBtOmvlcrJ14g77d4)\n[3] [인터넷 설치 비교 후 선택한 핵심 계기는?](https://cafe.naver.com/move79/6008883?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoibW92ZTc5IiwiYXJ0aWNsZUlkIjo2MDA4ODgzLCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDN9.m7XNTVbgHVRBtbqxH0tu8RxxT-WfFIlfJXvL_lbfXiE)\n[4] [SK LG KT 초고속인터넷 요금제 가입 팁 공유](https://cafe.naver.com/yy8191/11839?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoieXk4MTkxIiwiYXJ0aWNsZUlkIjoxMTgzOSwiY2FmZVR5cGUiOiJDQUZFX1VSTCIsImlzc3VlZEF0IjoxNzk0MTE1NDE3NzAzfQ.pmZafe8dbsPfPbJjDyW98ijo5GfjRXblmb9ZLnLq2A0)\n[5] [KT10기가인터넷, 속도만 보고 고르기 전에 월요금과 설치 품질을 같이 봐야 하는 이유](https://cafe.naver.com/trendmark/3705?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoidHJlbmRtYXJrIiwiYXJ0aWNsZUlkIjozNzA1LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDR9.PhIE9ecRC54cuB_m_IFGawpCAxWkQhTBnG8EBwh99sw)\n[6] [인터넷비교사이트 조건 선택한 후기!](https://cafe.naver.com/move79/6018234?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoibW92ZTc5IiwiYXJ0aWNsZUlkIjo2MDE4MjM0LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDR9.FbwJH5mFeyzF0OutvoqdVdbuhHkvkEMA0G_a5UhdDp0)\n[7] [[2026년] KT,SK,LG 인터넷 속도 비교가이드 (+ 디시 의견정리)](https://www.bohumpixel.com/post/3%EC%82%AC%EC%9D%B8%ED%84%B0%EB%84%B7%EC%86%8D%EB%8F%84%EB%B9%84%EA%B5%90)\n[8] [인터넷비교사이트 가입 시 이용 꿀팁 후기](https://cafe.naver.com/move79/6014797?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoibW92ZTc5IiwiYXJ0aWNsZUlkIjo2MDE0Nzk3LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDR9.LsALOUd3KoSY9dPgWXyPKdg1asujv2MGyE45wOnEUTU)\n[9] [KT기가인터넷 알아볼 때 사은품보다 속도와 설치 품질을 먼저 보는 이유](https://cafe.naver.com/trendmark/4263?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoidHJlbmRtYXJrIiwiYXJ0aWNsZUlkIjo0MjYzLCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDR9.BepUq6IDyoPztZkBNLJY1PLA46Lp7JFgisNZ3cuCGJM)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+     "slug": "kt",
+     "name": "KT",
+     "rank": 1
+    },
+    {
+     "id": "86b5fc92-d7ed-4097-80b9-62a1ccf978b2",
+     "slug": "sk브로드밴드",
+     "name": "SK브로드밴드",
+     "rank": 2
+    },
+    {
+     "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+     "slug": "lg-u",
+     "name": "LG유플러스",
+     "rank": 3
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://cafe.naver.com/embestc/914680?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoiZW1iZXN0YyIsImFydGljbGVJZCI6OTE0NjgwLCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc1NzB9.knyVbtGLLsf6pkZcH9yYZArEZ51SLPRG8ILTVGlZRwo",
+     "domain": "cafe.naver.com",
+     "title": "요즘도 인터넷은 KT가 제일인가요?"
+    },
+    {
+     "url": "https://cafe.naver.com/embestc/934524?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoiZW1iZXN0YyIsImFydGljbGVJZCI6OTM0NTI0LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc1NzB9.1_xPlzWety1xBbXQWeII2qbD7-wBtOmvlcrJ14g77d4",
+     "domain": "cafe.naver.com",
+     "title": "요즘 LG U+인터넷 어떤가요"
+    },
+    {
+     "url": "https://cafe.naver.com/move79/6008883?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoibW92ZTc5IiwiYXJ0aWNsZUlkIjo2MDA4ODgzLCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDN9.m7XNTVbgHVRBtbqxH0tu8RxxT-WfFIlfJXvL_lbfXiE",
+     "domain": "cafe.naver.com",
+     "title": "인터넷 설치 비교 후 선택한 핵심 계기는?"
+    },
+    {
+     "url": "https://cafe.naver.com/yy8191/11839?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoieXk4MTkxIiwiYXJ0aWNsZUlkIjoxMTgzOSwiY2FmZVR5cGUiOiJDQUZFX1VSTCIsImlzc3VlZEF0IjoxNzk0MTE1NDE3NzAzfQ.pmZafe8dbsPfPbJjDyW98ijo5GfjRXblmb9ZLnLq2A0",
+     "domain": "cafe.naver.com",
+     "title": "SK LG KT 초고속인터넷 요금제 가입 팁 공유"
+    },
+    {
+     "url": "https://cafe.naver.com/trendmark/3705?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoidHJlbmRtYXJrIiwiYXJ0aWNsZUlkIjozNzA1LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDR9.PhIE9ecRC54cuB_m_IFGawpCAxWkQhTBnG8EBwh99sw",
+     "domain": "cafe.naver.com",
+     "title": "KT10기가인터넷, 속도만 보고 고르기 전에 월요금과 설치 품질을 같이 봐야 하는 이유"
+    },
+    {
+     "url": "https://cafe.naver.com/move79/6018234?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoibW92ZTc5IiwiYXJ0aWNsZUlkIjo2MDE4MjM0LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDR9.FbwJH5mFeyzF0OutvoqdVdbuhHkvkEMA0G_a5UhdDp0",
+     "domain": "cafe.naver.com",
+     "title": "인터넷비교사이트 조건 선택한 후기!"
+    },
+    {
+     "url": "https://www.bohumpixel.com/post/3%EC%82%AC%EC%9D%B8%ED%84%B0%EB%84%B7%EC%86%8D%EB%8F%84%EB%B9%84%EA%B5%90",
+     "domain": "bohumpixel.com",
+     "title": "[2026년] KT,SK,LG 인터넷 속도 비교가이드 (+ 디시 의견정리)"
+    },
+    {
+     "url": "https://cafe.naver.com/move79/6014797?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoibW92ZTc5IiwiYXJ0aWNsZUlkIjo2MDE0Nzk3LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDR9.LsALOUd3KoSY9dPgWXyPKdg1asujv2MGyE45wOnEUTU",
+     "domain": "cafe.naver.com",
+     "title": "인터넷비교사이트 가입 시 이용 꿀팁 후기"
+    },
+    {
+     "url": "https://cafe.naver.com/trendmark/4263?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoidHJlbmRtYXJrIiwiYXJ0aWNsZUlkIjo0MjYzLCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTQxMTU0MTc3MDR9.BepUq6IDyoPztZkBNLJY1PLA46Lp7JFgisNZ3cuCGJM",
+     "domain": "cafe.naver.com",
+     "title": "KT기가인터넷 알아볼 때 사은품보다 속도와 설치 품질을 먼저 보는 이유"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "status": "ok",
+   "response_text": "안정적인 기가 인터넷 환경을 위해서는 회선 방식과 사용 환경을 고려하여 선택하는 것이 중요합니다.\n\n### 인터넷 속도 및 회선 안정성 비교[2] [9]\n| 구분 | 추천 환경 | 주요 특징 |\n|---|---|---|\n| 100메가 | 가벼운 웹서핑 및 스마트폰 영상 시청 | 1\\~2인 가구에 적합하며, 일상적인 사용에 무리 없음 |\n| 500메가 | 재택근무, 잦은 재택근무, 온라인 게임 유저 | 3\\~4인 가구에 적합하며, 4K 스트리밍 및 동시 사용에 무난함 |\n| 1기가 | 대용량 파일 업/다운로드, 1인 크리에이터 | 대용량 작업이나 다중 접속 환경에 유리하며, 가장 빠름 |\n\n### 안정적인 인터넷 환경을 위한 고려 사항\n* 회선 방식 중 대칭형(FTTH)은 업로드와 다운로드 속도가 동일하고 외부 간섭에 강해 안정적입니다.[9]\n* 인터넷 속도 체감은 회선 속도뿐만 아니라 공유기 성능, 랜선 규격, 와이파이 환경 등 여러 요소에 의해 결정됩니다.[3] [4]\n* 인터넷이 느리다고 느껴질 경우, 통신사에 문의하기 전에 유선 연결로 속도를 측정하고 공유기 재부팅 등을 통해 원인을 먼저 점검하는 것이 좋습니다.[3] [8]",
+   "entities": [],
+   "citations": [
+    {
+     "url": "https://fittoryz.com/internet-speed-test-sites/",
+     "domain": "fittoryz.com",
+     "title": "가입 없는 우리집 인터넷 속도 측정 사이트 추천, 비싼 요금제 제값하고 있을까?"
+    },
+    {
+     "url": "https://netpick.co.kr/internet-faq/speed",
+     "domain": "netpick.co.kr",
+     "title": "인터넷 속도·기가 자주 묻는 질문·요금·혜택"
+    },
+    {
+     "url": "https://blog.bworld.co.kr/2025/12/23/internet-speed-guide/",
+     "domain": "blog.bworld.co.kr",
+     "title": "우리집 인터넷 속도 측정부터 개선까지 한 번에 해결하기"
+    },
+    {
+     "url": "https://psdetector.co.kr/seo-board/%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0/%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%86%8D%EB%8F%84-%EC%B8%A1%EC%A0%95-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%B6%94%EC%B2%9C---%EC%A0%95%ED%99%95%ED%95%98%EA%B2%8C-%EC%9E%AC%EB%8A%94-%EB%B2%95%EA%B3%BC-%EA%B2%B0%EA%B3%BC-%ED%95%B4%EC%84%9D%EA%B9%8C%EC%A7%80",
+     "domain": "psdetector.co.kr",
+     "title": "인터넷 속도 측정 사이트 추천 - 정확하게 재는 법과 결과 해석까지"
+    },
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%ED%86%B5%EC%8B%A0%EC%82%AC_%EC%9D%B8%ED%84%B0%EB%84%B7_%EC%96%B4%EB%94%94%EA%B0%80_%EC%A2%8B%EC%9D%84%EA%B9%8C_%EC%B5%9C%EC%8B%A0_%EC%A0%95%EB%B3%B4%EB%A1%9C_%EC%88%9C%EC%9C%84_%EB%B9%84%EA%B5%90%ED%95%B4%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94.-33805",
+     "domain": "ajd.co.kr",
+     "title": "통신사 인터넷 어디가 좋을까? 최신 정보로 순위 비교해드릴게요."
+    }
+   ]
+  }
+ ]
+}

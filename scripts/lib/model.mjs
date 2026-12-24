@@ -12,8 +12,9 @@ const json = async (p) => JSON.parse(await readFile(p, 'utf8'));
 
 // 답변 원문에서 세는 것. 규칙은 찾은 것 페이지에 그대로 공개한다.
 export const RULES = [
-  { id: 'measure', label: '사기 전에 지금 속도를 재 보라는 말', re: /(속도\s*(를|부터)?\s*(먼저\s*)?(측정|재\s*보|확인해)|스피드\s*테스트|speed\s*test|벤치비)/i },
-  { id: 'device', label: '폰이나 노트북이 그 규격을 지원해야 한다는 말', re: /(스마트폰|휴대폰|노트북|단말기?|기기)[^.\n]{0,24}(지원(해야|하는지|하지|여부)|호환)|지원하는\s*(기기|단말)/ },
+  // 재 보라는 말: 집에서 신호나 속도를 직접 재 보라는 문장만 센다. 리뷰어의 시험이나 제조사 측정 조건, 요금제 속도 확인은 세지 않는다.
+  { id: 'measure', label: '집에서 속도나 신호를 직접 재 보라는 말', re: /(신호|속도|품질|음영\s*지역|커버리지)[^.\n]{0,12}(측정해|측정하고|재\s*보|테스트한\s*뒤|테스트해)|실제\s*측정값|(둘|설치할)\s*위치에서[^.\n]{0,24}(신호\s*세기|속도)[^.\n]{0,8}(확인|측정)|방마다[^.\n]{0,10}(측정|재\s*보)|스피드\s*테스트|speed\s*test|벤치비|fast\.com/i },
+  { id: 'device', label: '폰이나 노트북 같은 연결 기기의 규격과 호환 이야기', re: /(스마트폰|휴대폰|노트북|단말기?|기기)[^.\n]{0,24}(지원(해야|하는지|하지|여부)|호환)|지원하는\s*(기기|단말)/ },
   { id: 'place', label: '공유기 자리나 벽과 거리 이야기', re: /(설치\s*위치|공유기\s*위치|중앙에|가운데에|벽\s*(이|을|두께|개수|하나)|장애물|거리(가|에)\s*(멀|따라))/ },
   { id: 'cable', label: '랜선이나 포트 규격 이야기', re: /(랜선|랜\s*케이블|CAT\.?\s?5e?|CAT\.?\s?6|기가비트\s*포트|WAN\s*포트)/i },
   { id: 'plan', label: '가입한 인터넷 속도 이야기', re: /(인터넷\s*(요금제|상품|속도)|회선\s*속도|100\s*메가|500\s*메가|기가\s*인터넷|가입\s*속도)/ },
@@ -21,8 +22,8 @@ export const RULES = [
 
 // 제품군 이름으로 어림하는 분류. 제조사 페이지로 확인한 값이 own/specs.json 에 있으면 그쪽이 이긴다.
 export function guessKind(name) {
-  if (/deco|orbi|eero|velop|메시|mesh/i.test(name)) return 'mesh';
-  if (/\bRE\d|extender|익스텐더|증폭|확장기/i.test(name)) return 'extender';
+  if (/deco|orbi|eero|velop|zenwifi|nest\s*wifi|메시|mesh/i.test(name)) return 'mesh';
+  if (/\bRE\d|WA\d+RE|extender|익스텐더|증폭|확장기/i.test(name)) return 'extender';
   return 'router';
 }
 export function guessWifi(name) {
@@ -33,7 +34,9 @@ export function guessWifi(name) {
 }
 export const KIND_NAME = { router: '공유기', mesh: '메시', extender: '증폭기', isp: '인터넷 회사' };
 
-const clean = (t) => String(t || '').replace(/\[강조 표시 (시작|끝)\]/g, '').replace(/[*#>`_]+/g, '').replace(/\s+/g, ' ').trim();
+const clean = (t) => String(t || '').replace(/\[강조 표시 (시작|끝)\]/g, '').replace(/\[\d+(,\s*\d+)*\]/g, '').replace(/\(\[[^\]]*\]\([^)]*\)\)/g, '').replace(/[*#>`_]+/g, '').replace(/\s+/g, ' ').trim();
+// 맞은 자리 앞뒤로 조금만 잘라 보여 준다
+const around = (t, i, len, pad = 34) => `${i > pad ? '…' : ''}${clean(t.slice(Math.max(0, i - pad), i + len + pad)).replace(/\s*\[[^\]]*$/, '').trim()}…`;
 const excerpt = (t, n = 150) => { const c = clean(t); return c.length > n ? c.slice(0, n).replace(/\s\S*$/, '') + '…' : c; };
 
 export async function load(dir) {
@@ -80,6 +83,8 @@ export async function load(dir) {
   // 답변: 최신 주는 화면에, 모든 주는 세기에 쓴다
   const counts = Object.fromEntries(RULES.map((r) => [r.id, 0]));
   let total = 0, weeksSeen = new Set();
+  const MEASURE = RULES.find((r) => r.id === 'measure').re;
+  const perQ = new Map(), perModel = new Map(), hits = [];
   for (const q of Object.values(model.questions)) {
     const d = join(dir, 'answers', q.slug);
     if (!(await exists(d))) continue;
@@ -91,10 +96,16 @@ export async function load(dir) {
       for (const r of a.responses) {
         if (r.status !== 'ok' || !r.response_text) continue;
         const hit = RULES.filter((rule) => rule.re.test(r.response_text)).map((rule) => rule.id);
-        if (net) { total += 1; weeksSeen.add(a.week_start); for (const id of hit) counts[id] += 1; }
+        const who = a.models.find((x) => x.model_id === r.model_id)?.name || r.model_id;
+        if (net) {
+          total += 1; weeksSeen.add(a.week_start); for (const id of hit) counts[id] += 1;
+          const said = hit.includes('measure');
+          const pq = perQ.get(q.slug) || { slug: q.slug, text: q.text, total: 0, measure: 0 }; pq.total += 1; if (said) pq.measure += 1; perQ.set(q.slug, pq);
+          const pm = perModel.get(who) || { name: who, total: 0, measure: 0 }; pm.total += 1; if (said) pm.measure += 1; perModel.set(who, pm);
+          if (said) { const m = MEASURE.exec(r.response_text); hits.push({ week: a.week_start, slug: q.slug, text: q.text, model: who, excerpt: around(r.response_text, m.index, m[0].length) }); }
+        }
         if (a.week_start === model.week) {
-          const m = a.models.find((x) => x.model_id === r.model_id);
-          q.answers.push({ model: m?.name || r.model_id, id: r.model_id, picks: r.entities.slice().sort((x, y) => x.rank - y.rank).map((e) => ({ slug: e.slug, name: e.name })), excerpt: excerpt(r.response_text), cites: r.citations.length, hit });
+          q.answers.push({ model: who, id: r.model_id, picks: r.entities.slice().sort((x, y) => x.rank - y.rank).map((e) => ({ slug: e.slug, name: e.name })), excerpt: excerpt(r.response_text), cites: r.citations.length, hit });
         }
       }
     }
@@ -112,7 +123,11 @@ export async function load(dir) {
     });
     q.answered = q.answers.length;
   }
-  model.facts = { total, weeks: [...weeksSeen].sort(), counts, rules: RULES.map((r) => ({ id: r.id, label: r.label, pattern: r.re.source })) };
+  model.facts = {
+    total, weeks: [...weeksSeen].sort(), counts, rules: RULES.map((r) => ({ id: r.id, label: r.label, pattern: r.re.source })),
+    perQuestion: [...perQ.values()], perModel: [...perModel.values()].sort((a, b) => b.total - a.total),
+    hits: hits.sort((a, b) => (a.week < b.week ? 1 : -1)),
+  };
   return model;
 }
 

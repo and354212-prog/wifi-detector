@@ -1,0 +1,563 @@
+{
+ "question": {
+  "slug": "budget-friendly-wi-fi-routers-ko",
+  "text": "가성비 좋은 와이파이 공유기는?",
+  "status": "active",
+  "intent": null
+ },
+ "week_start": "2026-10-25",
+ "methodology_version": "4.0",
+ "models": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "weight": 0.18,
+   "web_search": true
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "name": "Gemini 3.6 Flash",
+   "weight": 0.15,
+   "web_search": true
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "weight": 0.24,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "name": "Microsoft Copilot",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "name": "Google AI Mode",
+   "weight": 0.03,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "weight": 0.09,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "weight": 0.07,
+   "web_search": true
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "weight": 0.21,
+   "web_search": true
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "status": "ok",
+   "response_text": "**결론:** 일반 가정이라면 **Wi-Fi 6 중급 모델**이 가성비가 가장 좋습니다. 2026년 기준 일반 가정용 공유기는 Wi-Fi 6 미드레인지가 가장 합리적이고, Wi-Fi 7은 대부분 과합니다.\n\n**용도별 추천**\n\n- **가성비 1순위: TP-Link Archer AX73 (5~10만 원대)**\n  20~30평 아파트에서 2.5기가 이더넷 없이도 기가 인터넷을 충분히 소화합니다. 앱으로 설정하기 편하다는 평가도 있습니다.\n\n- **국산 안정성 중시: ipTIME AX8004M (8~13만 원대)**\n  한글 UI가 직관적이어서 초보자가 설정하기 쉽고, AS 측면에서도 평이 좋습니다. 가격은 8~13만 원대로 가성비도 우수합니다.\n\n- **예산이 적을 때: ipTIME AX2004M (3~5만 원대)**\n  원룸~투룸 규모, 기본적인 사용에 적합합니다.\n\n- **Wi-Fi 7을 써보고 싶다면 (7~9만 원대)**\n  Wi-Fi 7을 7만 원 아래로 살 수 있는 현실적인 선택으로 ipTIME BE3600M이 언급되고, 9만 원대에서는 ipTIME BE3600QCA가 균형 잡힌 선택으로 소개됩니다.\n\n**고를 때 체크할 것**\n- **평수와 기기 수:** 원룸·소형 아파트는 보급형, 다인 가구나 넓은 집은 상위 모델이나 메시 구성이 적합합니다.\n- **인터넷 속도:** 기가 인터넷이라면 기가비트 포트 지원 여부를 확인하세요.\n- **배치:** 성능만큼 설치 위치도 중요합니다. 높은 개방 공간에 두는 것이 좋습니다.\n\n가격은 시점과 판매처에 따라 자주 바뀌니, 구매 전에 다나와나 쿠팡 등에서 최저가를 다시 확인하시는 것을 권합니다. 어느 지역(아파트/원룸), 평수, 인터넷 속도를 알려주시면 더 좁혀서 추천해 드릴게요.",
+   "entities": [
+    {
+     "id": "290bf810-d364-4b9f-8574-4911a5767236",
+     "slug": "tp-link-archer-ax73",
+     "name": "TP-Link Archer AX73",
+     "rank": 1
+    },
+    {
+     "id": "a4947370-517b-42af-ba1b-089b0ab6efc5",
+     "slug": "iptime-ax8004m",
+     "name": "ipTIME AX8004M",
+     "rank": 2
+    },
+    {
+     "id": "15dc784d-1d07-4dc2-8e73-d3663576ef6c",
+     "slug": "iptime-ax2004m",
+     "name": "iptime AX2004M",
+     "rank": 3
+    },
+    {
+     "id": "5e779459-bdc5-4094-8425-17bfc5b78b0b",
+     "slug": "iptime-be3600m",
+     "name": "ipTIME BE3600M",
+     "rank": 4
+    },
+    {
+     "id": "a5b1625d-d435-42c5-a49f-ab1318c40a63",
+     "slug": "iptime-be3600qca",
+     "name": "ipTIME BE3600QCA",
+     "rank": 5
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://tilnote.io/en/pages/6a39c9fa478fbed2738008b0",
+     "domain": "tilnote.io",
+     "title": "2026 와이파이 공유기 추천 Wi-Fi 6·7 비교 가이드 - TILNOTE"
+    },
+    {
+     "url": "https://techpick.org/wifi-router-recommendation-2026/",
+     "domain": "techpick.org",
+     "title": "2026 가정용 와이파이 공유기 추천 TOP7 가격대별 정리 - TechPick"
+    },
+    {
+     "url": "https://www.techpickkr.com/2026/04/wifi-router-recommend-2026-wifi7-worth-it.html?m=1",
+     "domain": "techpickkr.com",
+     "title": "공유기 추천 2026 — Wi-Fi 7 지금 바꿔야 할까요? 예산별로 딱 골라드릴게요"
+    }
+   ]
+  },
+  {
+   "model_id": "google/gemini-3.6-flash",
+   "status": "ok",
+   "response_text": "가성비 좋은 와이파이 공유기는 **사용 중인 인터넷 요금제(100Mbps / 500Mbps / 1Gbps)**와 **주거 환경(원룸, 20~30평대 아파트 등)**에 따라 추천 모델이 달라집니다.\n\n2024~2026년 기준, **Wi-Fi 6(또는 Wi-Fi 7 입문형)** 규격을 지원하면서 가격 대비 성능과 안정성이 우수한 공유기들을 예산 및 환경별로 정리해 드립니다.\n\n---\n\n### 1. 3~5만 원대 (원룸 ~ 15평 이하 / 가성비 끝판왕)\n혼자 거주하거나, 스마트폰·노트북 등 소수 기기 연결 위주인 환경에 최적화된 모델입니다.\n\n* **TP-Link Archer AX23V (또는 AX1500)**\n  * **특징:** Wi-Fi 6 지원, 기가비트 포트 지원.\n  * **장점:** 가격 대비 하드웨어 성능과 무선 속도 전달력이 매우 뛰어남. 동급 가격대의 국산 제품 대비 CPU 및 무선 커버리지가 우수.\n  * **추천 대상:** 5만원 미만으로 빠른 속도와 넓은 커버리지를 원할 때.\n* **ipTIME AX1500R**\n  * **특징:** Wi-Fi 6 지원, 기가비트 지원, 직관적인 국산 펌웨어.\n  * **장점:** 국내 통신사(KT, SKT, LGU+) IPTV 환경과 호환성이 가장 높으며, A/S 편의성이 우수.\n  * **추천 대상:** 복잡한 설정 없이 간편하게 설치하고 싶은 분.\n\n---\n\n### 2. 5~8만 원대 (20~30평대 가정 / 추천 기준점)\n가족 단위 거주, 넷플릭스 4K 스트리밍, 온라인 게임, 스마트 가전이 다수 연결되는 환경에 적합합니다.\n\n* **ipTIME AX2004M**\n  * **특징:** Wi-Fi 6 지원, 미디어텍 듀얼코어 CPU, Easy Mesh 지원.\n  * **장점:** 오랜 시간 검증된 국민 가성비 기가 공유기. 발열 관리와 다중 기기 접속(MU-MIMO) 안정성이 뛰어남.\n  * **추천 대상:** 500M~1Gbps 기가 인터넷을 쓰면서 끊김 없는 안정성을 원하는 아파트/가정집.\n* **TP-Link Archer BE3600 (Wi-Fi 7)**\n  * **특징:** 최신 규격인 **Wi-Fi 7** 지원, 듀얼 밴드 기가비트.\n  * **장점:** 7~8만 원대 저렴한 가격에 차세대 Wi-Fi 7 기술을 탑재해 동시 접속 처리 능력과 지연 시간이 뛰어남.\n  * **추천 대상:** 최신 스마트폰/노트북을 사용하며 미래 확장성을 고려하는 사용자.\n\n---\n\n### 3. 8~10만 원대 (30평대 이상 / 고성능 & 이지메시 구축)\n벽이 많거나 집이 넓어 집안 구석구석 와이파이 신호 전달이 중요한 환경입니다.\n\n* **ipTIME AX6000M / BE3600QCA**\n  * **특징:** 고성능 CPU, 쿼드코어 칩셋, 강력한 안테나 출력.\n  * **장점:** 신호 간섭이 적고 커버리지가 매우 넓음. 추후 동일 브랜드 공유기를 추가하여 음영 지역을 없애는 **Easy Mesh(이지메시)**망 구축에 용이.\n  * **추천 대상:** 게임 렉(Lag)이나 버퍼링에 민감한 유저, 방과 거실 사이 벽이 두꺼운 주택.\n\n---\n\n### 💡 브랜드 선택 팁\n\n| 브랜드 | 장점 | 단점 / 특징 |\n| :--- | :--- | :--- |\n| **ipTIME (아이피타임)** | • 쉬운 한글 UI 및 모바일 앱<br>• 국내 A/S 최상급 및 IPTV 완벽 지원 | 동일 가격대 대비 스펙(칩셋) 수치는 티피링크보다 약간 낮을 수 있음 |\n| **TP-Link (티피링크)** | • 동일 가격 대비 하드웨어 성능/속도 우수<br>• 글로벌 시장 인지도 | 일부 해외 직구/설정 시 초보자에겐 아이피타임보다 다소 번거로울 수 있음 |\n\n---\n\n### 📌 구매 시 필수 체크사항\n1. **기가비트 지원 여부:** 집 인터넷 요금제가 500M 이상인데 공유기 포트가 100Mbps까지만 지원하면 속도 손실이 발생합니다. 모델 스펙에서 **‘기가비트(1Gbps) 지원’**인지 확인하세요.\n2. **Wi-Fi 6 이상 권장:** 기존 Wi-Fi 5 대비 최신 기기(스마트폰, 태블릿 등) 연결 시 무선 안정성과 처리 속도가 대폭 향상되므로, 가급적 **Wi-Fi 6(802.11ax)** 이상 모델을 선택하는 것이 좋습니다.\n\n**최종 요약:**\n* 가장 무난하고 A/S 편한 선택 ➡️ **ipTIME AX1500R** 또는 **AX2004M**\n* 가격 대비 최고 성능/속도 중심 ➡️ **TP-Link Archer AX23V** 또는 **BE3600**",
+   "entities": [
+    {
+     "id": "caad99df-f2d1-480b-964c-453dfd4362e7",
+     "slug": "tp-link-archer-ax23v",
+     "name": "TP-Link Archer AX23V",
+     "rank": 1
+    },
+    {
+     "id": "0bdbb726-5181-4f54-a053-e5e82abdaaa9",
+     "slug": "iptime-ax1500r",
+     "name": "ipTIME AX1500R",
+     "rank": 2
+    },
+    {
+     "id": "15dc784d-1d07-4dc2-8e73-d3663576ef6c",
+     "slug": "iptime-ax2004m",
+     "name": "iptime AX2004M",
+     "rank": 3
+    },
+    {
+     "id": "8a223a8a-37bc-4ba6-9014-b00afbe01a30",
+     "slug": "tp-link-archer-be3600",
+     "name": "TP-Link Archer BE3600",
+     "rank": 4
+    },
+    {
+     "id": "a228a41e-1987-4c3d-b5af-51c39aae629c",
+     "slug": "iptime-ax6000m",
+     "name": "ipTIME AX6000M",
+     "rank": 5
+    },
+    {
+     "id": "a5b1625d-d435-42c5-a49f-ab1318c40a63",
+     "slug": "iptime-be3600qca",
+     "name": "ipTIME BE3600QCA",
+     "rank": 6
+    },
+    {
+     "id": "37552667-c667-42de-adc3-f6d2527c56c5",
+     "slug": "iptime",
+     "name": "ipTIME",
+     "rank": 7
+    },
+    {
+     "id": "cf2e1379-63ea-4170-8c9e-3c1e42b0b826",
+     "slug": "tp-link-networking-equipment-company",
+     "name": "TP-Link",
+     "rank": 8
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EA%B3%B5%EC%9C%A0%EA%B8%B0_%EC%B6%94%EC%B2%9C_%ED%80%98%EC%9D%B4%EC%82%AC%EC%A1%B4%EB%A7%8C_%EB%B3%B4%EC%A7%80%EB%A7%88%EC%84%B8%EC%9A%94._WiFi_6_vs_5%2C_%EA%B5%AC%EB%A7%A4vs%EC%9E%84%EB%8C%80_%EC%99%84%EC%A0%84_%EC%A0%95%EB%A6%AC-50801",
+     "domain": "ajd.co.kr",
+     "title": "ajd.co.kr"
+    },
+    {
+     "url": "https://travelattraction.tistory.com/entry/%EA%B3%B5%EC%9C%A0%EA%B8%B0-%EC%B6%94%EC%B2%9C-%EB%84%A4%ED%8B%B0%EC%8A%A4-MEX605-vs-ipTIME-A604SR-vs-%ED%8B%B0%ED%94%BC%EB%A7%81%ED%81%AC-AX23V-%E2%80%93-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EB%B9%84%EA%B5%90-%EB%B6%84%EC%84%9D",
+     "domain": "travelattraction.tistory.com",
+     "title": "tistory.com"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=i2tZ4Ck19LI",
+     "domain": "youtube.com",
+     "title": "youtube.com"
+    },
+    {
+     "url": "https://techlab1.tistory.com/entry/%EA%B0%80%EC%84%B1%EB%B9%84-vs-%EC%84%B1%EB%8A%A5-%EA%B3%B5%EC%9C%A0%EA%B8%B0-%EC%B6%94%EC%B2%9C-TP-Link-%EB%84%B7%EA%B8%B0%EC%96%B4-%EC%95%84%EC%9D%B4%ED%94%BC%ED%83%80%EC%9E%84",
+     "domain": "techlab1.tistory.com",
+     "title": "tistory.com"
+    },
+    {
+     "url": "https://homeip.co.kr/%EA%B0%80%EC%A0%95%EC%9A%A9-%EA%B3%B5%EC%9C%A0%EA%B8%B0-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90-iptime-vs-tp-link/",
+     "domain": "homeip.co.kr",
+     "title": "homeip.co.kr"
+    },
+    {
+     "url": "https://sw-it.tistory.com/78",
+     "domain": "sw-it.tistory.com",
+     "title": "tistory.com"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=kJS1bMUWaGs",
+     "domain": "youtube.com",
+     "title": "youtube.com"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Y1F4GcGV4gw",
+     "domain": "youtube.com",
+     "title": "youtube.com"
+    },
+    {
+     "url": "https://youtu.be/4lCgeJugJVQ?si=CU-oyvJuik3eenQB",
+     "domain": "youtu.be",
+     "title": "youtu.be"
+    },
+    {
+     "url": "https://www.reddit.com/r/wifi/comments/1q4iv6t/good_wifi_router_in_2026_any_recommendation/?tl=ko",
+     "domain": "reddit.com",
+     "title": "reddit.com"
+    },
+    {
+     "url": "https://cloudarchive.tistory.com/entry/%EA%B0%80%EC%A0%95%EC%9A%A9-Wi-Fi-6-%EA%B3%B5%EC%9C%A0%EA%B8%B0-%EC%B6%94%EC%B2%9C-TOP-5-%EC%B5%9C%EC%8B%A0%ED%98%95-%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EC%86%8D%EB%8F%84-%EB%B9%84%EA%B5%90",
+     "domain": "cloudarchive.tistory.com",
+     "title": "tistory.com"
+    }
+   ]
+  },
+  {
+   "model_id": "openai/gpt-6-luna",
+   "status": "ok",
+   "response_text": "**대부분의 집에서 가성비로 고르면 ipTIME AX3004R**을 추천해요. 현재 약 **4만 원대**에 보이고, Wi‑Fi 6와 기가비트 유선 포트, 메시 기능을 지원해 일반 가정용으로 무난합니다. ([reviewyangi.com](https://reviewyangi.com/review/wifi-router-cpertr3-x-top5-202610?utm_source=openai))\n\n다만 방이 많거나 집이 넓어 공유기 하나로 신호가 잘 안 닿는다면, 더 비싼 공유기 한 대보다 **메시용 공유기 추가**가 나을 수 있어요. ipTIME의 Easy Mesh 지원 여부도 확인할 만합니다. ([iptime.co.kr](https://www.iptime.co.kr/support/faq/27680?utm_source=openai))\n\n**한 줄 결론:** 평범한 원룸·아파트라면 AX3004R, 넓은 집이나 음영지역이 있다면 메시 구성. 몇 평인지, 인터넷이 100M·500M·1G 중 무엇인지 알려주시면 더 딱 맞게 골라드릴게요.",
+   "entities": [
+    {
+     "id": "f0a2f841-cf9a-4869-82f3-11eb41bbbc9e",
+     "slug": "아이피타임-ax3004r",
+     "name": "아이피타임 AX3004R",
+     "rank": 1
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://reviewyangi.com/review/wifi-router-cpertr3-x-top5-202610",
+     "domain": "reviewyangi.com",
+     "title": "2026년 가성비 공유기 추천: 빠르고 안정적인 네트워크를 위한 최적의 선택 | 리뷰양이"
+    },
+    {
+     "url": "https://www.iptime.co.kr/support/faq/27680",
+     "domain": "iptime.co.kr",
+     "title": "EasyMesh를 지원하는 모델은 무엇이고, 컨트롤러·에이전트는 어떤 역할을 하나요? | 고객지원-자주묻는질문 | EFM - ipTIME"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/bing-copilot",
+   "status": "ok",
+   "response_text": "## 📡 가성비 공유기 선택 기준 요약\n\n가성비 제품을 고를 때 가장 중요한 요소는 무선 규격(802.11ac/ax) → CPU 칩셋 → RAM 용량 순입니다 리뷰프로 .\n\n- 802.11ac(듀얼밴드): 빠른 속도·안정성\n\n- CPU(Realtek/MediaTek): 가성비 칩셋으로 충분 1\n\n- RAM(64MB~256MB): 다중 접속 안정성\n\n## 💸 3만~7만 원대 가성비 TOP 3\n\n## 1) ipTIME A604R — 2만 원대 가성비 끝판왕 리뷰프로\n\n- 802.11ac 듀얼밴드, 최대 867Mbps\n\n- Realtek RTL8197F + 600MHz CPU, RAM 64MB\n\n- 학생·원룸·1~2인 가구에 최적\n\n- 실제 후기에서도 “여러 기기 연결해도 끊김 없음” 평가 1\n\n추천 이유: 최저가 구간에서 가장 안정적이며, 기본 성능 대비 가격이 매우 뛰어남.\n\n## 2) ipTIME AX3000R — 4만 원대 Wi-Fi 6 입문 최강\n\n- Wi-Fi 6(AX3000)\n\n- 5GHz 2,402Mbps + 2.4GHz 574Mbps\n\n- Realtek 듀얼코어 1.25GHz, RAM 256MB\n\n- MU-MIMO, OFDMA, QoS, VPN 지원\n\n- Easy Mesh는 에이전트만 지원(컨트롤러 불가) 1\n\n추천 이유: 4만 원대에서 Wi-Fi 6을 경험할 수 있는 최저가 모델.\n\n## 3) ipTIME AX3000SM — 5~6만 원대 국민 가성비 공유기\n\n- Wi-Fi 6(AX3000)\n\n- MediaTek 듀얼코어 1.3GHz, RAM 256MB\n\n- 풀 Easy Mesh 지원(컨트롤러+에이전트)\n\n- WireGuard VPN, IPTV, WOL 지원\n\n- 카드가 기준 54,820원, 실구매가 58,900원 수준 1\n\n추천 이유: 가격 대비 기능·확장성·안정성 모두 균형 잡힌 모델.\n\n## 🏠 사용 환경별 추천\n\n원룸·1~2인 가구 | A604R / AX3000R | 저렴·안정·Wi-Fi 6 입문\n\n아파트 30~40평 | AX3000SM | 메시 확장 가능, 다중 접속 안정\n\n기기 10대 이상·대형 공간 | TP-Link Archer AX73 | 6안테나·트리플코어 CPU·고성능 1\n\n## 🔧 설치 팁 — 성능의 절반은 위치에서 결정됨\n\n웹 결과에 따르면 공유기 성능은 설치 위치가 50%를 좌우합니다 .\n\n- 집 중앙에 두기\n\n- 허리~어깨 높이\n\n- 금속·전자레인지 근처 금지\n\n- 장식장·서랍 안 금지\n\n## ✅ 결론\n\n가성비 기준으로 정리하면 다음과 같습니다:\n\n- 최저가 가성비: ipTIME A604R\n\n- Wi-Fi 6 가성비: ipTIME AX3000R\n\n- 5~6만 원대 종합 가성비: ipTIME AX3000SM\n\n- 대형 공간·고성능: TP-Link Archer AX73\n\n원하시면 예산·집 구조·기기 수에 맞춰 더 정확한 추천도 드릴게요. 어떤 환경에서 사용하시나요?",
+   "entities": [
+    {
+     "id": "59440a90-6c14-448f-a312-d3fddb2cd81a",
+     "slug": "iptime-a604r",
+     "name": "ipTIME A604R",
+     "rank": 1
+    },
+    {
+     "id": "3f873cb0-4523-44d3-b476-8b51031b1bca",
+     "slug": "iptime-ax3000r",
+     "name": "ipTIME AX3000R",
+     "rank": 2
+    },
+    {
+     "id": "cb24971b-a1bc-4675-8eea-a3ec47fa48f2",
+     "slug": "iptime-ax3000sm",
+     "name": "ipTIME AX3000SM",
+     "rank": 3
+    },
+    {
+     "id": "290bf810-d364-4b9f-8574-4911a5767236",
+     "slug": "tp-link-archer-ax73",
+     "name": "TP-Link Archer AX73",
+     "rank": 4
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://techpick.org/wifi-router-recommendation-2026/",
+     "domain": "techpick.org",
+     "title": "2026 가정용 와이파이 공유기 추천 TOP7 가격대별 정리 - TechPick"
+    },
+    {
+     "url": "https://mnworld.co.kr/entry/%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EA%B3%B5%EC%9C%A0%EA%B8%B0-%EC%B6%94%EC%B2%9C-BEST-5-%EC%9D%B8%ED%84%B0%EB%84%B7-%EB%B9%A8%EB%9D%BC%EC%A7%80%EB%8A%94-%EA%B0%80%EC%84%B1%EB%B9%84-%EB%81%9D%ED%8C%90%EC%99%95-%EC%A0%95%EB%A6%AC-2026%EB%85%84",
+     "domain": "mnworld.co.kr",
+     "title": "와이파이 공유기 추천 BEST 5, 인터넷 빨라지는 가성비 끝판왕 정리 (2026년)"
+    },
+    {
+     "url": "https://reviewpro.co.kr/best-router/",
+     "domain": "reviewpro.co.kr",
+     "title": "TOP 7 빠른 와이파이 공유기 추천 (2026 순위) - 리뷰프로"
+    },
+    {
+     "url": "https://moneydad.tistory.com/entry/%EA%B0%80%EC%84%B1%EB%B9%84-%EC%99%80%EC%9D%B4%ED%8C%8C%EC%9D%B4-%EA%B3%B5%EC%9C%A0%EA%B8%B0-TOP7",
+     "domain": "moneydad.tistory.com",
+     "title": "가성비 와이파이 공유기 TOP7 - moneydad.tistory.com"
+    },
+    {
+     "url": "https://starters.co.kr/%EA%B3%B5%EC%9C%A0%EA%B8%B0-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%B6%94%EC%B2%9C-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95/",
+     "domain": "starters.co.kr",
+     "title": "공유기 가성비 추천·설치 방법 2026 — 5종 실전 비교와 최적 위치 선정법 - STARTERS"
+    },
+    {
+     "url": "https://cart-rank.com/%EA%B3%B5%EC%9C%A0%EA%B8%B0/",
+     "domain": "cart-rank.com",
+     "title": "2025 가정용 와이파이 공유기 추천 TOP 5 – Wi-Fi 6부터 Wi-Fi 7까지 비교 분석 | 카트랭크"
+    },
+    {
+     "url": "https://realrv.co.kr/%ea%b3%b5%ec%9c%a0%ea%b8%b0-%ec%b6%94%ec%b2%9c/",
+     "domain": "realrv.co.kr",
+     "title": "공유기 추천 무선 와이파이 가성비 모델 비교 2026년 인기순위 – 리얼한리뷰"
+    },
+    {
+     "url": "https://blog.naver.com/smart_bbang/224201320207",
+     "domain": "blog.naver.com",
+     "title": "와이파이6 공유기 추천 — 가성비 모델 완전 정리 | 2026년 03월 최신판 : 네이버 블로그"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-mode",
+   "status": "ok",
+   "response_text": "가성비 좋은 와이파이 공유기는 사용하시는 집 평수와 인터넷 속도\\(요금제\\)에 따라 선택하는 것이 가장 현명합니다. 예산대별로 평판이 좋은 대표 모델들을 정리해 드립니다. [0]\n\n### 1. 3만\\~4만 원대 \\(원룸, 투룸, 20평 이하\\) — 초가성비 라인\n\n- ipTIME AX2004T 또는 [ipTIME AX3000이 제품의 상세 페이지로 이동합니다.](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:576462914679007704,imageDocid:18306235857417570477,gpcid:1688225178663199741,headlineOfferDocid:9057585086715852352,catalogid:17546600969413462133,productDocid:3169392733859171385&q=product) 시리즈 [0] [1]\n  - 스펙: Wi\\-Fi 6 지원, 기가비트 유선 지원\n  - 특징: 500Mbps 이하의 인터넷 요금을 쓰거나 원룸/투룸 거주 환경에서 지출을 최소화하고 싶을 때 최적의 선택입니다. 설정이 쉽고 가성비가 매우 높습니다.\n  - 참고 링크: 네이버 쇼핑에서 가격 비교를 해보실 수 있습니다. [0] [1]\n\n### 2. 5만\\~9만 원대 \\(20\\~30평대 아파트, 3\\~4인 가구\\) — 성능 & 가성비 표준\n\n- [EFM ipTIME AX3000M 듀얼밴드 기가 유무선 와이파이 공유기](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,imageDocid:12832052721881640349,headlineOfferDocid:7284481437021427612,productDocid:7284481437021427612&q=product) — ₩105,000 — 새론장터 — [ipTIME AX3000M이 제품의 상세 페이지로 이동합니다.](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,imageDocid:12832052721881640349,headlineOfferDocid:7284481437021427612,productDocid:7284481437021427612&q=product) / AX3004 또는 ASUS RT\\-AX58U V2 [2]\n  - 스펙: Wi\\-Fi 6, AX3000급 속도, 안정적인 커버리지\n  - 특징: [2]\n    - ipTIME 제품군은 국내 환경에 최적화된 편의성과 저렴한 유지보수\\(A/S\\)가 장점입니다.\n    - ASUS RT\\-AX58U V2는 7\\~9만 원대 가격이지만 뛰어난 하드웨어 성능과 안정성, 그리고 AiMesh\\(메시 와이파이 확장\\) 기능을 지원해 넓은 공간에서도 강점을 보입니다. [2]\n\n### 3. 10만\\~15만 원대 \\(중형 아파트, 다기기 연결, 게이밍\\) — 가성비 하이엔드\n\n- [TP\\-Link Archer AX73이 제품의 상세 페이지로 이동합니다.](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,imageDocid:12005807124206102229,headlineOfferDocid:8249585805768895146,productDocid:8249585805768895146,rds:PC_17954688801797084413%7CPROD_PC_17954688801797084413&q=product) 또는 ASUS TUF\\-AX6000 [0] [2] [3]\n  - 스펙: Wi\\-Fi 6, 고성능 프로세서, 다수 안테나 탑재\n  - 특징: 스마트폰, IoT 기기, 스마트 TV, 콘솔 게임기 등 연결된 기기가 많거나 방이 많아 음영 지역을 줄이고 싶을 때 추천합니다. 끊김 없는 스트리밍과 안정적인 핑\\(Ping\\)을 보여줍니다.\n  - 참고 링크: [다나와 와이파이공유기 순위](https://www.google.com/goto?url=CAESTQHrOzAVuC9sM-xHo2DoJ_1A-qrHTaAyf0cdG_BCL4wP_B2cXGYD0zeVa2ViVLgmRl-adB4QSmEbHJymQ41bZNgj6b0J3sg1e5gkbQ9C)에서 실시간 스펙과 사용자 평점을 비교해 보세요. [0] [2] [3]\n\n가장 알맞은 제품을 고르기 위해 다음을 알려주실 수 있나요?\n\n- 거주하시는 집 평수 또는 구조 \\(원룸, 30평대 아파트 등\\)\n- 사용 중이신 인터넷 통신사 속도 \\(100메가, 500메가, 1기가 등\\)\n- 연결해서 쓸 기기 대수나 특별한 용도 \\(온라인 게임, VR, 스마트홈 기기 등\\)\n\n알려주시면 딱 맞는 모델로 콕 집어서 추천해 드릴게요\\!\n\n\n### References\n\n[0] [2026 가정용 와이파이 공유기 추천 TOP7 가격대별 정리 \\- TechPick](https://www.google.com/goto?url=CAEScAHrOzAVwErSVJDkTlm9KKzrK1Pl4wR9LodzX1qbaesZMldG_uCH6n2qFpT_A9XpfcYWyz_d2hXE_klKqFsy4Z43Hl-louF2su621nhiGFrSnDNpdorHCZEsi5PpJk6iT2Fr_yRStKAEWPRBoN-zeVE) — 2026년 공유기 선택의 핵심은 WiFi 7 여부보다 집 크기와 회선 속도입니다. 20평 이하 원룸·투룸이라면 ipTIME AX2004M\\(4만원대\\)으로 충분합니다.\n\n[1] [\\[공유기 추천\\]\\[내돈내산\\] 일반 가정을 위한 와이파이6 가성비 끝판왕\\! ipTIME AX2004T 완벽 분석 : 네이버 블로그](https://www.google.com/goto?url=CAESaQHrOzAVBHmDMM_h5QLr2XJ-Yh3okTBQKftsgWO7AuoQQibBcvF-A6XPwcqNV1Plw5aeLA7_qR-gALxk-XF0F44EFdIpttwNFM8RdGSNpGULgntqLQz3KqsZ6MK9YglweTk1r6l11tdLwg) — Wi\\-Fi 6 \\(AX1500\\), 850Mbps 실효 속도 \\- 기가비트 LAN 4포트 \\- 128MB DRAM \\- 5dBi 안테나 4개, Easy Mesh RT 지원 \\(44,900원, 2000Mbps\\)\n\n[2] [공유기 추천 2026 — WiFi 6E·WiFi 7 가성비 TOP 5 \\- juda \\- 티스토리](https://www.google.com/goto?url=CAESdQHrOzAVX-_rxnpNuo5sGE4LnVKoQsH8yZti145dXGVRdZMppICSeGTllX_pSKWIm4kz3quttvnKInnKAVAJU8b6GheHrfybY6FyzRlRIqBrNAc15IhuA6ocSxdcdvHrX4JMVvRkr_wnNy7e4NVb0X85i9TiUg) — ASUS RT\\-AX58U V2 \\(WiFi 6\\). 가격: 7\\~9만원. AX3000 \\(5GHz 2,402Mbps \\+ 2.4GHz 574Mbps\\); 가격: 35\\~40만원 \\(2팩\\)\n\n[3] ['가성비' 제품들 추천 목록 \\- 공유기 마이너 갤러리](https://www.google.com/goto?url=CAESewHrOzAVmWlIGB1nUQesiOaHSRIvfmrCKkwsav08oZDZOMwKdrRMe7f6GCguxkHfhe3-ylGm-gQT8ku6n5ZbGoxWUmVuJxhuspKRTZ8t2tjXNbiCz48InfJjlrYEpQtYUbSGMN_2unxbITEoEaAk8xYlE--G0XwjQipRow) — asus: tx\\-ax6000 \\(갤에서 흔히 말하는 씹덕 공유기\\) Wifi7 관련. 할인때마다 가격 변동이 심해서 추천글에는 안 적었고, VR 관련된 연결",
+   "entities": [
+    {
+     "id": "404609bb-b524-4af7-aea7-0dccfa48502a",
+     "slug": "iptime-ax2004t",
+     "name": "ipTIME AX2004T",
+     "rank": 1
+    },
+    {
+     "id": "c612c87a-2ffa-4c9a-bf14-fa668c122665",
+     "slug": "iptime-ax3000-시리즈",
+     "name": "ipTIME AX3000 시리즈",
+     "rank": 2
+    },
+    {
+     "id": "d9194fea-32f5-4177-b503-4bacd97aec0b",
+     "slug": "iptime-ax3000m",
+     "name": "ipTIME AX3000M",
+     "rank": 4
+    },
+    {
+     "id": "e5b8bb56-722b-4e51-9501-ca8362b008a2",
+     "slug": "iptime-ax3004",
+     "name": "ipTIME AX3004",
+     "rank": 6
+    },
+    {
+     "id": "338bc225-3c0e-40d3-acd0-5bfbc9547ab6",
+     "slug": "asus-rt-ax58u-v2",
+     "name": "ASUS RT-AX58U V2",
+     "rank": 7
+    },
+    {
+     "id": "290bf810-d364-4b9f-8574-4911a5767236",
+     "slug": "tp-link-archer-ax73",
+     "name": "TP-Link Archer AX73",
+     "rank": 8
+    },
+    {
+     "id": "21760695-5f41-4c27-93ab-b7b751ae8bda",
+     "slug": "asus-tuf-ax6000",
+     "name": "ASUS TUF-AX6000",
+     "rank": 9
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://techpick.org/wifi-router-recommendation-2026/",
+     "domain": "techpick.org",
+     "title": "2026 가정용 와이파이 공유기 추천 TOP7 가격대별 정리 - TechPick"
+    },
+    {
+     "url": "https://m.blog.naver.com/debolm74/224305779966",
+     "domain": "m.blog.naver.com",
+     "title": "[공유기 추천][내돈내산] 일반 가정을 위한 와이파이6 가성비 끝판왕! ipTIME AX2004T 완벽 분석 : 네이버 블로그"
+    },
+    {
+     "url": "https://juda9.tistory.com/entry/wifi-router-recommend-2026",
+     "domain": "juda9.tistory.com",
+     "title": "공유기 추천 2026 — WiFi 6E·WiFi 7 가성비 TOP 5 - juda - 티스토리"
+    },
+    {
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=gongu&no=38081",
+     "domain": "gall.dcinside.com",
+     "title": "'가성비' 제품들 추천 목록 - 공유기 마이너 갤러리"
+    },
+    {
+     "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:576462914679007704,imageDocid:18306235857417570477,gpcid:1688225178663199741,headlineOfferDocid:9057585086715852352,catalogid:17546600969413462133,productDocid:3169392733859171385&q=product",
+     "domain": "shopping.google.com",
+     "title": "ipTIME AX3000이 제품의 상세 페이지로 이동합니다."
+    },
+    {
+     "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,imageDocid:12832052721881640349,headlineOfferDocid:7284481437021427612,productDocid:7284481437021427612&q=product",
+     "domain": "shopping.google.com",
+     "title": "EFM ipTIME AX3000M 듀얼밴드 기가 유무선 와이파이 공유기"
+    },
+    {
+     "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,imageDocid:12005807124206102229,headlineOfferDocid:8249585805768895146,productDocid:8249585805768895146,rds:PC_17954688801797084413%7CPROD_PC_17954688801797084413&q=product",
+     "domain": "shopping.google.com",
+     "title": "TP-Link Archer AX73이 제품의 상세 페이지로 이동합니다."
+    },
+    {
+     "url": "https://danawa.com/",
+     "domain": "danawa.com",
+     "title": "다나와 와이파이공유기 순위"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "status": "empty",
+   "response_text": "",
+   "entities": [],
+   "citations": []
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "status": "ok",
+   "response_text": "가성비 와이파이 6 공유기는 **아이피타임 AX3004R, 티피링크 Archer AX1500, 티피링크 Archer AX53, 아이피타임 AX3000SE, 아이피타임 AX3000SM**을 추천해요. 가격은 4만 원대부터 6만 원대이며, 저렴한 기본형은 AX1500, 속도와 기능을 중시하면 AX3000 계열이 적합합니다. [1, 2, 3, 4, 5]\n\n### 아이피타임 AX3004R\n- [아이피타임(ipTIME) AX3004R 와이파이6 공유기 기가비트 유무선 듀얼밴드](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13140556196&tr=aitab)\n\nAX2700급 성능에 기가비트 유선망과 메시 와이파이를 지원해, **여러 방을 연결하는 구성**에 유리해요. 앱 기반 원격 관리와 다양한 네트워크 기능도 갖췄으며, 무상 사후 서비스 기간은 2년입니다. [1]\n\n### 티피링크 Archer AX1500\n- [티피링크 Archer AX1500 Wi-Fi 6 기가 와이파이 유무선 인터넷공유기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11952861726&tr=aitab)\n\n다섯 개의 포트와 기가비트 유선망을 갖춘 입문형 제품이에요. 고급 무선 기능보다는 **낮은 구매 비용과 긴 무상 사후 서비스 기간**을 우선할 때 살펴볼 만합니다. [2]\n\n### 티피링크 Archer AX53\n- [티피링크 AX3000 Archer AX53 Wi-Fi6 기가 와이파이 유무선 인터넷공유기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5400437667&tr=aitab)\n\nAX3000급 성능에 다섯 개의 포트와 자녀 보호 기능을 제공해요. **블랙 디자인과 원격 관리**, 품질 우선 순서 지정 기능을 선호한다면 경쟁 모델과 구분되는 선택지입니다. [3]\n\n### 아이피타임 AX3000SE\n- [ipTIME AX3000SE 와이파이6 듀얼밴드 기가비트 유무선 공유기 이지메시 VPN](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12384725353&tr=aitab)\n\n듀얼코어 프로세서와 256MB 메모리를 탑재했고, 쉬운 메시 와이파이와 가상 사설망을 지원해요. **부가 기능과 확장성을 폭넓게 원하는 경우**에 잘 맞습니다. [4]\n\n### 아이피타임 AX3000SM\n- [[아이피타임 쇼핑몰] AX3000SM 와이파이6 기가비트 유무선공유기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10298289144&tr=aitab)\n\nAX3000급 성능에 256MB 메모리와 인공지능 메시를 지원해요. **파일 공유와 무선 신호 증폭 구성**이 필요하다면 AX3000SE와 함께 비교하기 좋습니다. [5]\n\n### 모델별 주요 스펙 비교\n\n| 모델 | 최대 무선 규격 | 최고 무선 속도 | 유선 속도 | 포트 | 주요 특징 | 무상 사후 서비스 |\n|---|---:|---:|---:|---:|---|---:|\n| 아이피타임 AX3004R | AX2700 | 2402Mbps | 1Gbps | 4개 | 메시 와이파이·VPN·QoS | 2년 |\n| 티피링크 Archer AX1500 | AX1500 | 1201Mbps | 1Gbps | 5개 | 기가비트 중심 | 3년 |\n| 티피링크 Archer AX53 | AX3000 | 3000Mbps | 1Gbps | 5개 | 자녀 보호·빔포밍·QoS | 3년 |\n| 아이피타임 AX3000SE | AX3000 | 2402Mbps | 1Gbps | 4개 | 쉬운 메시·VPN·WPA3 | 2년 |\n| 아이피타임 AX3000SM | AX3000 | 3000Mbps | 1Gbps | 4개 | 인공지능 메시·MU-MIMO | 2년 |\n\n [1, 2, 3, 4, 5]\n\n무선 속도 수치가 같더라도 실제 체감은 접속 기기와 장애물, 기존 회선 속도에 따라 달라져요. **유선 기기가 많다면 포트 수가 많은 티피링크 제품군**, 메시 구성이나 특정 부가 기능이 중요하다면 아이피타임 제품군이 더 알맞습니다. [1, 2, 3, 4, 5]\n\n### 선택 시 고려할 점\n\n- **현재 인터넷 회선:** 다섯 후보 모두 기가비트 유선 속도를 지원하지만, 실제 속도는 이용 중인 인터넷 상품과 유선 구간의 설비를 함께 확인하는 편이 좋아요. [1, 2, 3, 4, 5]\n- **무선 커버리지:** 넓은 공간에서 음영 지역을 줄이려면 메시 와이파이 지원 여부를 살펴보세요. AX3004R, AX3000SE, AX3000SM은 메시 관련 기능을 지원합니다. [1, 4, 5]\n- **유선 기기 수:** 컴퓨터, 게임기, 방송 장비 등을 유선으로 연결한다면 포트 수가 많은 Archer AX1500이나 AX53가 편리해요. 나머지 세 모델은 포트가 네 개입니다. [1, 2, 3, 4, 5]\n- **필요 기능:** 가상 사설망은 AX3004R과 AX3000SE에서 확인되며, 자녀 보호 기능은 Archer AX53에 명시돼 있습니다. [1, 3, 4]\n- **구매 전 최종 확인:** 판매가는 변동될 수 있고 재고와 배송 조건도 달라질 수 있으므로 결제 전에 판매 페이지에서 최신 조건을 확인하는 편이 안전합니다. [1, 2, 3, 4, 5]\n\n제품의 스펙만으로는 실제 연결 안정성이나 설치 편의성을 알기 어려울 수 있어서, 사용자들의 실제 사용 경험을 확인해 보는 것이 도움이 돼요.\n추천해 드린 모델 중 하나를 골라 실제 사용자들의 구매 후기를 찾아드릴까요?\n\n[1] [아이피타임(ipTIME) AX3004R 와이파이6 공유기 기가비트 유무선 듀얼밴드](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13140556196&tr=aitab)\n[2] [티피링크 Archer AX1500 Wi-Fi 6 기가 와이파이 유무선 인터넷공유기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11952861726&tr=aitab)\n[3] [티피링크 AX3000 Archer AX53 Wi-Fi6 기가 와이파이 유무선 인터넷공유기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5400437667&tr=aitab)\n[4] [ipTIME AX3000SE 와이파이6 듀얼밴드 기가비트 유무선 공유기 이지메시 VPN](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12384725353&tr=aitab)\n[5] [[아이피타임 쇼핑몰] AX3000SM 와이파이6 기가비트 유무선공유기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10298289144&tr=aitab)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "entities": [
+    {
+     "id": "f0a2f841-cf9a-4869-82f3-11eb41bbbc9e",
+     "slug": "아이피타임-ax3004r",
+     "name": "아이피타임 AX3004R",
+     "rank": 1
+    },
+    {
+     "id": "7389d21c-4668-4062-8f47-8d7564ccee12",
+     "slug": "tp-link-archer-ax1500",
+     "name": "TP-Link Archer AX1500",
+     "rank": 2
+    },
+    {
+     "id": "81c509ee-8a6d-42a1-b3df-8f66d7710e55",
+     "slug": "티피링크-tp-link-archer-ax53",
+     "name": "티피링크 (TP-Link) Archer AX53",
+     "rank": 3
+    },
+    {
+     "id": "42884e00-d40a-47dc-9b0f-c42c27d3fd58",
+     "slug": "iptime-ax3000se",
+     "name": "ipTIME AX3000SE",
+     "rank": 4
+    },
+    {
+     "id": "cb24971b-a1bc-4675-8eea-a3ec47fa48f2",
+     "slug": "iptime-ax3000sm",
+     "name": "ipTIME AX3000SM",
+     "rank": 5
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13140556196&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "아이피타임(ipTIME) AX3004R 와이파이6 공유기 기가비트 유무선 듀얼밴드"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11952861726&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "티피링크 Archer AX1500 Wi-Fi 6 기가 와이파이 유무선 인터넷공유기"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5400437667&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "티피링크 AX3000 Archer AX53 Wi-Fi6 기가 와이파이 유무선 인터넷공유기"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12384725353&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "ipTIME AX3000SE 와이파이6 듀얼밴드 기가비트 유무선 공유기 이지메시 VPN"
+    },
+    {
+     "url": "https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10298289144&tr=aitab",
+     "domain": "product.shopping.naver.com",
+     "title": "[아이피타임 쇼핑몰] AX3000SM 와이파이6 기가비트 유무선공유기"
+    }
+   ]
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "status": "ok",
+   "response_text": "가성비 좋은 와이파이 공유기를 선택할 때는 사용하려는 인터넷 속도, 집의 면적 및 구조, 그리고 필요한 부가 기능을 고려하는 것이 중요합니다.\n\n### 가성비 공유기 선택 시 고려 사항\n*   인터넷 속도 파악: 사용 중인 인터넷 속도(100M, 500M, 1G 등)보다 공유기 성능이 낮으면 의미가 없으므로, 사용 속도에 맞는 제품을 선택해야 합니다.[1] [2]\n*   사용 환경 및 면적: 원룸이나 작은 사무실은 단일 공유기로 충분할 수 있으나, 방이 여러 개인 곳은 안테나 성능이나 메시(Mesh) 기능이 좋은 제품이 적합합니다.[1] [2]\n*   주요 추천 모델:\n    *   보급형/가성비: iptime AX3000SM은 가정용으로 무난하며 AS가 용이합니다.[1]\n    *   중급/NAS 기능: iptime AX3000M은 간단한 NAS나 프린터 서버 기능을 활용할 수 있습니다.[1]\n    *   저가형: 넥스트유 텔룸 공유기는 10,800원대의 가격으로 간편한 설치와 가성비를 제공합니다.[4]\n    *   Wi-Fi 6/7: 티피링크 AX1500 TL-WR1502X와 같은 Wi-Fi 6 지원 제품은 가성비가 좋으며, iptime BE3600plus는 Wi-Fi 7을 지원하는 가성비 모델로 언급됩니다.[3] [7]\n\n### 공유기 성능 비교[1] [5]\n| 구분 | 추천 모델 예시 | 주요 특징 |\n| :--- | :--- | :--- |\n| 가성비/보급형 | iptime AX3000SM | 가정용으로 무난하며 안정적입니다 . |\n| 중급/범용 | iptime AX3000M | 간단한 NAS 및 USB 활용이 가능합니다 . |\n| Wi-Fi 6/7 | TP-Link Archer AX53 | AX3000 등급으로 고속 무선 연결에 적합합니다 . |\n| Wi-Fi 7 | iptime BE3600plus | Wi-Fi 7 규격을 지원하는 가성비 모델입니다 . |\n\n공유기 선택 시에는 인터넷 회선 속도에 맞춰 고르는 것이 중요하며, 메쉬 와이파이는 신호 사각지대 해소에 장점이 있습니다.[5]",
+   "entities": [
+    {
+     "id": "cb24971b-a1bc-4675-8eea-a3ec47fa48f2",
+     "slug": "iptime-ax3000sm",
+     "name": "ipTIME AX3000SM",
+     "rank": 1
+    },
+    {
+     "id": "d9194fea-32f5-4177-b503-4bacd97aec0b",
+     "slug": "iptime-ax3000m",
+     "name": "ipTIME AX3000M",
+     "rank": 2
+    },
+    {
+     "id": "c55f1710-a0ff-410e-9a02-ff05ac221fb8",
+     "slug": "넥스트유-텔룸-공유기",
+     "name": "넥스트유 텔룸 공유기",
+     "rank": 3
+    },
+    {
+     "id": "2f3a2043-f669-46e1-97d3-a3036db374b1",
+     "slug": "티피링크-ax1500-tl-wr1502x",
+     "name": "티피링크 AX1500 TL-WR1502X",
+     "rank": 4
+    },
+    {
+     "id": "f41bfe92-bd3e-432d-8a55-436e0d339b96",
+     "slug": "iptime-be3600plus",
+     "name": "ipTIME BE3600plus",
+     "rank": 5
+    },
+    {
+     "id": "81c509ee-8a6d-42a1-b3df-8f66d7710e55",
+     "slug": "티피링크-tp-link-archer-ax53",
+     "name": "티피링크 (TP-Link) Archer AX53",
+     "rank": 6
+    }
+   ],
+   "citations": [
+    {
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=nas&no=1596",
+     "domain": "gall.dcinside.com",
+     "title": "와이파이 공유기 추천 및 고르는 방법 (가성비 ~ 하이엔드, NAS) - NAS 마이너 갤러리"
+    },
+    {
+     "url": "https://blog.naver.com/2gwoo/224397474665",
+     "domain": "blog.naver.com",
+     "title": "와이파이 무선 공유기 집 평수와 사용 환경에 따른 추천 구매 방법"
+    },
+    {
+     "url": "https://itemlog.oopy.io/368ddde3-24c1-815f-bf75-d60c1c5a2c95",
+     "domain": "itemlog.oopy.io",
+     "title": "무선 와이파이 공유기 추천 티피링크 AX1500 가성비 좋은 Wi-Fi 6 휴대용 설치법 리뷰"
+    },
+    {
+     "url": "https://tryresult.oopy.io/3717b311-092c-8179-81d9-ce8c2a7afa7d",
+     "domain": "tryresult.oopy.io",
+     "title": "와이파이 공유기 추천 넥스트유 텔룸 유무선 빠른 설치와 가성비 후기"
+    },
+    {
+     "url": "https://blog.naver.com/da_young1480/224444019543",
+     "domain": "blog.naver.com",
+     "title": "와이파이 공유기 추천 TOP5, 와이파이 공유기 추천 가정용 평수별 정리 (와이파이6·7·메쉬 와이파이)"
+    },
+    {
+     "url": "https://blog.naver.com/asgwol/224415413692",
+     "domain": "blog.naver.com",
+     "title": "가성비 와이파이7 공유기 ipTIME BE3600plus 실속도 측정"
+    }
+   ]
+  }
+ ]
+}

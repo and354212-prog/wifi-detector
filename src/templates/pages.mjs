@@ -24,7 +24,7 @@ ${net ? '<p>어느 것을 봐야 하는지는 집마다 다릅니다. <a href=".
 <ul>${c.questions.map((s) => `<li><a href="../../q/${enc(s)}/">${esc(model.questions[s].text)}</a></li>`).join('')}</ul>
 <h2>부른 순서</h2>
 <div class="tablewrap"><table><thead><tr><th class="n">순위</th><th>이름</th>${net ? '<th class="w">종류</th><th class="w">세대</th>' : ''}<th class="n">부른 AI</th><th class="n">점수</th><th class="w">지난주 대비</th></tr></thead><tbody>
-${c.rows.map((e) => `<tr><td class="n">${e.rank}</td><td><a href="../../e/${enc(e.slug)}/">${esc(e.name)}</a><span class="sub">${net ? `${tag(e.kind)} ${wifi(e)} ` : ''}<span class="mv">${net ? '· ' : ''}${move(e)}</span></span></td>${net ? `<td class="w">${tag(e.kind)}</td><td class="w">${wifi(e)}</td>` : ''}<td class="n">${e.said ?? ''}${e.said != null ? `/${e.cells.length}` : ''}</td><td class="n">${e.score}</td><td class="w">${move(e)}</td></tr>`).join('\n')}
+${c.rows.map((e) => `<tr><td class="n">${e.rank}</td><td><a href="../../e/${enc(e.slug)}/">${esc(e.name)}</a><span class="sub">${net ? `${tag(e.kind)} ${wifi(e)} ` : ''}<span class="mv">${net ? '· ' : ''}${move(e)}</span></span></td>${net ? `<td class="w">${tag(e.kind)}</td><td class="w">${wifi(e)}</td>` : ''}<td class="n">${e.said ?? ''}${e.said != null ? `/${e.cells.length}` : ''}</td><td class="n">${(+e.score).toFixed(1)}</td><td class="w">${move(e)}</td></tr>`).join('\n')}
 </tbody></table></div>
 <p class="src">부른 AI는 ${c.window.from_week} 주부터 ${c.window.to_week} 주까지 넉 주 동안 한 번이라도 이름을 말한 서비스 수입니다. 점수는 GenRank.com 점수이고 같은 카테고리 안에서만 견줄 수 있습니다.</p>
 ${c.domains.length ? `<h2>답이 인용한 곳</h2><p>${c.domains.map((d) => `${esc(d.domain)} ${d.responses}편`).join(', ')}. ${c.week} 주, 출처 GenRank.com.</p>` : ''}
@@ -71,20 +71,32 @@ export function question(model, q) {
 
 export function found(model) {
   const f = model?.facts;
+  const n = f ? f.counts.measure : 0;
+  const rows = f ? f.rules.slice().sort((a, b) => f.counts[a.id] - f.counts[b.id]) : [];
   const body = `<div class="wrap page">
 <p class="crumbs"><a href="../">와이파이 탐지기</a></p>
-<h1>답에 잘 나오지 않는 말</h1>
-${f && f.total ? `<p>공유기 질문 네 개에 AI 서비스 ${model.surfaces.length}곳이 한 답 ${f.total}편을 한 편씩 세었습니다. ${f.weeks[0]} 주부터 ${f.weeks[f.weeks.length - 1]} 주까지 ${f.weeks.length}주 치입니다. 답 원문은 GenRank.com API의 질문 결과에서 받았습니다.${model.sample ? ' 지금 숫자는 견본 답변을 센 것이라 뜻이 없습니다.' : ''}</p>
+<h1>${f && f.total ? `집에서 재 보라는 말은 ${f.total}편 가운데 ${n}편입니다` : 'AI 답에서 찾은 것'}</h1>
+${f && f.total ? `<p>공유기 질문 ${f.perQuestion.length}개에 AI 서비스 ${f.perModel.length}곳이 한 답 ${f.total}편을 한 편씩 세었습니다. ${f.weeks[0]} 주부터 ${f.weeks[f.weeks.length - 1]} 주까지 ${f.weeks.length}주 치입니다.${model.sample ? ' 지금 숫자는 견본 답변을 센 것이라 뜻이 없습니다.' : ''}</p>
+<p>답 원문은 GenRank.com API의 질문 결과에서 받았고, 세는 일은 이 사이트가 했습니다. GenRank.com이 낸 결과가 아닙니다. 출처 <a href="${model.categories['products-electronics-networking'].url}" rel="noopener">GenRank.com</a>.</p>
 <div class="tablewrap"><table><thead><tr><th>세는 것</th><th class="n">나온 답</th><th class="n">전체</th></tr></thead><tbody>
-${f.rules.map((r) => `<tr><td>${esc(r.label)}</td><td class="n">${f.counts[r.id]}</td><td class="n">${f.total}</td></tr>`).join('\n')}
+${rows.map((r) => `<tr><td>${esc(r.label)}</td><td class="n">${f.counts[r.id]}</td><td class="n">${f.total}</td></tr>`).join('\n')}
+</tbody></table></div>
+<h2>재 보라고 한 답 ${n}편</h2>
+${f.hits.length ? `<ul class="hits">${f.hits.map((h) => `<li><p><b>${esc(h.model)}</b> · ${h.week} 주 · <a href="../q/${enc(h.slug)}/">${esc(h.text)}</a></p><p class="quote">${esc(h.excerpt)}</p><p class="src"><a href="${model.questions[h.slug].url}" rel="noopener">GenRank.com에서 이 질문 보기</a></p></li>`).join('')}</ul>` : '<p>이 기간에는 한 편도 없었습니다.</p>'}
+<h2>질문마다</h2>
+<div class="tablewrap"><table><thead><tr><th>질문</th><th class="n">재 보라는 말</th><th class="n">센 답</th></tr></thead><tbody>
+${f.perQuestion.map((q) => `<tr><td><a href="../q/${enc(q.slug)}/">${esc(q.text)}</a></td><td class="n">${q.measure}</td><td class="n">${q.total}</td></tr>`).join('\n')}
+</tbody></table></div>
+<h2>AI 서비스마다</h2>
+<p>측정 주마다 물은 서비스가 조금씩 달라 센 답의 수가 다릅니다.</p>
+<div class="tablewrap"><table><thead><tr><th>AI 서비스</th><th class="n">재 보라는 말</th><th class="n">센 답</th></tr></thead><tbody>
+${f.perModel.map((m) => `<tr><td>${esc(m.name)}</td><td class="n">${m.measure}</td><td class="n">${m.total}</td></tr>`).join('\n')}
 </tbody></table></div>
 <h2>세는 규칙</h2>
-<p>답 한 편에 아래 글자 무늬가 한 번이라도 있으면 그 답을 한 편으로 셉니다. 사람이 읽고 판단한 것이 아니라 글자 맞춤이라 놓치거나 잘못 센 답이 있을 수 있습니다.</p>
-<ul>${f.rules.map((r) => `<li>${esc(r.label)}<br><code>${esc(r.pattern)}</code></li>`).join('')}</ul>
-<h2>질문마다 보기</h2>
-<ul>${model.categories['products-electronics-networking'].questions.map((s) => `<li><a href="../q/${enc(s)}/">${esc(model.questions[s].text)}</a></li>`).join('')}</ul>` : '<p>GenRank.com 자료를 받은 뒤에 채워집니다.</p>'}
+<p>답 한 편에 아래 글자 무늬가 한 번이라도 있으면 그 답을 한 편으로 셉니다. 재 보라는 말의 규칙은 답 ${f.total}편에서 측정, 테스트, 신호 세기 같은 낱말이 든 문장을 모두 읽어 보고 맞췄습니다. 리뷰어가 제품을 시험했다는 문장, 제조사 측정 조건, 요금제 속도를 확인하라는 문장은 세지 않습니다. 그래도 글자 맞춤이라 놓치거나 잘못 센 답이 있을 수 있습니다.</p>
+<ul>${f.rules.map((r) => `<li>${esc(r.label)}<br><code>${esc(r.pattern)}</code></li>`).join('')}</ul>` : '<p>GenRank.com 자료를 받은 뒤에 채워집니다.</p>'}
 </div>`;
-  return layout({ path: 'found/', title: 'AI의 공유기 추천에 잘 나오지 않는 말', description: 'AI 서비스 여섯 곳이 공유기 질문에 한 답을 한 편씩 세어, 사기 전에 재 보라는 말과 폰 규격 이야기가 몇 편에 나오는지 봤습니다. 출처 GenRank.com.', og: 'og/found.png', current: 'found', body, model });
+  return layout({ path: 'found/', title: f && f.total ? `AI의 공유기 추천 ${f.total}편에서 재 보라는 말은 ${n}편` : 'AI의 공유기 추천에서 찾은 것', description: f && f.total ? `AI 서비스 ${f.perModel.length}곳이 공유기 질문에 한 답 ${f.total}편을 한 편씩 세어 보니, 집에서 직접 재 보라는 말은 ${n}편이었습니다. 출처 GenRank.com.` : 'AI 서비스가 공유기 질문에 한 답을 한 편씩 세어 봅니다. 출처 GenRank.com.', og: 'og/found.png', current: 'found', body, model });
 }
 
 export function how(model) {

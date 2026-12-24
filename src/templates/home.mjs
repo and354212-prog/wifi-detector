@@ -10,22 +10,25 @@ function asked(model) {
   const net = model.categories['products-electronics-networking'];
   const qs = net.questions.map((s) => model.questions[s]);
   return `<section class="below"><div class="wrap">
-<h2>AI 여섯 곳이 이번 주 공유기 질문에 한 답</h2>
+<h2>AI ${model.surfaces.length}곳이 이번 주 공유기 질문에 한 답</h2>
 <p class="lead">같은 질문을 ${model.surfaces.map((s) => esc(s.name)).join(', ')}에 물은 결과입니다. 판정이 나오면 이 가운데 내 집 문제를 고치는 것만 남깁니다.</p>
 <div class="cols">${qs.map((q) => `<div class="q"><h3><a href="q/${enc(q.slug)}/">${esc(q.text)}</a></h3>
 <ul class="picks">${q.picks.slice(0, 3).map((p) => `<li><span class="name">${p.page ? `<a href="e/${enc(p.slug)}/">${esc(p.name)}</a>` : esc(p.name)}</span><span class="said">${q.answered}곳 가운데 <b>${p.said}</b>곳</span><span class="meta"><span class="tag ${p.kind}">${KIND_NAME[p.kind]}</span> <a href="${p.url}" rel="noopener">GenRank.com에서 보기</a></span></li>`).join('')}</ul></div>`).join('')}</div>
-<p class="src gapped">${model.week} 주 측정. 출처 <a href="${net.url}" rel="noopener">GenRank.com ${esc(net.name)}</a>. <a href="c/${net.key}/">부른 제품 ${net.total}개 모두 보기</a></p>
+<p class="src gapped">${model.week} 주 측정. 출처 <a href="${net.url}" rel="noopener">GenRank.com ${esc(net.name)}</a>. <a href="c/${net.key}/">부른 제품 ${net.total}개 가운데 위 ${net.rows.length}개 보기</a></p>
 </div></section>`;
 }
 
 function facts(model) {
   if (!model || !model.facts.total) return '';
-  const f = model.facts;
+  const f = model.facts, n = f.counts.measure;
+  const zero = f.perQuestion.filter((q) => q.measure === 0);
+  const zeroLine = n > 0 && zero.length && zero.length < f.perQuestion.length ? ` ${zero.map((q) => `「${esc(q.text)}」`).join(' 그리고 ')}의 답 ${zero.reduce((x, q) => x + q.total, 0)}편에는 한 편도 없었습니다.` : '';
+  const rows = f.rules.slice().sort((a, b) => f.counts[a.id] - f.counts[b.id]);
   return `<section class="below"><div class="wrap">
-<h2>답에 잘 나오지 않는 말</h2>
-<p class="lead">공유기 질문 네 개에 AI가 한 답 ${f.total}편을 한 편씩 세었습니다. ${f.weeks[0]} 주부터 ${f.weeks[f.weeks.length - 1]} 주까지입니다.${model.sample ? ' 지금 숫자는 견본 답변을 센 것이라 뜻이 없습니다.' : ''}</p>
-<ul class="facts">${f.rules.map((r) => `<li><b>${f.counts[r.id]}<small> 편</small></b><span>${esc(r.label)}</span></li>`).join('')}</ul>
-<p class="src gapped"><a href="found/">세는 규칙과 질문별 답 보기</a>. 출처 GenRank.com.</p>
+<h2>집에서 재 보라는 말은 ${f.total}편 가운데 ${n}편입니다</h2>
+<p class="lead">공유기 질문 ${f.perQuestion.length}개에 AI 서비스 ${f.perModel.length}곳이 ${f.weeks.length}주 동안 한 답 ${f.total}편을 이 사이트가 한 편씩 세었습니다. ${f.weeks[0]} 주부터 ${f.weeks[f.weeks.length - 1]} 주까지입니다.${zeroLine}${model.sample ? ' 지금 숫자는 견본 답변을 센 것이라 뜻이 없습니다.' : ''}</p>
+<ul class="facts">${rows.map((r) => `<li><b>${f.counts[r.id]}<small> 편</small></b><span>${esc(r.label)}</span></li>`).join('')}</ul>
+<p class="src gapped"><a href="found/">그 ${n}편과 세는 규칙 보기</a>. 답 원문의 출처는 GenRank.com이고, 세어 본 것은 이 사이트입니다.</p>
 </div></section>`;
 }
 

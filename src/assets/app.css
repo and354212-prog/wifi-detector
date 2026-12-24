@@ -173,6 +173,9 @@ td.w, th.w { white-space: nowrap; }
   .sub .tag { margin-right: 0.3rem; color: var(--ink); }
   .sub .mv { white-space: nowrap; }
 }
+.hits { list-style: none; margin: 0.5rem 0 0; padding: 0; border-top: 1px solid var(--ink); }
+.hits li { padding: 0.8rem 0; border-bottom: 1px solid var(--contour-line); display: grid; gap: 0.3rem; }
+.hits .quote { padding-left: 0.9rem; border-left: 2px solid var(--contour-line); color: var(--ink-2); }
 .tag { display: inline-block; font-size: 0.8125rem; font-weight: 600; padding: 0.1rem 0.45rem; border: 1px solid var(--ink); border-radius: 3px; background: var(--sheet); white-space: nowrap; }
 .tag.mesh { background: var(--low); } .tag.extender { background: var(--mid); } .tag.router { background: var(--high); } .tag.isp { background: var(--water); }
 blockquote { margin: 0; padding: 0.75rem 1rem; background: var(--paper); border: 1px solid var(--contour-line); border-radius: 4px; font-size: 0.9375rem; }
